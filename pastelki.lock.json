@@ -75,8 +75,8 @@
     },
     "bird": {
       "slug": "bird",
-      "version": 4,
-      "sha256": "6d05c75f7a06dcfa991cc7d13377960b487ed83260ef68cab328f054599ea1fc",
+      "version": 5,
+      "sha256": "10e94f9b96cf7cf2fb36c31801d6a37e30682a98e0ebc8fc5bf245688abc8447",
       "synced": true
     },
     "block": {
@@ -231,8 +231,8 @@
     },
     "dog": {
       "slug": "dog",
-      "version": 4,
-      "sha256": "0d2c03fa80b726a1b317a2b2f2756a897713c61636f894f307b5f98732466a71",
+      "version": 7,
+      "sha256": "1ce13c11682014c95a895a19beed0ed128b9a0eb69ff298fb281e99e1a62d74d",
       "synced": true
     },
     "doghouse": {
@@ -291,8 +291,8 @@
     },
     "fox": {
       "slug": "fox",
-      "version": 4,
-      "sha256": "75d5f24fca51fa4f82d6412b5d5fb24599c539f3356aeec2b9513f29e8c98ab2",
+      "version": 6,
+      "sha256": "c2c7572c169994225029519bf5456bd56e091c3f985c1757feed91f6c800c7c0",
       "synced": true
     },
     "frog": {
@@ -561,8 +561,8 @@
     },
     "puppy": {
       "slug": "puppy",
-      "version": 4,
-      "sha256": "c1e502081b367191048ec8e834d63750b687fad2fa0df0d26f50413a2e05fefb",
+      "version": 7,
+      "sha256": "1646b59225242669789b3991045be6d02f72f4dd79355b56f7462bbda03bf802",
       "synced": true
     },
     "rabbit": {
