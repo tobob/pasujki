@@ -9,7 +9,7 @@ import { ParentalGate } from '@/components/parental-gate';
 import { Screen } from '@/components/screen';
 import { TopBar } from '@/components/top-bar';
 import { RADIUS, TONE } from '@/constants/ui';
-import { markReviewAnswered, openFeedback, openWriteReview, rateAfterYes, recordGrownUpsVisit, snoozeReview, STORE_NAME } from '@/feedback/review';
+import { markReviewAnswered, openExternal, openFeedback, openWriteReview, rateAfterYes, recordGrownUpsVisit, siteUrl, snoozeReview, STORE_NAME, YOUTUBE_URL } from '@/feedback/review';
 import { devGate } from '@/game/engine/dev';
 import { useMusic } from '@/hooks/use-music';
 import { PRIVACY_ALL, t } from '@/i18n';
@@ -126,6 +126,13 @@ export default function Parents() {
               <PillButton label={t.rateApp(STORE_NAME)} onPress={openWriteReview} />
               <PillButton label={t.feedbackButton} onPress={() => openFeedback(null)} />
               <AppText style={styles.linkNote}>{t.linksNote}</AppText>
+            </View>
+
+            <View style={styles.card}>
+              <AppText style={styles.h2}>{t.moreTitle}</AppText>
+              <PillButton label={t.moreYoutube} onPress={() => openExternal(YOUTUBE_URL)} />
+              <PillButton label={t.moreSite} onPress={() => openExternal(siteUrl())} />
+              <AppText style={styles.linkNote}>{t.moreNote}</AppText>
             </View>
           </ScrollView>
         )}

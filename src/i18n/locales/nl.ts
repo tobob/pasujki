@@ -159,6 +159,10 @@ const nl: Locale = {
     rateShort: (store: string) => `Beoordelen in ${store === 'App Store' ? 'de App Store' : store}`,
     feedbackButton: 'Stuur ons je mening',
     linksNote: 'Beide openen buiten de app: de winkel of een korte feedbackpagina op pastelki.club in je browser.',
+    moreTitle: 'Meer van Pastelki',
+    moreYoutube: 'Tekenfilms op YouTube',
+    moreSite: 'pastelki.club: plaatjes en printbare kleurplaten',
+    moreNote: 'Beide openen in je browser, buiten de app.',
     likeTitle: 'Vind je Pasujki leuk?',
     likeYes: 'Ja',
     likeNo: 'Niet echt',
@@ -270,7 +274,7 @@ const nl: Locale = {
       },
       {
         heading: 'Links voor volwassenen',
-        body: 'Het oudergedeelte, achter het ouderslot, heeft twee links die buiten de app openen: een om Pasujki te beoordelen in de App Store of Google Play, en een naar een feedbackpagina op pastelki.club (onze website), die in je browser opent. De link geeft die pagina de appversie, het buildnummer, het platform, de taal en, als je die vraag hebt beantwoord, of je Pasujki leuk vindt, zodat we weten om welke versie het gaat. De app zelf verstuurt niets; wat je op die pagina schrijft, valt onder het privacybeleid van pastelki.club, en beoordelingen onder dat van Apple of Google. Eén keer, bij een later bezoek aan het oudergedeelte, kan de app vragen ‘Vind je Pasujki leuk?’; het antwoord blijft op het apparaat, tenzij je daarna de feedbackpagina opent. Om dat maar één keer te vragen, telt de app op het apparaat hoe vaak het oudergedeelte is geopend.',
+        body: 'Het oudergedeelte, achter het ouderslot, heeft twee links die buiten de app openen: een om Pasujki te beoordelen in de App Store of Google Play, en een naar een feedbackpagina op pastelki.club (onze website), die in je browser opent. De link geeft die pagina de appversie, het buildnummer, het platform, de taal en, als je die vraag hebt beantwoord, of je Pasujki leuk vindt, zodat we weten om welke versie het gaat. De app zelf verstuurt niets; wat je op die pagina schrijft, valt onder het privacybeleid van pastelki.club, en beoordelingen onder dat van Apple of Google. Eén keer, bij een later bezoek aan het oudergedeelte, kan de app vragen ‘Vind je Pasujki leuk?’; het antwoord blijft op het apparaat, tenzij je daarna de feedbackpagina opent. Om dat maar één keer te vragen, telt de app op het apparaat hoe vaak het oudergedeelte is geopend. In hetzelfde gedeelte staan ook twee gewone links, naar ons YouTube-kanaal en naar pastelki.club, die in je browser openen; de link naar pastelki.club laat alleen weten dat hij vanuit Pasujki is geopend.',
       },
       {
         heading: 'Kinderen',

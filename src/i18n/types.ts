@@ -42,6 +42,10 @@ export type UiStrings = {
   rateShort: (store: string) => string;
   feedbackButton: string;
   linksNote: string;
+  moreTitle: string;
+  moreYoutube: string;
+  moreSite: string;
+  moreNote: string;
   likeTitle: string;
   likeYes: string;
   likeNo: string;

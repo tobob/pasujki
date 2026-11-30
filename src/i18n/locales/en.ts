@@ -118,6 +118,10 @@ const en: Locale = {
     rateShort: (store: string) => `Rate on ${store === 'App Store' ? 'the App Store' : store}`,
     feedbackButton: 'Send us feedback',
     linksNote: 'Both open outside the app: the store, or a short feedback page on pastelki.club in your browser.',
+    moreTitle: 'More from Pastelki',
+    moreYoutube: 'Cartoons on YouTube',
+    moreSite: 'pastelki.club: pictures and printables',
+    moreNote: 'Both open in your browser, outside the app.',
     likeTitle: 'Do you like Pasujki?',
     likeYes: 'Yes',
     likeNo: 'Not really',
@@ -149,7 +153,7 @@ const en: Locale = {
       },
       {
         heading: 'Links for grown-ups',
-        body: "The grown-ups' area, behind the parental gate, has two links that open outside the app: one to rate Pasujki in the App Store or Google Play, and one to a feedback page on pastelki.club (our website), which opens in your web browser. The link tells that page the app version, build number, platform, language and, if you answered it, whether you like Pasujki, so we know which version you mean. The app itself sends nothing; whatever you choose to write on that page is covered by the pastelki.club privacy policy, and ratings by Apple's or Google's policies. Once, on a later visit to the grown-ups' area, the app may ask “Do you like Pasujki?”; your answer stays on the device unless you then open the feedback page. To ask only once, the app counts on the device how often the grown-ups' area has been opened.",
+        body: "The grown-ups' area, behind the parental gate, has two links that open outside the app: one to rate Pasujki in the App Store or Google Play, and one to a feedback page on pastelki.club (our website), which opens in your web browser. The link tells that page the app version, build number, platform, language and, if you answered it, whether you like Pasujki, so we know which version you mean. The app itself sends nothing; whatever you choose to write on that page is covered by the pastelki.club privacy policy, and ratings by Apple's or Google's policies. Once, on a later visit to the grown-ups' area, the app may ask “Do you like Pasujki?”; your answer stays on the device unless you then open the feedback page. To ask only once, the app counts on the device how often the grown-ups' area has been opened. The same area also has two plain links, to our YouTube channel and to pastelki.club, that open in your web browser; the pastelki.club link only says that it was opened from Pasujki.",
       },
       {
         heading: 'Children',

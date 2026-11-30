@@ -150,6 +150,10 @@ const it: Locale = {
     rateShort: (store: string) => `Valuta su ${store}`,
     feedbackButton: 'Inviaci un parere',
     linksNote: "Entrambi si aprono fuori dall'app: lo store oppure una breve pagina per i pareri su pastelki.club nel browser.",
+    moreTitle: "Altro da Pastelki",
+    moreYoutube: "Cartoni su YouTube",
+    moreSite: "pastelki.club: immagini e pagine da stampare",
+    moreNote: "Entrambi si aprono nel browser, fuori dall'app.",
     likeTitle: 'Ti piace Pasujki?',
     likeYes: 'Sì',
     likeNo: 'Non molto',
@@ -261,7 +265,7 @@ const it: Locale = {
       },
       {
         heading: 'Link per gli adulti',
-        body: "Nell'area per i genitori, protetta dal controllo genitori, ci sono due link che si aprono fuori dall'app: uno per valutare Pasujki sull'App Store o su Google Play e uno verso una pagina per i pareri su pastelki.club (il nostro sito), che si apre nel browser. Il link comunica a quella pagina la versione dell'app, il numero di build, la piattaforma, la lingua e, se hai risposto, se Pasujki ti piace, così sappiamo di quale versione si tratta. L'app in sé non invia nulla; ciò che scegli di scrivere su quella pagina è regolato dall'informativa sulla privacy di pastelki.club, e le valutazioni dalle norme di Apple o Google. Una sola volta, in una visita successiva all'area per i genitori, l'app può chiedere «Ti piace Pasujki?»; la risposta resta sul dispositivo, a meno che tu non apra poi la pagina per i pareri. Per chiederlo una sola volta, l'app conta sul dispositivo quante volte è stata aperta l'area per i genitori.",
+        body: "Nell'area per i genitori, protetta dal controllo genitori, ci sono due link che si aprono fuori dall'app: uno per valutare Pasujki sull'App Store o su Google Play e uno verso una pagina per i pareri su pastelki.club (il nostro sito), che si apre nel browser. Il link comunica a quella pagina la versione dell'app, il numero di build, la piattaforma, la lingua e, se hai risposto, se Pasujki ti piace, così sappiamo di quale versione si tratta. L'app in sé non invia nulla; ciò che scegli di scrivere su quella pagina è regolato dall'informativa sulla privacy di pastelki.club, e le valutazioni dalle norme di Apple o Google. Una sola volta, in una visita successiva all'area per i genitori, l'app può chiedere «Ti piace Pasujki?»; la risposta resta sul dispositivo, a meno che tu non apra poi la pagina per i pareri. Per chiederlo una sola volta, l'app conta sul dispositivo quante volte è stata aperta l'area per i genitori. Nella stessa area ci sono anche due semplici link, al nostro canale YouTube e a pastelki.club, che si aprono nel browser; il link a pastelki.club indica solo che è stato aperto da Pasujki.",
       },
       {
         heading: 'Bambini',

@@ -57,6 +57,22 @@ export function feedbackUrl(liked: boolean | null): string {
   return `https://pastelki.club/${lang}/feedback?${q}`;
 }
 
+/** Our YouTube channel and website (grown-ups' area only, behind the parental gate); the site link says where it came from. */
+export const YOUTUBE_URL = 'https://www.youtube.com/@pastelki-maluchy';
+export function siteUrl(): string {
+  const lang = SITE_LANGS.includes(LANG) ? LANG : 'en';
+  return `https://pastelki.club/${lang}/?utm_source=pasujki`;
+}
+
+/** Opens one of the links above in the external browser (never an in-app web view). Never throws. */
+export async function openExternal(url: string): Promise<void> {
+  try {
+    await Linking.openURL(url);
+  } catch {
+    // nothing to do: the grown-up can try again
+  }
+}
+
 /** Opens the feedback form in the external browser (never an in-app web view). Never throws. */
 export async function openFeedback(liked: boolean | null): Promise<void> {
   try {

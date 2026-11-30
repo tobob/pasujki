@@ -149,6 +149,10 @@ const fr: Locale = {
     rateShort: (store: string) => `Noter sur ${store === 'App Store' ? "l'App Store" : store}`,
     feedbackButton: 'Donner votre avis',
     linksNote: "Les deux s'ouvrent en dehors de l'app\u00a0: la boutique, ou une courte page d'avis sur pastelki.club dans votre navigateur.",
+    moreTitle: "Plus de Pastelki",
+    moreYoutube: "Dessins animés sur YouTube",
+    moreSite: "pastelki.club : images et coloriages à imprimer",
+    moreNote: "Les deux s'ouvrent dans votre navigateur, en dehors de l'app.",
     likeTitle: 'Vous aimez Pasujki\u00a0?',
     likeYes: 'Oui',
     likeNo: 'Pas vraiment',
@@ -260,7 +264,7 @@ const fr: Locale = {
       },
       {
         heading: 'Liens pour les adultes',
-        body: "L'espace parents, protégé par le contrôle parental, contient deux liens qui s'ouvrent en dehors de l'app\u00a0: l'un pour noter Pasujki sur l'App Store ou Google Play, l'autre vers une page d'avis sur pastelki.club (notre site), qui s'ouvre dans votre navigateur. Le lien indique à cette page la version de l'app, son numéro de build, la plateforme, la langue et, si vous y avez répondu, si vous aimez Pasujki, pour que nous sachions de quelle version il s'agit. L'app elle-même n'envoie rien\u00a0; ce que vous choisissez d'écrire sur cette page relève de la politique de confidentialité de pastelki.club, et les notes de celles d'Apple ou de Google. Une seule fois, lors d'une visite ultérieure de l'espace parents, l'app peut demander «\u00a0Vous aimez Pasujki\u00a0?\u00a0»\u00a0; la réponse reste sur l'appareil, sauf si vous ouvrez ensuite la page d'avis. Pour ne poser la question qu'une fois, l'app compte sur l'appareil combien de fois l'espace parents a été ouvert.",
+        body: "L'espace parents, protégé par le contrôle parental, contient deux liens qui s'ouvrent en dehors de l'app\u00a0: l'un pour noter Pasujki sur l'App Store ou Google Play, l'autre vers une page d'avis sur pastelki.club (notre site), qui s'ouvre dans votre navigateur. Le lien indique à cette page la version de l'app, son numéro de build, la plateforme, la langue et, si vous y avez répondu, si vous aimez Pasujki, pour que nous sachions de quelle version il s'agit. L'app elle-même n'envoie rien\u00a0; ce que vous choisissez d'écrire sur cette page relève de la politique de confidentialité de pastelki.club, et les notes de celles d'Apple ou de Google. Une seule fois, lors d'une visite ultérieure de l'espace parents, l'app peut demander «\u00a0Vous aimez Pasujki\u00a0?\u00a0»\u00a0; la réponse reste sur l'appareil, sauf si vous ouvrez ensuite la page d'avis. Pour ne poser la question qu'une fois, l'app compte sur l'appareil combien de fois l'espace parents a été ouvert. Cet espace contient aussi deux simples liens, vers notre chaîne YouTube et vers pastelki.club, qui s'ouvrent dans votre navigateur ; le lien vers pastelki.club indique seulement qu'il a été ouvert depuis Pasujki.",
       },
       {
         heading: 'Enfants',

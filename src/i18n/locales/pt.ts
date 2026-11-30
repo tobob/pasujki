@@ -159,6 +159,10 @@ const pt: Locale = {
     rateShort: (store: string) => `Avaliar ${store === 'App Store' ? 'na App Store' : 'no ' + store}`,
     feedbackButton: 'Envie sua opinião',
     linksNote: 'Os dois abrem fora do app: a loja ou uma página curta de opinião em pastelki.club no seu navegador.',
+    moreTitle: 'Mais do Pastelki',
+    moreYoutube: 'Desenhos animados no YouTube',
+    moreSite: 'pastelki.club: imagens e páginas para imprimir',
+    moreNote: 'Os dois abrem no seu navegador, fora do app.',
     likeTitle: 'Você gosta do Pasujki?',
     likeYes: 'Sim',
     likeNo: 'Não muito',
@@ -270,7 +274,7 @@ const pt: Locale = {
       },
       {
         heading: 'Links para adultos',
-        body: 'A área para os pais, protegida pelo bloqueio para pais, tem dois links que abrem fora do app: um para avaliar o Pasujki na App Store ou no Google Play e outro para uma página de opinião em pastelki.club (nosso site), que abre no seu navegador. O link informa a essa página a versão do app, o número do build, a plataforma, o idioma e, se você respondeu, se gosta do Pasujki, para sabermos de qual versão se trata. O app em si não envia nada; o que você decidir escrever nessa página segue a política de privacidade de pastelki.club, e as avaliações seguem as políticas da Apple ou do Google. Uma única vez, numa visita posterior à área para os pais, o app pode perguntar “Você gosta do Pasujki?”; a resposta fica no dispositivo, a menos que você abra depois a página de opinião. Para perguntar só uma vez, o app conta no dispositivo quantas vezes a área para os pais foi aberta.',
+        body: 'A área para os pais, protegida pelo bloqueio para pais, tem dois links que abrem fora do app: um para avaliar o Pasujki na App Store ou no Google Play e outro para uma página de opinião em pastelki.club (nosso site), que abre no seu navegador. O link informa a essa página a versão do app, o número do build, a plataforma, o idioma e, se você respondeu, se gosta do Pasujki, para sabermos de qual versão se trata. O app em si não envia nada; o que você decidir escrever nessa página segue a política de privacidade de pastelki.club, e as avaliações seguem as políticas da Apple ou do Google. Uma única vez, numa visita posterior à área para os pais, o app pode perguntar “Você gosta do Pasujki?”; a resposta fica no dispositivo, a menos que você abra depois a página de opinião. Para perguntar só uma vez, o app conta no dispositivo quantas vezes a área para os pais foi aberta. Na mesma área há ainda dois links simples, para o nosso canal do YouTube e para pastelki.club, que abrem no seu navegador; o link para pastelki.club apenas indica que foi aberto a partir do Pasujki.',
       },
       {
         heading: 'Crianças',
