@@ -8,7 +8,8 @@
   A calm matching game for children aged 2–5. Offline, no ads, no purchases, no data collected.<br/>
   <a href="https://tobob.github.io/pasujki-site/">Website</a> ·
   <a href="https://tobob.github.io/pasujki-site/privacy/">Privacy</a> ·
-  <a href="https://tobob.github.io/pasujki-site/terms/">Terms</a>
+  <a href="https://tobob.github.io/pasujki-site/terms/">Terms</a> ·
+  <a href="https://pastelki.club/en/apps/pasujki">Pasujki on Pastelki: free SVG pictures and apps for kids — pastelki.club</a>
 </p>
 
 <p align="center">
