@@ -45,8 +45,8 @@
     },
     "bear": {
       "slug": "bear",
-      "version": 4,
-      "sha256": "a496e1735a92a8cf394c519f55e5a3aca55b92edf92a09dde0c3569b57170bf4",
+      "version": 5,
+      "sha256": "0113a1c0db25826672bb344360c0e08f831168e00bed968f42ebc352da65fbea",
       "synced": true
     },
     "bed": {
@@ -75,8 +75,8 @@
     },
     "bird": {
       "slug": "bird",
-      "version": 5,
-      "sha256": "10e94f9b96cf7cf2fb36c31801d6a37e30682a98e0ebc8fc5bf245688abc8447",
+      "version": 6,
+      "sha256": "af350303fab0ab1d6b6932c0194fb0d25388b0578ecc911d1d1eff6c6ad577db",
       "synced": true
     },
     "block": {
@@ -141,8 +141,8 @@
     },
     "calf": {
       "slug": "calf",
-      "version": 2,
-      "sha256": "f98595f360f5c329014a3a65d6c8dbe0ec96d916307d3253465945a8489e6eeb",
+      "version": 3,
+      "sha256": "170fd26b36cfd941ec66f4d38d83af709d95e3415ae9321360a9244a0276e1b5",
       "synced": true
     },
     "car": {
@@ -159,8 +159,8 @@
     },
     "cat": {
       "slug": "cat",
-      "version": 4,
-      "sha256": "cfaa23b4af4582e547313a24dd730662e40e3b6a80e4fa7b4ee045ceb87068d4",
+      "version": 5,
+      "sha256": "16846d9332b695a482d7c6890cafdf5897554290ac04dde265fe5b136ff90777",
       "synced": true
     },
     "cheese": {
@@ -177,8 +177,8 @@
     },
     "chick": {
       "slug": "chick",
-      "version": 4,
-      "sha256": "cec6c74a61c43dea8197dc54bcdaa6c90f48a818195d3fc90d76d336779b784f",
+      "version": 5,
+      "sha256": "f0bd974f017e051476877c79baa205651f47f86ad79fda93e4eedbf18319fbf2",
       "synced": true
     },
     "clock": {
@@ -201,8 +201,8 @@
     },
     "cow": {
       "slug": "cow",
-      "version": 4,
-      "sha256": "c296d9750beb67dd55673f274ad0d144f1dbd876adb670704abde301f4c9f19b",
+      "version": 5,
+      "sha256": "212c44426a301133e7967b05cbc17f9be3a1274e1bc7735eafc71166a26c1cbf",
       "synced": true
     },
     "crayon": {
@@ -213,8 +213,8 @@
     },
     "crow": {
       "slug": "crow",
-      "version": 2,
-      "sha256": "7f482b43b7fa9896e5038f15c3a811b16f617736988d0595321e8bb1debeaa37",
+      "version": 3,
+      "sha256": "c193bdfb3d89c6e7eba3ca47d0680950652d25434b58eb345b9692fb6f412d62",
       "synced": true
     },
     "cup": {
@@ -231,8 +231,8 @@
     },
     "dog": {
       "slug": "dog",
-      "version": 7,
-      "sha256": "1ce13c11682014c95a895a19beed0ed128b9a0eb69ff298fb281e99e1a62d74d",
+      "version": 8,
+      "sha256": "90918a373427d77ac22e181d49e15b6269802e82e2a3f77095daccdff65704bb",
       "synced": true
     },
     "doghouse": {
@@ -249,14 +249,14 @@
     },
     "duck": {
       "slug": "duck",
-      "version": 4,
-      "sha256": "73c745d979ee5211a63df85618214062c3304e060d719737615be1c3ceed74e8",
+      "version": 5,
+      "sha256": "af9cb3a36eaed139707ad53bd3e51e206ca1ce9ea30c7f6b22e5df93d690f4bc",
       "synced": true
     },
     "duckling": {
       "slug": "duckling",
-      "version": 4,
-      "sha256": "6b269c20e66ce9da8339f283da46e478bc2180915b875893cef324bb80d33d48",
+      "version": 5,
+      "sha256": "c07d3d38e2fba376159bf289db1056546fb7a79e5ea67dbcfeadce7357b48cfe",
       "synced": true
     },
     "egg": {
@@ -267,8 +267,8 @@
     },
     "elephant": {
       "slug": "elephant",
-      "version": 4,
-      "sha256": "ba4e3fdf0ec32db589d16511d906e187e11c626daba029067e6aae860053e725",
+      "version": 5,
+      "sha256": "ada20bc2ed236696f1891334ae8d78639780d21ed425bc4771b511fcd18106fc",
       "synced": true
     },
     "fish": {
@@ -279,8 +279,8 @@
     },
     "flamingo": {
       "slug": "flamingo",
-      "version": 4,
-      "sha256": "d684ac1eab8d76a1affe5901018bed08d2ff38e651452c56ce60095e046a163c",
+      "version": 5,
+      "sha256": "2ed2ba3dd50130769378f819154ad1e841100d2844cd1730141acdad2b2fceba",
       "synced": true
     },
     "flower": {
@@ -291,8 +291,8 @@
     },
     "fox": {
       "slug": "fox",
-      "version": 6,
-      "sha256": "c2c7572c169994225029519bf5456bd56e091c3f985c1757feed91f6c800c7c0",
+      "version": 7,
+      "sha256": "13a1cbbdf5e5f94285c7a857cc09b52ab00a3bd959c56f8d206517c110c72841",
       "synced": true
     },
     "frog": {
@@ -345,8 +345,8 @@
     },
     "hen": {
       "slug": "hen",
-      "version": 4,
-      "sha256": "fbaba376316c822586f0c513565465df0b72effd8ca1453ab815cfb3cf39557a",
+      "version": 5,
+      "sha256": "693d4f3f2922131ca066b36ddf2fe207cb5466546a486252f97815afb4fa9a1e",
       "synced": true
     },
     "honey": {
@@ -357,8 +357,8 @@
     },
     "horse": {
       "slug": "horse",
-      "version": 4,
-      "sha256": "5ebae7eabb527745bebe566d09edb197815c1cbfae0dc5b518e46a0246029db0",
+      "version": 5,
+      "sha256": "8819fb4c4f96caeab80f2479371887556e8a74248ba859aea371824e9e597ab5",
       "synced": true
     },
     "house": {
@@ -399,8 +399,8 @@
     },
     "kitten": {
       "slug": "kitten",
-      "version": 4,
-      "sha256": "8947e403d790cf889abc4da8b395e4ab0ceead7513a6869bea9fcc62d3e00b67",
+      "version": 5,
+      "sha256": "735213208912115313530f7a3913f8b0dc19fad7fbcb715ec0434cdd0a660a3b",
       "synced": true
     },
     "ladybug": {
@@ -411,8 +411,8 @@
     },
     "lamb": {
       "slug": "lamb",
-      "version": 2,
-      "sha256": "15d37d27055c7a593ac2150e93bb27c56ce29af3c7749393ea4f64ee6f5bee37",
+      "version": 3,
+      "sha256": "6b881ab1f04f85d5fcc2025bae0e65280d0d09eb4c57fb206dc891db176bf8c9",
       "synced": true
     },
     "lamp": {
@@ -435,8 +435,8 @@
     },
     "lion": {
       "slug": "lion",
-      "version": 4,
-      "sha256": "a6d51881915c72ed7f92e1a49a78bcdf6d3b21679d71759be98302b8602fc961",
+      "version": 5,
+      "sha256": "7c8f41df6567b52a2a4d7765372369e6f63ac0df5f4670e57e473f0449d61067",
       "synced": true
     },
     "milk": {
@@ -453,8 +453,8 @@
     },
     "monkey": {
       "slug": "monkey",
-      "version": 4,
-      "sha256": "bc36b20fb803e728f4ade73768067b464c7f1816382673c59cc99507d1b8b726",
+      "version": 5,
+      "sha256": "0fa22de64e412d3c6914bef962839657a0802ca49d4c40bae28ea6fa7477ed72",
       "synced": true
     },
     "moon": {
@@ -465,8 +465,8 @@
     },
     "mouse": {
       "slug": "mouse",
-      "version": 4,
-      "sha256": "4d13fc6e485359e44d39e81f2896b2f861db9f55efb391e79ece4ed7527ce563",
+      "version": 5,
+      "sha256": "22bc33f6dbba2c2f5183707a704c198702c5ea98146d84b090d596787f9ae66c",
       "synced": true
     },
     "mushroom": {
@@ -495,14 +495,14 @@
     },
     "owl": {
       "slug": "owl",
-      "version": 4,
-      "sha256": "6ea23b25741f2839d0cd2e73016869d65266770a2d52adafcfadebd732468c97",
+      "version": 5,
+      "sha256": "f4b17accd0e442e39b8d312c0eb443011d417b472672029b48e0010707982128",
       "synced": true
     },
     "parrot": {
       "slug": "parrot",
-      "version": 4,
-      "sha256": "fd5d7998a417fd27e5ba094474e072d388d3135ceb541acaa39cbb13fc47cc5b",
+      "version": 5,
+      "sha256": "692957051978e3b1217d41c1629cfa0bc724883879c6855b1f5d61722b2bbe4a",
       "synced": true
     },
     "party_hat": {
@@ -525,14 +525,14 @@
     },
     "penguin": {
       "slug": "penguin",
-      "version": 2,
-      "sha256": "c54d0a4448913819b8548ec02b4d9aed48c7b1f9e3f1ef76cf97a22d1f58009b",
+      "version": 3,
+      "sha256": "cc9351a107f05ffd95304f04601349685e4ebc0aa4d1356368d4dce113017ceb",
       "synced": true
     },
     "pig": {
       "slug": "pig",
-      "version": 4,
-      "sha256": "6829a6a2ea65b7d4213e4b21b71a5a46238d8a444498bb739235a0330b643837",
+      "version": 5,
+      "sha256": "8d1de9c7e88d5d2206ea46e8a09812db5fd688a1369e246239cf7ebef09842ff",
       "synced": true
     },
     "pillow": {
@@ -561,14 +561,14 @@
     },
     "puppy": {
       "slug": "puppy",
-      "version": 7,
-      "sha256": "1646b59225242669789b3991045be6d02f72f4dd79355b56f7462bbda03bf802",
+      "version": 8,
+      "sha256": "a80f11b36377b8dab8d5eff4ec1f5177b39b7595b4e2c3395ed39b8c79ac216b",
       "synced": true
     },
     "rabbit": {
       "slug": "rabbit",
-      "version": 4,
-      "sha256": "6001728b047043cd6cbe15cf9fc95e42d87b2a09a302c40bf7789203aba082c3",
+      "version": 5,
+      "sha256": "3912c82df6c6668ee22d0f282e8358c5210e5ee6da48021d49b85e4686915427",
       "synced": true
     },
     "rainbow": {
@@ -597,8 +597,8 @@
     },
     "sheep": {
       "slug": "sheep",
-      "version": 2,
-      "sha256": "71355b9cd35abd6f9378942e523b241925e8cd311eb4be5a7a86e7274ea1dd90",
+      "version": 3,
+      "sha256": "d58397950a1e4abd2b854cf3eec25f7dac38c96c413bc40123fb6a77a693c916",
       "synced": true
     },
     "shoe": {
@@ -651,8 +651,8 @@
     },
     "squirrel": {
       "slug": "squirrel",
-      "version": 4,
-      "sha256": "907aeec49103413dc0fddd2ad702c827a128ff2da7f0dbcc28b5d3a55a916214",
+      "version": 5,
+      "sha256": "289ba3674967e24f0fa13759711903e45715581fa32961a927db955d7aa2080f",
       "synced": true
     },
     "star": {
@@ -687,8 +687,8 @@
     },
     "tiger": {
       "slug": "tiger",
-      "version": 4,
-      "sha256": "f7deab0a1a6241e668be7b16d556ba5b1e7198cca4a0bd2c4fffd34ffbba38bc",
+      "version": 5,
+      "sha256": "5074648d707998de5902964835d4cefdd66778ad4c49f8ccf5a0f1a1b115d30c",
       "synced": true
     },
     "tomato": {
@@ -747,8 +747,8 @@
     },
     "zebra": {
       "slug": "zebra",
-      "version": 2,
-      "sha256": "95aad8cc3265cb7ed6200cc7a6b65e7b7bf6ee738a7cb3fc6ffa43f6ca24c29c",
+      "version": 3,
+      "sha256": "a557d1c96429d0118569e62dfab3e017ff307ea59bd0b1412afabc19ec15b55d",
       "synced": true
     }
   }
