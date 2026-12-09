@@ -309,8 +309,8 @@
     },
     "giraffe": {
       "slug": "giraffe",
-      "version": 4,
-      "sha256": "3740523158fde8c9790a7076899a53beb7a1497807c2c2defc1d45b6c821bc12",
+      "version": 6,
+      "sha256": "71bc862a60783045fcf798e656e86cb4c11e81ea70fcebd9b9d511f33a178ee9",
       "synced": true
     },
     "grapes": {
@@ -495,8 +495,8 @@
     },
     "owl": {
       "slug": "owl",
-      "version": 5,
-      "sha256": "f4b17accd0e442e39b8d312c0eb443011d417b472672029b48e0010707982128",
+      "version": 6,
+      "sha256": "0e64a654b5537096b13209e188592f38af2a0651d963a6add37fd0ebef548659",
       "synced": true
     },
     "parrot": {
