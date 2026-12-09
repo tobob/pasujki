@@ -159,8 +159,8 @@
     },
     "cat": {
       "slug": "cat",
-      "version": 5,
-      "sha256": "16846d9332b695a482d7c6890cafdf5897554290ac04dde265fe5b136ff90777",
+      "version": 6,
+      "sha256": "0b2abf4fbc4400df4b2ff0e45caf47abb0e4d219daa76556352b03faeba19211",
       "synced": true
     },
     "cheese": {
