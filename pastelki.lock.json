@@ -627,8 +627,8 @@
     },
     "snowman": {
       "slug": "snowman",
-      "version": 4,
-      "sha256": "b2985d1d6d4f14c1b8cda92b3ec670b5064f4a44014d7da776e6435d448c75a5",
+      "version": 5,
+      "sha256": "79a5febb59b2027680c974641cbe46773db65c42fa63220e33ee777dba90a6f1",
       "synced": true
     },
     "soap": {
