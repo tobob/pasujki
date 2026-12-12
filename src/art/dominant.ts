@@ -25,14 +25,14 @@ export const ITEM_DOMINANT: Record<ItemId, ColorId> = {
   // things
   ball: 'blue', sun: 'yellow', moon: 'yellow', star: 'yellow', cloud: 'white', umbrella: 'purple',
   raindrop: 'blue', snowflake: 'blue', snowman: 'white', scarf: 'red', sunglasses: 'black', boot: 'yellow',
-  hat: 'blue', mitten: 'purple', cup: 'blue', spoon: 'grey', toothbrush: 'green', soap: 'pink', bed: 'blue',
+  hat: 'blue', mitten: 'purple', cup: 'blue', spoon: 'grey', toothbrush: 'blue', soap: 'pink', bed: 'blue',
   pillow: 'white', car: 'red', boat: 'orange', airplane: 'blue', train: 'green', bicycle: 'green',
   flower: 'pink', house: 'yellow', key: 'grey', drum: 'red', balloon: 'red', book: 'green', crayon: 'purple',
   sock: 'green', shoe: 'blue', teddy: 'brown', clock: 'blue', lamp: 'orange', tomato: 'red', pumpkin: 'orange',
   heart_toy: 'pink',
   // v0.2
-  gift: 'red', block: 'blue', party_hat: 'purple', crow: 'black', hay: 'yellow', bird: 'blue', kite: 'orange',
-  rainbow: 'red', sandwich: 'brown', cake: 'pink', bucket: 'yellow', shovel: 'red', mushroom: 'brown',
+  gift: 'red', block: 'blue', party_hat: 'blue', crow: 'black', hay: 'yellow', bird: 'blue', kite: 'orange',
+  rainbow: 'red', sandwich: 'yellow', cake: 'pink', bucket: 'yellow', shovel: 'red', mushroom: 'brown',
   cherry: 'red', plum: 'purple', peas: 'green', fox: 'orange', hedgehog: 'brown', octopus: 'purple',
   dinosaur: 'green',
 };

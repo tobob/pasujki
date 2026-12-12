@@ -507,9 +507,9 @@
     },
     "party_hat": {
       "slug": "party-hat",
-      "version": 1,
-      "sha256": "",
-      "synced": false
+      "version": 2,
+      "sha256": "2cf7bace4281739812bfe2fd9d65961bae6c89024633c64194bfd8a0042dc193",
+      "synced": true
     },
     "pear": {
       "slug": "pear",
@@ -581,6 +581,12 @@
       "slug": "raindrop",
       "version": 3,
       "sha256": "4205dc2e19e04125e3c0cdf0df9ed20f0fda4f04ba4cd7ded0ea935a3ea9e2af",
+      "synced": true
+    },
+    "sandwich": {
+      "slug": "sandwich",
+      "version": 7,
+      "sha256": "1a9e097f66aef91db8788c7857f95cb905849be6e0634520ed702898e07a8265",
       "synced": true
     },
     "scarf": {
@@ -699,9 +705,9 @@
     },
     "toothbrush": {
       "slug": "toothbrush",
-      "version": 1,
-      "sha256": "",
-      "synced": false
+      "version": 2,
+      "sha256": "ad0ef53e84c8a5802ac33f6517d38408be52f3828207eff3d38f48884b6f5d0d",
+      "synced": true
     },
     "train": {
       "slug": "train",

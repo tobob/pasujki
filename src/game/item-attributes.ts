@@ -12,15 +12,15 @@
  * │ red     ladybug, parrot, strawberry, apple, watermelon*, doghouse, barn, scarf, car, drum,     │
  * │         balloon, tomato, gift, rainbow*, shovel, cherry                                      │
  * │ yellow  duck, lion, giraffe, bee, chick, duckling, banana, lemon, cheese, corn, beehive, sun,  │
- * │         moon, star, boot, house*, hay, bucket                                                │
+ * │         moon, star, boot, house*, hay, bucket, sandwich                                             │
  * │ blue    whale, blueberries, pond, sea, kennel_bowl, ball, raindrop, snowflake, hat, cup, bed,  │
- * │         airplane, shoe, clock, block, bird                                                   │
- * │ green   frog, turtle, pear, leaf, tree, toothbrush, train, bicycle, book, sock, peas, dinosaur │
+ * │         airplane, shoe, clock, block, bird, toothbrush, party_hat                                                │
+ * │ green   frog, turtle, pear, leaf, tree, train, bicycle, book, sock, peas, dinosaur │
  * │ orange  cat, fish, tiger, snail, squirrel, kitten, orange, carrot, honey, boat, lamp, pumpkin, │
  * │         kite, fox                                                                            │
- * │ purple  butterfly, grapes, umbrella, mitten, crayon, party_hat, plum, octopus                │
+ * │ purple  butterfly, grapes, umbrella, mitten, crayon, plum, octopus                │
  * │ pink    pig, flamingo, worm, soap, flower, heart_toy, cake                                   │
- * │ brown   dog, horse, bear, owl, monkey, puppy, acorn, bread, nest, hutch, teddy, sandwich,      │
+ * │ brown   dog, horse, bear, owl, monkey, puppy, acorn, bread, nest, hutch, teddy,      │
  * │         hedgehog, mushroom                                                                      │
  * │ white   cow*, sheep, hen, zebra*, lamb, calf*, bone, milk, egg, iceberg, cloud, snowman,       │
  * │         pillow                                                                               │
@@ -173,7 +173,7 @@ export const ITEM_ATTRS: Record<ItemId, ItemAttr> = {
   mitten: a('purple', ['clothing', 'cold'], 'rękawiczka', 'f', 'mitten', { gen: 'rękawiczki' }),
   cup: a('blue', ['kitchen'], 'kubeczek', 'm', 'cup', { shapeAmbiguous: true, gen: 'kubeczka' }),
   spoon: a('grey', ['kitchen'], 'łyżeczka', 'f', 'spoon', { shapeAmbiguous: true, gen: 'łyżeczki' }),
-  toothbrush: a('green', ['bath'], 'szczoteczka', 'f', 'toothbrush', { gen: 'szczoteczki' }),
+  toothbrush: a('blue', ['bath'], 'szczoteczka', 'f', 'toothbrush', { gen: 'szczoteczki' }),
   soap: a('pink', ['bath'], 'mydełko', 'n', 'soap', { outline: 'rectangle', gen: 'mydełka' }),
   bed: a('blue', ['bedtime', 'household'], 'łóżeczko', 'n', 'bed', { shapeAmbiguous: true, gen: 'łóżeczka' }),
   pillow: a('white', ['bedtime', 'household'], 'poduszka', 'f', 'pillow', { shapeAmbiguous: true, gen: 'poduszki' }),
@@ -200,13 +200,13 @@ export const ITEM_ATTRS: Record<ItemId, ItemAttr> = {
   // ── v0.2 additions ────────────────────────────────────────────────────────────────────────
   gift: a('red', ['toy'], 'prezent', 'm', 'present', { outline: 'square', gen: 'prezentu', acc: 'prezent' }),
   block: a('blue', ['toy'], 'klocek', 'm', 'block', { outline: 'square', gen: 'klocka', acc: 'klocek' }),
-  party_hat: a('purple', ['toy', 'clothing'], 'urodzinowa czapeczka', 'f', 'party hat', { outline: 'triangle', gen: 'urodzinowej czapeczki', acc: 'urodzinową czapeczkę' }),
+  party_hat: a('blue', ['toy', 'clothing'], 'urodzinowa czapeczka', 'f', 'party hat', { outline: 'triangle', gen: 'urodzinowej czapeczki', acc: 'urodzinową czapeczkę' }),
   crow: a('black', ['animal', 'wild', 'bird'], 'wrona', 'f', 'crow'),
   hay: a('yellow', ['food', 'farm'], 'siano', 'n', 'hay', { shapeAmbiguous: true, acc: 'siano' }),
   bird: a('blue', ['animal', 'wild', 'bird'], 'ptaszek', 'm', 'bird'),
   kite: a('orange', ['toy', 'sky'], 'latawiec', 'm', 'kite', { shapeAmbiguous: true, gen: 'latawca', acc: 'latawiec' }),
   rainbow: a('red', ['weather', 'sky'], 'tęcza', 'f', 'rainbow', { colorFair: false, color2: 'blue', shapeAmbiguous: true, acc: 'tęczę' }),
-  sandwich: a('brown', ['food'], 'kanapka', 'f', 'sandwich', { shapeAmbiguous: true, gen: 'kanapki', acc: 'kanapkę' }),
+  sandwich: a('yellow', ['food'], 'kanapka', 'f', 'sandwich', { shapeAmbiguous: true, gen: 'kanapki', acc: 'kanapkę' }),
   cake: a('pink', ['food', 'toy'], 'torcik', 'm', 'cake', { shapeAmbiguous: true, gen: 'torcika', acc: 'torcik' }),
   bucket: a('yellow', ['toy'], 'wiaderko', 'n', 'bucket', { shapeAmbiguous: true, gen: 'wiaderka', acc: 'wiaderko' }),
   shovel: a('red', ['toy'], 'łopatka', 'f', 'spade', { gen: 'łopatki', acc: 'łopatkę' }),

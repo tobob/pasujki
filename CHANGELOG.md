@@ -6,6 +6,12 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+### Changed
+- 35 pictures updated to the newest Pastelki versions (giraffe, zebra, lion, elephant, farm animals, birds and more); the toothbrush and the party hat are now blue, the sandwich yellow, as in Pastelki.
+
+### Fixed
+- Android: after a solved round the previous round's pictures no longer flash for a moment before the next round appears; the board fades in only once the new pictures are drawn.
+
 ## [1.0.4] - 2026-12-07
 
 ### Changed

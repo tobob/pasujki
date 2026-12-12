@@ -67,6 +67,7 @@ export function GameBoard({ level, showHints, onFinished }: Props) {
   const [touchTick, setTouchTick] = useState(0);
   const mistakes = useRef(0);
   const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
+  const fadeInPending = useRef(false);
 
   const locked = useSharedValue(false);
   const tx = useSharedValue(0);
@@ -163,12 +164,30 @@ export function GameBoard({ level, showHints, onFinished }: Props) {
       setCelebrating(null);
       setMisses(0);
       setIdleHint(false);
+      // The fade-in starts only once the NEW round is on screen (effect below). Starting it here showed the
+      // previous round's pictures for ~200 ms on Android while the new SVGs were still being built (Bob 2026-12-12).
+      fadeInPending.current = true;
       setRoundIndex(roundIndex + 1);
-      locked.set(false);
-      boardOpacity.set(withTiming(1, { duration: MOTION.roundFadeIn, easing: MOTION.easeOut }));
-      scale.set(withTiming(1, { duration: MOTION.roundFadeIn, easing: MOTION.easeOut }));
     });
   };
+
+  useEffect(() => {
+    if (!fadeInPending.current) return;
+    fadeInPending.current = false;
+    // The new round is committed; wait two frames so the native side has drawn it, then reveal it.
+    let second = 0;
+    const first = requestAnimationFrame(() => {
+      second = requestAnimationFrame(() => {
+        locked.set(false);
+        boardOpacity.set(withTiming(1, { duration: MOTION.roundFadeIn, easing: MOTION.easeOut }));
+        scale.set(withTiming(1, { duration: MOTION.roundFadeIn, easing: MOTION.easeOut }));
+      });
+    });
+    return () => {
+      cancelAnimationFrame(first);
+      cancelAnimationFrame(second);
+    };
+  }, [roundIndex, locked, boardOpacity, scale]);
 
   /** Success in quadrant `index`: the prompt settles into it and the picture celebrates. */
   const succeed = (index: number, guided: boolean) => {
