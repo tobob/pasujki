@@ -52,3 +52,4 @@ Spokojna gra w dopasowywanie dla dzieci 2–4 lat. Ekran podzielony na 4 ćwiart
 - 2026-11-23 15:18 — release 1.0.4 nieudany: EAS odmówił buildu (limit iOS buildów planu Free wyczerpany do 2026-12-01), nic nie wysłano; commit Release 1.0.4 cofnięty, Unreleased + What's New gotowe na ponowny release
 - 2026-12-07 20:07 — wersja 1.0.3 → 1.0.4 (każdy upload do sklepu = nowa wersja): Small improvements and fixes.
 - 2026-12-07 20:07 — build android (production) wysłany na EAS
+- 2026-12-12 17:59 — wersja 1.0.4 → 1.0.5 (każdy upload do sklepu = nowa wersja): Refreshed pictures and small improvements.

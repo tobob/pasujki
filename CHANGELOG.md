@@ -6,6 +6,8 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+## [1.0.5] - 2026-12-12
+
 ### Changed
 - 35 pictures updated to the newest Pastelki versions (giraffe, zebra, lion, elephant, farm animals, birds and more); the toothbrush and the party hat are now blue, the sandwich yellow, as in Pastelki.
 
