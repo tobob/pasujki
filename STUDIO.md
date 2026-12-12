@@ -55,3 +55,4 @@ Spokojna gra w dopasowywanie dla dzieci 2–4 lat. Ekran podzielony na 4 ćwiart
 - 2026-12-12 17:59 — wersja 1.0.4 → 1.0.5 (każdy upload do sklepu = nowa wersja): Refreshed pictures and small improvements.
 - 2026-12-12 17:59 — build ios (production) wysłany na EAS
 - 2026-12-12 18:02 — build android 1.0.5 (production) wysłany na EAS ręcznie (ta sama wersja co iOS, bez podbijania): 27055b0e; do zamkniętego testu wgrywa Bob / Chrome (brak konta serwisowego Play w EAS)
+- 2026-12-12 — 1.0.5 (9) wysłane do App Review przez Chrome/iris (What's New w 12 językach, notatki z 1.0.3); automatyczne wydanie po akceptacji. Android 1.0.5 (versionCode 3) gotowy na EAS, czeka na eas submit do testu zamkniętego.
