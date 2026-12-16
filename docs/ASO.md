@@ -40,7 +40,7 @@ choices above are safe either way, because every set is useful in its primary st
 
 | Locale | Title | Subtitle | Keywords |
 |---|---|---|---|
-| pl | Pasujki: gry dla dzieci 2+ | Nauka kolorów i kształtów | `maluch,przedszkolak,kolory,kształty,dopasowywanie,zwierzęta,układanka,edukacyjne,latka,cienie,pary,3` |
+| pl | Pasujki: gry dla dzieci 2+ | Nauka kolorów i kształtów | `maluch,przedszkolak,dopasowywanie,zwierzęta,układanka,edukacyjne,latka,cienie,pary,3,logika,zagadki` |
 | en-US | Pasujki: Toddler Matching Game | Calm colors & shapes, ages 2-5 | `kids,preschool,baby,learning,puzzle,educational,year,old,3,4,animal,sorting,shadow,pattern,logic,tot` |
 | en-GB | Pasujki: Toddler Matching Game | Calm colours & shapes, age 2-5 | `kids,preschool,nursery,baby,learning,puzzle,educational,year,old,3,4,animal,sorting,shadow,pattern` |
 | de-DE | Pasujki: Lernspiel ab 2 Jahren | Ruhig Farben und Formen lernen | `kinderspiele,kleinkind,kinder,baby,spiele,zuordnen,kita,kindergarten,tiere,puzzle,vorschule,schatten` |
