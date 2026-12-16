@@ -6,6 +6,9 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+### Fixed
+- The top buttons stay clear of the window controls when Pasujki runs in a resizable window on iPad, and clear of the folded iPhone Duo's rounded corners.
+
 ## [1.0.5] - 2026-12-12
 
 ### Changed
