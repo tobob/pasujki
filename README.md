@@ -13,6 +13,11 @@
 </p>
 
 <p align="center">
+  <a href="https://apps.apple.com/app/id6835474239"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" height="48" alt="Download on the App Store" /></a><br/>
+  <a href="https://pastelki.club/en/apps/pasujki?utm_source=github&utm_medium=readme&utm_campaign=pasujki">pastelki.club/en/apps/pasujki</a>
+</p>
+
+<p align="center">
   <img src="docs/images/screen-2colours.png" width="190" alt="Colours round: drag the colour to the matching item" />
   <img src="docs/images/screen-3shadows.png" width="190" alt="Shadows round: whose shadow is this?" />
   <img src="docs/images/screen-5who.png" width="190" alt="Who goes with whom: mother and baby animals" />
