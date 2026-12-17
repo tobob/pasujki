@@ -60,3 +60,4 @@ Spokojna gra w dopasowywanie dla dzieci 2–4 lat. Ekran podzielony na 4 ćwiart
 - 2026-12-17 10:59 — build ios (production) wysłany na EAS
 - 2026-12-17 11:05 — metadata:push 1.0.6 (bez apple.review)
 - 2026-12-17 — 1.0.6 (10) wysłane do App Review przez Chrome/iris: nowe zrzuty iPhone 6.9", iPad 13" i APP_IPHONE_DUO (12 języków), teksty z metadata:push; automatyczne wydanie po akceptacji. Android z układem poziomym jeszcze nie wydany.
+- 2026-12-17 13:45 — 2026-12-17 - Google Play: tablet screenshots 7" and 10" (portrait, Android emulator, pl + en) pushed to all listings via the API (additive); audit, text/graphic proposals and production checklist in docs/PLAY_ASO.md (proposals not live, waiting for Bob).
