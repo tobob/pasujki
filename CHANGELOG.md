@@ -8,6 +8,7 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ### Fixed
 - The top buttons stay clear of the window controls when Pasujki runs in a resizable window on iPad, and clear of the folded iPhone Duo's rounded corners.
+- Pasujki now turns with the iPad and fills the unfolded iPhone Duo instead of showing a small portrait picture with black bars: the start screen, the map, the levels and the Well done screen have landscape layouts, and a game keeps its place when the device turns or the window is resized.
 
 ## [1.0.5] - 2026-12-12
 
