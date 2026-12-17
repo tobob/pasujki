@@ -1,5 +1,6 @@
 /**
- * Grown-ups' area overlays: the one-time "Do you like Pasujki?" card and the "Not really" follow-up.
+ * Grown-ups' area overlays: the one-time "Do you like Pasujki?" card, the "Not really" follow-up and the notice
+ * before a web page opens in the browser (LeaveNotice: Cancel / Open).
  *
  * Drawn as absolutely positioned, animated overlays inside the screen (not RN <Modal>): the StoreKit
  * rating sheet, the store or the browser opens right after a tap here, and on Fabric a system sheet
@@ -7,7 +8,7 @@
  * Render them last in the screen's root view. Android back = "Not now".
  */
 import { useEffect, type ReactNode } from 'react';
-import { BackHandler, Pressable, StyleSheet, View } from 'react-native';
+import { BackHandler, Platform, Pressable, StyleSheet, View } from 'react-native';
 import Animated, { FadeIn, FadeOut } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -81,6 +82,23 @@ export function NotReallyCard({ onTellUs, onRate, onClose }: { onTellUs: () => v
         <PillButton label={t.tellUs} kind="primary" onPress={onTellUs} />
         <PillButton label={t.rateShort(STORE_NAME)} onPress={onRate} />
         <PillButton label={t.notNow} kind="quiet" onPress={onClose} />
+      </View>
+    </Overlay>
+  );
+}
+
+/** Before a web page opens: it opens in the browser (Safari on iOS), outside the app. `url` is shown without the scheme and query. */
+export function LeaveNotice({ url, onOpen, onClose }: { url: string; onOpen: () => void; onClose: () => void }) {
+  const shown = url.replace(/^https?:\/\//, '').replace(/[?#].*$/, '');
+  return (
+    <Overlay onClose={onClose}>
+      <AppText style={styles.title} accessibilityRole="header">
+        {t.leaveTitle}
+      </AppText>
+      <AppText style={styles.body}>{Platform.OS === 'ios' ? t.leaveIos(shown) : t.leaveAndroid(shown)}</AppText>
+      <View style={styles.buttons}>
+        <PillButton label={t.open} kind="primary" onPress={onOpen} />
+        <PillButton label={t.cancel} kind="quiet" onPress={onClose} />
       </View>
     </Overlay>
   );

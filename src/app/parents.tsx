@@ -4,12 +4,12 @@ import { useEffect, useRef, useState } from 'react';
 import { Alert, ScrollView, StyleSheet, Switch, View } from 'react-native';
 
 import { AppText } from '@/components/app-text';
-import { LikePrompt, NotReallyCard, PillButton } from '@/components/feedback-overlays';
+import { LeaveNotice, LikePrompt, NotReallyCard, PillButton } from '@/components/feedback-overlays';
 import { ParentalGate } from '@/components/parental-gate';
 import { Screen } from '@/components/screen';
 import { TopBar } from '@/components/top-bar';
 import { RADIUS, TONE } from '@/constants/ui';
-import { markReviewAnswered, openExternal, openFeedback, openWriteReview, rateAfterYes, recordGrownUpsVisit, siteUrl, snoozeReview, STORE_NAME, YOUTUBE_URL } from '@/feedback/review';
+import { appPageUrl, feedbackUrl, markReviewAnswered, openExternal, openWriteReview, rateAfterYes, recordGrownUpsVisit, siteUrl, snoozeReview, STORE_NAME, YOUTUBE_URL } from '@/feedback/review';
 import { devGate } from '@/game/engine/dev';
 import { useMusic } from '@/hooks/use-music';
 import { PRIVACY_ALL, t } from '@/i18n';
@@ -32,6 +32,8 @@ export default function Parents() {
   useMusic(null);
   const [passed, setPassed] = useState(devGate() === 'open');
   const [card, setCard] = useState<'like' | 'notReally' | null>(null);
+  /** a web page waiting for the grown-up's Open in the browser notice */
+  const [leave, setLeave] = useState<string | null>(null);
   /** Result of counting this visit (counted once, even if the effect runs twice in dev). */
   const ask = useRef<boolean | null>(null);
 
@@ -63,6 +65,11 @@ export default function Parents() {
   const leaveWith = (open: () => void) => {
     setCard(null);
     setTimeout(open, 350);
+  };
+  // Web pages (pastelki.club) first show the browser notice; Open closes it, then hands the page to the browser.
+  const askToOpen = (url: string) => {
+    setCard(null);
+    setLeave(url);
   };
 
   const confirmReset = () =>
@@ -123,15 +130,22 @@ export default function Parents() {
             ))}
 
             <View style={styles.card}>
+              <AppText style={styles.h2}>{t.siteTitle}</AppText>
+              <PillButton label={t.siteSupport} onPress={() => askToOpen(appPageUrl('support'))} />
+              <PillButton label={t.sitePrivacy} onPress={() => askToOpen(appPageUrl('privacy'))} />
+              <PillButton label={t.siteTerms} onPress={() => askToOpen(appPageUrl('terms'))} />
+            </View>
+
+            <View style={styles.card}>
               <PillButton label={t.rateApp(STORE_NAME)} onPress={openWriteReview} />
-              <PillButton label={t.feedbackButton} onPress={() => openFeedback(null)} />
+              <PillButton label={t.feedbackButton} onPress={() => askToOpen(feedbackUrl(null))} />
               <AppText style={styles.linkNote}>{t.linksNote}</AppText>
             </View>
 
             <View style={styles.card}>
               <AppText style={styles.h2}>{t.moreTitle}</AppText>
               <PillButton label={t.moreYoutube} onPress={() => openExternal(YOUTUBE_URL)} />
-              <PillButton label={t.moreSite} onPress={() => openExternal(siteUrl())} />
+              <PillButton label={t.moreSite} onPress={() => askToOpen(siteUrl())} />
               <AppText style={styles.linkNote}>{t.moreNote}</AppText>
             </View>
           </ScrollView>
@@ -140,9 +154,20 @@ export default function Parents() {
       {passed && card === 'like' ? <LikePrompt onYes={likeYes} onNo={likeNo} onLater={likeLater} /> : null}
       {passed && card === 'notReally' ? (
         <NotReallyCard
-          onTellUs={() => leaveWith(() => openFeedback(false))}
+          onTellUs={() => askToOpen(feedbackUrl(false))}
           onRate={() => leaveWith(openWriteReview)}
           onClose={() => setCard(null)}
+        />
+      ) : null}
+      {passed && leave ? (
+        <LeaveNotice
+          url={leave}
+          onOpen={() => {
+            const url = leave;
+            setLeave(null);
+            setTimeout(() => openExternal(url), 350);
+          }}
+          onClose={() => setLeave(null)}
         />
       ) : null}
     </View>

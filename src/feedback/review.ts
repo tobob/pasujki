@@ -64,6 +64,12 @@ export function siteUrl(): string {
   return `https://pastelki.club/${lang}/?utm_source=pasujki`;
 }
 
+/** This app's own pages on pastelki.club (support, privacy, terms), in the UI language (English if the site has none). */
+export function appPageUrl(page: 'support' | 'privacy' | 'terms'): string {
+  const lang = SITE_LANGS.includes(LANG) ? LANG : 'en';
+  return `https://pastelki.club/${lang}/apps/pasujki/${page}`;
+}
+
 /** Opens one of the links above in the external browser (never an in-app web view). Never throws. */
 export async function openExternal(url: string): Promise<void> {
   try {

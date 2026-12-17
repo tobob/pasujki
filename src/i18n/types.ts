@@ -46,6 +46,15 @@ export type UiStrings = {
   moreYoutube: string;
   moreSite: string;
   moreNote: string;
+  /** Grown-ups' "On our website" (support, privacy, terms on pastelki.club) and the notice before any web page opens. */
+  siteTitle: string;
+  siteSupport: string;
+  sitePrivacy: string;
+  siteTerms: string;
+  leaveTitle: string;
+  leaveIos: (url: string) => string;
+  leaveAndroid: (url: string) => string;
+  open: string;
   likeTitle: string;
   likeYes: string;
   likeNo: string;
