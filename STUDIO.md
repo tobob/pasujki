@@ -57,3 +57,6 @@ Spokojna gra w dopasowywanie dla dzieci 2–4 lat. Ekran podzielony na 4 ćwiart
 - 2026-12-12 18:02 — build android 1.0.5 (production) wysłany na EAS ręcznie (ta sama wersja co iOS, bez podbijania): 27055b0e; do zamkniętego testu wgrywa Bob / Chrome (brak konta serwisowego Play w EAS)
 - 2026-12-12 — 1.0.5 (9) wysłane do App Review przez Chrome/iris (What's New w 12 językach, notatki z 1.0.3); automatyczne wydanie po akceptacji. Android 1.0.5 (versionCode 3) gotowy na EAS, czeka na eas submit do testu zamkniętego.
 - 2026-12-17 10:59 — wersja 1.0.5 → 1.0.6 (każdy upload do sklepu = nowa wersja): Now in landscape too: on iPad and on an unfolded iPhone the app fills the whole screen. Plus small fixes.
+- 2026-12-17 10:59 — build ios (production) wysłany na EAS
+- 2026-12-17 11:05 — metadata:push 1.0.6 (bez apple.review)
+- 2026-12-17 — 1.0.6 (10) wysłane do App Review przez Chrome/iris: nowe zrzuty iPhone 6.9", iPad 13" i APP_IPHONE_DUO (12 języków), teksty z metadata:push; automatyczne wydanie po akceptacji. Android z układem poziomym jeszcze nie wydany.
