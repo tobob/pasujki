@@ -1,7 +1,7 @@
 import Constants from 'expo-constants';
 import { router } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
-import { Alert, ScrollView, StyleSheet, Switch, View } from 'react-native';
+import { Alert, ScrollView, StyleSheet, Switch, View, type ScrollViewInstance } from 'react-native';
 
 import { AppText } from '@/components/app-text';
 import { LeaveNotice, LikePrompt, NotReallyCard, PillButton } from '@/components/feedback-overlays';
@@ -10,7 +10,7 @@ import { Screen } from '@/components/screen';
 import { TopBar } from '@/components/top-bar';
 import { RADIUS, TONE } from '@/constants/ui';
 import { appPageUrl, feedbackUrl, markReviewAnswered, openExternal, openWriteReview, rateAfterYes, recordGrownUpsVisit, siteUrl, snoozeReview, STORE_NAME, YOUTUBE_URL } from '@/feedback/review';
-import { devGate } from '@/game/engine/dev';
+import { devGate, devSite } from '@/game/engine/dev';
 import { useMusic } from '@/hooks/use-music';
 import { PRIVACY_ALL, t } from '@/i18n';
 import { resetProgress, updateSettings, useSettings, type Settings } from '@/storage/store';
@@ -33,9 +33,17 @@ export default function Parents() {
   const [passed, setPassed] = useState(devGate() === 'open');
   const [card, setCard] = useState<'like' | 'notReally' | null>(null);
   /** a web page waiting for the grown-up's Open in the browser notice */
-  const [leave, setLeave] = useState<string | null>(null);
+  const [leave, setLeave] = useState<string | null>(() => {
+    const site = devSite();
+    return site ? appPageUrl(site) : null;
+  });
   /** Result of counting this visit (counted once, even if the effect runs twice in dev). */
   const ask = useRef<boolean | null>(null);
+  const scroll = useRef<ScrollViewInstance>(null);
+  // DEV screenshots: a dev script with `site` also scrolls to the last cards (src/game/engine/dev.ts)
+  useEffect(() => {
+    if (passed && devSite()) setTimeout(() => scroll.current?.scrollToEnd({ animated: false }), 600);
+  }, [passed]);
 
   // One visit = one pass through the gate. On the 6th visit the "Do you like Pasujki?" card appears once,
   // a moment after the screen settles (src/feedback/review.ts holds the rules).
@@ -87,7 +95,7 @@ export default function Parents() {
             <ParentalGate onPass={() => setPassed(true)} onFail={() => router.back()} />
           </View>
         ) : (
-          <ScrollView contentContainerStyle={styles.content}>
+          <ScrollView ref={scroll} contentContainerStyle={styles.content}>
             <AppText style={styles.h1}>{t.parents}</AppText>
 
             <View style={styles.card}>
