@@ -1,5 +1,5 @@
 import { router } from 'expo-router';
-import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 
 import { ItemArt } from '@/art';
 import { AppText } from '@/components/app-text';
@@ -18,11 +18,15 @@ export default function WorldMap() {
   useMusic('menu_loop');
   const progress = useProgress();
   const settings = useSettings();
+  // landscape with room (rotated iPad, the unfolded iPhone Duo): the worlds in two columns
+  const { width, height } = useWindowDimensions();
+  const two = width > height * 1.15 && width >= 760;
+  const cardW = two ? (Math.min(width - 80, 1100) - 40 - 18) / 2 : undefined;
 
   return (
     <Screen>
       <TopBar onBack={() => router.back()} icon="home" backLabel={t.start} />
-      <ScrollView contentContainerStyle={styles.list}>
+      <ScrollView contentContainerStyle={[styles.list, two && styles.listTwo]}>
         {WORLDS.map((world) => {
           const open = isWorldUnlocked(world, progress, settings);
           const { earned, max } = worldStars(world, progress);
@@ -40,6 +44,7 @@ export default function WorldMap() {
               style={({ pressed }) => [
                 styles.card,
                 { backgroundColor: world.tint },
+                cardW !== undefined && { width: cardW },
                 !open && styles.locked,
                 pressed && styles.pressed,
               ]}
@@ -69,6 +74,7 @@ export default function WorldMap() {
 
 const styles = StyleSheet.create({
   list: { padding: 20, gap: 18, width: '100%', maxWidth: 640, alignSelf: 'center' },
+  listTwo: { maxWidth: 1100, flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center' },
   card: {
     flexDirection: 'row',
     alignItems: 'center',

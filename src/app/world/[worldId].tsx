@@ -1,5 +1,5 @@
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
-import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 
 import { ItemArt } from '@/art';
 import { Icon, StarIcon } from '@/components/icons';
@@ -18,12 +18,15 @@ export default function WorldScreen() {
   const world = findWorld(Number(worldId));
   const progress = useProgress();
   const settings = useSettings();
+  // landscape: wider rows (six levels a row on a rotated iPad) so the grid fits the lower screen
+  const { width, height } = useWindowDimensions();
+  const land = width > height * 1.15;
   if (!world) return <Redirect href="/map" />;
 
   return (
     <Screen tint={world.tint}>
       <TopBar onBack={() => router.back()} title={worldTitle(world)} />
-      <ScrollView contentContainerStyle={styles.grid}>
+      <ScrollView contentContainerStyle={[styles.grid, land && { maxWidth: 1060 }]}>
         {world.levels.map((level) => {
           const open = isLevelUnlocked(level, progress, settings);
           const stars = progress.stars[level.id] ?? 0;

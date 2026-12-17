@@ -1,6 +1,6 @@
 import { router } from 'expo-router';
 import { useEffect } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { StyleSheet, useWindowDimensions, View } from 'react-native';
 import Animated, {
   cancelAnimation,
   useAnimatedStyle,
@@ -38,6 +38,11 @@ export default function Home() {
     return () => cancelAnimation(breath);
   }, [reduceMotion, breath]);
   const breathStyle = useAnimatedStyle(() => ({ transform: [{ scale: breath.value }] }));
+  // landscape (rotated iPad, the iPhone Duo folded on its side or unfolded): title and friends on the left, the play
+  // button over the map on the right, so everything fits the lower screen
+  const { width, height } = useWindowDimensions();
+  const land = width > height * 1.15;
+  const playSize = Math.round(Math.max(120, Math.min(168, height * 0.36)));
 
   const play = () => {
     const id = continueLevelId(progress, settings);
@@ -52,27 +57,31 @@ export default function Home() {
         </SoftButton>
       </View>
 
-      <View style={styles.center}>
-        <AppText style={styles.title}>Pasujki</AppText>
-        <View style={styles.friends}>
-          {FRIENDS.map((id, i) => (
-            <View key={id} style={[styles.friend, { backgroundColor: UI.quadrant[i] }]}>
-              <ItemArt id={id} size={56} />
-            </View>
-          ))}
+      <View style={[styles.center, land && styles.centerLand]}>
+        <View style={styles.group}>
+          <AppText style={styles.title}>Pasujki</AppText>
+          <View style={styles.friends}>
+            {FRIENDS.map((id, i) => (
+              <View key={id} style={[styles.friend, { backgroundColor: UI.quadrant[i] }]}>
+                <ItemArt id={id} size={56} />
+              </View>
+            ))}
+          </View>
         </View>
 
-        <Animated.View style={breathStyle}>
-          <SoftButton size={168} color={TONE.play} onPress={play} accessibilityLabel={t.play}>
-            <View style={styles.playNudge}>
-              <Icon name="play" size={84} color={TONE.card} />
-            </View>
-          </SoftButton>
-        </Animated.View>
+        <View style={styles.group}>
+          <Animated.View style={breathStyle}>
+            <SoftButton size={playSize} color={TONE.play} onPress={play} accessibilityLabel={t.play}>
+              <View style={styles.playNudge}>
+                <Icon name="play" size={playSize / 2} color={TONE.card} />
+              </View>
+            </SoftButton>
+          </Animated.View>
 
-        <SoftButton size={84} onPress={() => router.push('/map')} accessibilityLabel={t.map}>
-          <Icon name="map" size={40} color={TONE.muted} />
-        </SoftButton>
+          <SoftButton size={84} onPress={() => router.push('/map')} accessibilityLabel={t.map}>
+            <Icon name="map" size={40} color={TONE.muted} />
+          </SoftButton>
+        </View>
       </View>
     </Screen>
   );
@@ -82,6 +91,8 @@ const styles = StyleSheet.create({
   screen: { paddingHorizontal: 16 },
   corner: { alignItems: 'flex-end', paddingTop: 8, paddingRight: 4 },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: 36 },
+  centerLand: { flexDirection: 'row', gap: 48 },
+  group: { alignItems: 'center', gap: 36 },
   title: { fontSize: 44, fontWeight: '700', letterSpacing: 0.5, color: TONE.text },
   friends: { flexDirection: 'row', gap: 12 },
   friend: { width: 72, height: 72, borderRadius: 24, alignItems: 'center', justifyContent: 'center' },

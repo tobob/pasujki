@@ -3,7 +3,7 @@
     "name": "Pasujki",
     "slug": "pasujki",
     "version": "1.0.5",
-    "orientation": "portrait",
+    "orientation": "default",
     "icon": "./assets/images/icon.png",
     "scheme": "pasujki",
     "userInterfaceStyle": "light",
@@ -58,8 +58,7 @@
             ]
           }
         ]
-      },
-      "requireFullScreen": true
+      }
     },
     "android": {
       "adaptiveIcon": {
