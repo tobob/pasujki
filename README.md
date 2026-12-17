@@ -6,9 +6,9 @@
 
 <p align="center">
   A calm matching game for children aged 2–5. Offline, no ads, no purchases, no data collected.<br/>
-  <a href="https://tobob.github.io/pasujki-site/">Website</a> ·
-  <a href="https://tobob.github.io/pasujki-site/privacy/">Privacy</a> ·
-  <a href="https://tobob.github.io/pasujki-site/terms/">Terms</a> ·
+  <a href="https://pastelki.club/en/apps/pasujki/support">Website</a> ·
+  <a href="https://pastelki.club/en/apps/pasujki/privacy">Privacy</a> ·
+  <a href="https://pastelki.club/en/apps/pasujki/terms">Terms</a> ·
   <a href="https://pastelki.club/en/apps/pasujki">Pasujki on Pastelki: free SVG pictures and apps for kids — pastelki.club</a>
 </p>
 
@@ -135,11 +135,7 @@ tools/audio/.venv/bin/pip install -r tools/audio/requirements.txt
 tools/audio/.venv/bin/python tools/audio/generate.py
 ```
 
-**The website** ([tobob.github.io/pasujki-site](https://tobob.github.io/pasujki-site/)) is generated from the same texts as the app, so the privacy policy on the web and in the app always match. Pass the path to a checkout of `tobob/pasujki-site`:
-
-```bash
-npm run site -- ../pasujki-site
-```
+**The website**: support, privacy policy and terms live on pastelki.club, [pastelki.club/en/apps/pasujki/support](https://pastelki.club/en/apps/pasujki/support) (`/{lang}/apps/pasujki/privacy`, `/terms`). Their texts are in the [Pastelki](https://pastelki.club) repo (`frontend/src/data/app-legal/pasujki.json`); a change to the privacy text in the app goes there too. The old `tobob/pasujki-site` (GitHub Pages) only redirects; `tools/site/gen-site.ts` is kept for history.
 
 ## Contributing
 

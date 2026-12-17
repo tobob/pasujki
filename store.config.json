@@ -66,8 +66,8 @@
           "zagadki"
         ],
         "promoText": "Zima w Pasujkach: płatek śniegu, rękawiczka, szalik i pingwin na krze. Działa bez internetu, więc przyda się w świątecznej podróży. Bez reklam i bez zbierania danych.",
-        "supportUrl": "https://tobob.github.io/pasujki-site/",
-        "privacyPolicyUrl": "https://tobob.github.io/pasujki-site/privacy/",
+        "supportUrl": "https://pastelki.club/pl/apps/pasujki/support",
+        "privacyPolicyUrl": "https://pastelki.club/pl/apps/pasujki/privacy",
         "screenshots": {
           "APP_IPHONE_67": [
             "store/screenshots/pl/iphone69_2colours.png",
@@ -86,7 +86,7 @@
             "store/screenshots/pl/ipad13_1home.png"
           ]
         },
-        "marketingUrl": "https://pastelki.club/?utm_source=pasujki&utm_medium=appstore",
+        "marketingUrl": "https://pastelki.club/pl/apps/pasujki?utm_source=pasujki&utm_medium=appstore",
         "releaseNotes": "Teraz także w poziomie: na iPadzie i na rozłożonym iPhonie aplikacja wypełnia cały ekran. Do tego drobne poprawki."
       },
       "en-US": {
@@ -112,8 +112,8 @@
           "tot"
         ],
         "promoText": "Winter in Pasujki: snowflakes, mittens, a scarf and a penguin on its iceberg. Fully offline, ready for holiday car rides and flights. No ads, no data collected.",
-        "supportUrl": "https://tobob.github.io/pasujki-site/",
-        "privacyPolicyUrl": "https://tobob.github.io/pasujki-site/privacy/",
+        "supportUrl": "https://pastelki.club/en/apps/pasujki/support",
+        "privacyPolicyUrl": "https://pastelki.club/en/apps/pasujki/privacy",
         "screenshots": {
           "APP_IPHONE_67": [
             "store/screenshots/en/iphone69_2colours.png",
@@ -132,7 +132,7 @@
             "store/screenshots/en/ipad13_1home.png"
           ]
         },
-        "marketingUrl": "https://pastelki.club/?utm_source=pasujki&utm_medium=appstore",
+        "marketingUrl": "https://pastelki.club/en/apps/pasujki?utm_source=pasujki&utm_medium=appstore",
         "releaseNotes": "Now in landscape too: on iPad and on an unfolded iPhone the app fills the whole screen. Plus small fixes."
       },
       "en-GB": {
@@ -157,8 +157,8 @@
           "pattern"
         ],
         "promoText": "Winter in Pasujki: snowflakes, mittens, a scarf and a penguin on its iceberg. Fully offline, ready for holiday car journeys and flights. No ads, no data collected.",
-        "supportUrl": "https://tobob.github.io/pasujki-site/",
-        "privacyPolicyUrl": "https://tobob.github.io/pasujki-site/privacy/",
+        "supportUrl": "https://pastelki.club/en/apps/pasujki/support",
+        "privacyPolicyUrl": "https://pastelki.club/en/apps/pasujki/privacy",
         "screenshots": {
           "APP_IPHONE_67": [
             "store/screenshots/en/iphone69_2colours.png",
@@ -177,7 +177,7 @@
             "store/screenshots/en/ipad13_1home.png"
           ]
         },
-        "marketingUrl": "https://pastelki.club/?utm_source=pasujki&utm_medium=appstore",
+        "marketingUrl": "https://pastelki.club/en/apps/pasujki?utm_source=pasujki&utm_medium=appstore",
         "releaseNotes": "Now in landscape too: on iPad and on an unfolded iPhone the app fills the whole screen. Plus small fixes."
       },
       "de-DE": {
@@ -199,8 +199,8 @@
           "schatten"
         ],
         "promoText": "Winter in Pasujki: Schneeflocke, Fäustlinge, Schal und ein Pinguin auf der Eisscholle. Läuft komplett offline, ideal für die Fahrt zu den Feiertagen. Ohne Werbung.",
-        "supportUrl": "https://tobob.github.io/pasujki-site/",
-        "privacyPolicyUrl": "https://tobob.github.io/pasujki-site/privacy/",
+        "supportUrl": "https://pastelki.club/de/apps/pasujki/support",
+        "privacyPolicyUrl": "https://pastelki.club/de/apps/pasujki/privacy",
         "screenshots": {
           "APP_IPHONE_67": [
             "store/screenshots/en/iphone69_2colours.png",
@@ -219,7 +219,7 @@
             "store/screenshots/en/ipad13_1home.png"
           ]
         },
-        "marketingUrl": "https://pastelki.club/?utm_source=pasujki&utm_medium=appstore",
+        "marketingUrl": "https://pastelki.club/de/apps/pasujki?utm_source=pasujki&utm_medium=appstore",
         "releaseNotes": "Jetzt auch im Querformat: Auf dem iPad und auf einem aufgeklappten iPhone füllt die App den ganzen Bildschirm. Dazu kleine Verbesserungen."
       },
       "fr-FR": {
@@ -244,8 +244,8 @@
           "3"
         ],
         "promoText": "L'hiver dans Pasujki : flocon de neige, moufles, écharpe et un pingouin sur sa banquise. Fonctionne hors ligne, idéal pour les trajets des fêtes. Sans publicité.",
-        "supportUrl": "https://tobob.github.io/pasujki-site/",
-        "privacyPolicyUrl": "https://tobob.github.io/pasujki-site/privacy/",
+        "supportUrl": "https://pastelki.club/fr/apps/pasujki/support",
+        "privacyPolicyUrl": "https://pastelki.club/fr/apps/pasujki/privacy",
         "screenshots": {
           "APP_IPHONE_67": [
             "store/screenshots/en/iphone69_2colours.png",
@@ -264,7 +264,7 @@
             "store/screenshots/en/ipad13_1home.png"
           ]
         },
-        "marketingUrl": "https://pastelki.club/?utm_source=pasujki&utm_medium=appstore",
+        "marketingUrl": "https://pastelki.club/fr/apps/pasujki?utm_source=pasujki&utm_medium=appstore",
         "releaseNotes": "Désormais aussi en paysage : sur iPad et sur un iPhone déplié, l'app occupe tout l'écran. Et quelques petites corrections."
       },
       "fr-CA": {
@@ -288,8 +288,8 @@
           "calme"
         ],
         "promoText": "L'hiver dans Pasujki : flocon de neige, mitaines, foulard et un pingouin sur sa banquise. Fonctionne hors ligne, idéal pour les trajets des Fêtes. Sans publicité.",
-        "supportUrl": "https://tobob.github.io/pasujki-site/",
-        "privacyPolicyUrl": "https://tobob.github.io/pasujki-site/privacy/",
+        "supportUrl": "https://pastelki.club/fr/apps/pasujki/support",
+        "privacyPolicyUrl": "https://pastelki.club/fr/apps/pasujki/privacy",
         "screenshots": {
           "APP_IPHONE_67": [
             "store/screenshots/en/iphone69_2colours.png",
@@ -308,7 +308,7 @@
             "store/screenshots/en/ipad13_1home.png"
           ]
         },
-        "marketingUrl": "https://pastelki.club/?utm_source=pasujki&utm_medium=appstore",
+        "marketingUrl": "https://pastelki.club/fr/apps/pasujki?utm_source=pasujki&utm_medium=appstore",
         "releaseNotes": "Désormais aussi en paysage : sur iPad et sur un iPhone déplié, l'app occupe tout l'écran. Et quelques petites corrections."
       },
       "it": {
@@ -331,8 +331,8 @@
           "3"
         ],
         "promoText": "Inverno in Pasujki: fiocco di neve, muffole, sciarpa e un pinguino sull'iceberg. Funziona offline, perfetto per i viaggi delle feste. Senza pubblicità.",
-        "supportUrl": "https://tobob.github.io/pasujki-site/",
-        "privacyPolicyUrl": "https://tobob.github.io/pasujki-site/privacy/",
+        "supportUrl": "https://pastelki.club/it/apps/pasujki/support",
+        "privacyPolicyUrl": "https://pastelki.club/it/apps/pasujki/privacy",
         "screenshots": {
           "APP_IPHONE_67": [
             "store/screenshots/en/iphone69_2colours.png",
@@ -351,7 +351,7 @@
             "store/screenshots/en/ipad13_1home.png"
           ]
         },
-        "marketingUrl": "https://pastelki.club/?utm_source=pasujki&utm_medium=appstore",
+        "marketingUrl": "https://pastelki.club/it/apps/pasujki?utm_source=pasujki&utm_medium=appstore",
         "releaseNotes": "Ora anche in orizzontale: su iPad e su un iPhone aperto l'app riempie tutto lo schermo. In più piccole correzioni."
       },
       "es-ES": {
@@ -374,8 +374,8 @@
           "3"
         ],
         "promoText": "Invierno en Pasujki: copo de nieve, manoplas, bufanda y un pingüino en su iceberg. Funciona sin conexión, ideal para los viajes de Navidad. Sin anuncios.",
-        "supportUrl": "https://tobob.github.io/pasujki-site/",
-        "privacyPolicyUrl": "https://tobob.github.io/pasujki-site/privacy/",
+        "supportUrl": "https://pastelki.club/es/apps/pasujki/support",
+        "privacyPolicyUrl": "https://pastelki.club/es/apps/pasujki/privacy",
         "screenshots": {
           "APP_IPHONE_67": [
             "store/screenshots/en/iphone69_2colours.png",
@@ -394,7 +394,7 @@
             "store/screenshots/en/ipad13_1home.png"
           ]
         },
-        "marketingUrl": "https://pastelki.club/?utm_source=pasujki&utm_medium=appstore",
+        "marketingUrl": "https://pastelki.club/es/apps/pasujki?utm_source=pasujki&utm_medium=appstore",
         "releaseNotes": "Ahora también en horizontal: en el iPad y en un iPhone desplegado la app ocupa toda la pantalla. Además, pequeñas mejoras."
       },
       "es-MX": {
@@ -417,8 +417,8 @@
           "niña"
         ],
         "promoText": "Invierno en Pasujki: copo de nieve, guantes, bufanda y un pingüino en su iceberg. Funciona sin internet, ideal para los viajes de fin de año. Sin anuncios.",
-        "supportUrl": "https://tobob.github.io/pasujki-site/",
-        "privacyPolicyUrl": "https://tobob.github.io/pasujki-site/privacy/",
+        "supportUrl": "https://pastelki.club/es/apps/pasujki/support",
+        "privacyPolicyUrl": "https://pastelki.club/es/apps/pasujki/privacy",
         "screenshots": {
           "APP_IPHONE_67": [
             "store/screenshots/en/iphone69_2colours.png",
@@ -437,7 +437,7 @@
             "store/screenshots/en/ipad13_1home.png"
           ]
         },
-        "marketingUrl": "https://pastelki.club/?utm_source=pasujki&utm_medium=appstore",
+        "marketingUrl": "https://pastelki.club/es/apps/pasujki?utm_source=pasujki&utm_medium=appstore",
         "releaseNotes": "Ahora también en horizontal: en el iPad y en un iPhone desplegado la app ocupa toda la pantalla. Además, pequeñas mejoras."
       },
       "pt-BR": {
@@ -459,8 +459,8 @@
           "3"
         ],
         "promoText": "Férias com o Pasujki: sol, mar, balde e pá. Funciona sem internet, ótimo para viagens de fim de ano. Sem anúncios e sem coleta de dados, para crianças de 2 a 5 anos.",
-        "supportUrl": "https://tobob.github.io/pasujki-site/",
-        "privacyPolicyUrl": "https://tobob.github.io/pasujki-site/privacy/",
+        "supportUrl": "https://pastelki.club/pt/apps/pasujki/support",
+        "privacyPolicyUrl": "https://pastelki.club/pt/apps/pasujki/privacy",
         "screenshots": {
           "APP_IPHONE_67": [
             "store/screenshots/en/iphone69_2colours.png",
@@ -479,7 +479,7 @@
             "store/screenshots/en/ipad13_1home.png"
           ]
         },
-        "marketingUrl": "https://pastelki.club/?utm_source=pasujki&utm_medium=appstore",
+        "marketingUrl": "https://pastelki.club/pt/apps/pasujki?utm_source=pasujki&utm_medium=appstore",
         "releaseNotes": "Agora também na horizontal: no iPad e em um iPhone aberto o app ocupa a tela inteira. E pequenas correções."
       },
       "pt-PT": {
@@ -502,8 +502,8 @@
           "calmo"
         ],
         "promoText": "Inverno no Pasujki: floco de neve, luvas, cachecol e um pinguim no icebergue. Funciona sem internet, ideal para as viagens das festas. Sem anúncios.",
-        "supportUrl": "https://tobob.github.io/pasujki-site/",
-        "privacyPolicyUrl": "https://tobob.github.io/pasujki-site/privacy/",
+        "supportUrl": "https://pastelki.club/pt/apps/pasujki/support",
+        "privacyPolicyUrl": "https://pastelki.club/pt/apps/pasujki/privacy",
         "screenshots": {
           "APP_IPHONE_67": [
             "store/screenshots/en/iphone69_2colours.png",
@@ -522,7 +522,7 @@
             "store/screenshots/en/ipad13_1home.png"
           ]
         },
-        "marketingUrl": "https://pastelki.club/?utm_source=pasujki&utm_medium=appstore",
+        "marketingUrl": "https://pastelki.club/pt/apps/pasujki?utm_source=pasujki&utm_medium=appstore",
         "releaseNotes": "Agora também na horizontal: no iPad e num iPhone aberto a app ocupa o ecrã inteiro. E pequenas correções."
       },
       "nl-NL": {
@@ -545,8 +545,8 @@
           "paren"
         ],
         "promoText": "Winter in Pasujki: sneeuwvlok, wanten, een sjaal en een pinguïn op de ijsschots. Werkt helemaal offline, handig voor onderweg in de feestdagen. Zonder reclame.",
-        "supportUrl": "https://tobob.github.io/pasujki-site/",
-        "privacyPolicyUrl": "https://tobob.github.io/pasujki-site/privacy/",
+        "supportUrl": "https://pastelki.club/nl/apps/pasujki/support",
+        "privacyPolicyUrl": "https://pastelki.club/nl/apps/pasujki/privacy",
         "screenshots": {
           "APP_IPHONE_67": [
             "store/screenshots/en/iphone69_2colours.png",
@@ -565,7 +565,7 @@
             "store/screenshots/en/ipad13_1home.png"
           ]
         },
-        "marketingUrl": "https://pastelki.club/?utm_source=pasujki&utm_medium=appstore",
+        "marketingUrl": "https://pastelki.club/nl/apps/pasujki?utm_source=pasujki&utm_medium=appstore",
         "releaseNotes": "Nu ook liggend: op de iPad en op een opengevouwen iPhone vult de app het hele scherm. Plus kleine verbeteringen."
       }
     }

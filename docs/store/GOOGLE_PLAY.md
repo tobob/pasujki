@@ -10,7 +10,7 @@ Play metadata rules (Store listing help, checked today): the app name is ≤30 c
 ## 1. Store listing
 
 Category: **Game › Educational** (alternative: Puzzle). Tags: pick Kids/Toddler-related, Matching and Puzzle tags from the list.
-Contact: website https://tobob.github.io/pasujki-site/. Email: `<PLAY_CONTACT_EMAIL>` (Play requires one, and it's shown publicly). Privacy policy: https://tobob.github.io/pasujki-site/privacy/.
+Contact: website https://pastelki.club/en/apps/pasujki/support. Email: `<PLAY_CONTACT_EMAIL>` (Play requires one, and it's shown publicly). Privacy policy: https://pastelki.club/en/apps/pasujki/privacy.
 
 ### 1.1 pl-PL (default language)
 
@@ -100,7 +100,7 @@ All illustrations and music were made specially for Pasujki.
 
 | Declaration | Answer |
 |---|---|
-| Privacy policy | https://tobob.github.io/pasujki-site/privacy/ (it is also shown in-app, which Play requires) |
+| Privacy policy | https://pastelki.club/en/apps/pasujki/privacy (it is also shown in-app, which Play requires) |
 | App access | **All functionality is available without special access** (no login) |
 | Ads | **No, my app does not contain ads** |
 | Advertising ID | **No** (the app doesn't use the advertising ID; `com.google.android.gms.permission.AD_ID` is in `blockedPermissions`) |

@@ -11,6 +11,9 @@ import { type Lang, type Policy } from '../../src/i18n/types';
 import { EULA_NAME, EULA_URL, SITE } from './site-text';
 import { SUPPORT } from './support';
 
+// 2026-12-17 (Bob): support, privacy and terms moved to pastelki.club (/{lang}/apps/pasujki/…, texts in the pastelki repo,
+// frontend/src/data/app-legal/pasujki.json); tobob/pasujki-site only redirects there. This generator is kept for its texts' history.
+if (!process.env.FORCE_OLD_SITE) throw new Error('The pasujki site moved to pastelki.club/{lang}/apps/pasujki/: edit the texts in the pastelki repo.');
 const out = process.argv[2];
 if (!out) throw new Error('usage: gen-site.ts <out-dir>');
 

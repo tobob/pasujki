@@ -12,8 +12,8 @@ Ready to paste. Every count below was measured by script (`python3 -c 'print(len
 | Price | Free; no ads |
 | Devices | iPhone + iPad (`supportsTablet: true`), portrait |
 | Copyright | `2026 tobob` |
-| Privacy Policy URL | https://tobob.github.io/pasujki-site/privacy/ |
-| Support URL | https://tobob.github.io/pasujki-site/ (contact through https://github.com/tobob/pasujki-site/issues) |
+| Privacy Policy URL | https://pastelki.club/en/apps/pasujki/privacy |
+| Support URL | https://pastelki.club/en/apps/pasujki/support (contact through https://github.com/tobob/pasujki-site/issues) |
 | Marketing URL | optional; leave empty or reuse the support URL |
 
 Two limits matter most here. Name and Subtitle each allow 2–30 / ≤30 characters. Promotional Text is ≤170 characters and can be edited without a review. Description is ≤4000 characters of plain text. Keywords are ≤100 **bytes**, each keyword must be longer than 2 characters, and the app or company name must not be repeated. What's New isn't shown for the first version. Review Notes are ≤4000 bytes.
@@ -210,7 +210,7 @@ Expected calculated rating: **4+** in every region.
 
 - Choose **Made for Kids** → age range **5 and under**. This is only available when the calculated rating is 4+ or 9+.
 - **Permanent:** once App Review approves the app, this choice can't be changed, and every update must follow the Kids category guidelines (1.3, 5.1.4).
-- Age Suitability URL (optional): leave empty, or use https://tobob.github.io/pasujki-site/.
+- Age Suitability URL (optional): leave empty, or use https://pastelki.club/en/apps/pasujki/support.
 - Not "Override to Higher Age Rating".
 
 ---
@@ -227,7 +227,7 @@ Justification. Apple's definition: data is "collected" when it is transmitted of
 - Progress and settings (stars, unlocked levels, music/sounds/hints/unlock toggles) are stored locally with `expo-sqlite/kv-store` and never leave the device. OS backups (iCloud) are controlled by the user and Apple, not by us.
 - There are no accounts, no sign-in, no permissions requested (no camera, mic, location, photos, contacts or notifications) and no IDFA/ATT.
 - The privacy manifest in `app.json` declares `NSPrivacyTracking: false`, no tracking domains and no collected data types. Only required-reason APIs from RN/Expo are listed: UserDefaults, FileTimestamp, DiskSpace and SystemBootTime.
-- Privacy Policy URL: https://tobob.github.io/pasujki-site/privacy/. The full text is also shown inside the app, in the parents' area.
+- Privacy Policy URL: https://pastelki.club/en/apps/pasujki/privacy. The full text is also shown inside the app, in the parents' area.
 
 Re-check this answer whenever a dependency is added.
 

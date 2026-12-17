@@ -168,7 +168,7 @@ After `npx expo prebuild --clean` (or in the EAS build log), verify: no `NSMicro
 - Keywords: no competitor or trademark names (e.g. Toca Boca, Sago Mini, Pok Pok, Peppa, Montessori as a brand claim), no "free", no prices (2.3.7).
 - Description: describe what's actually there (worlds, drag/tap matching, calm design, offline, no ads/IAP/data). **Avoid unverifiable educational claims** ("boosts IQ", "clinically proven", "recommended by teachers/psychologists") (2.3.1/2.3.7). "Practises colours, shapes and matching" is fine.
 - Screenshots (2.3.3, A8): real gameplay, not splash/title art. Required: iPhone 6.9" (1320×2868 / 1290×2796 / 1260×2736) or 6.5" fallback, plus at least one 6.1"-class (1179×2556 / 1206×2622) per A8's "required device sizes", plus iPad 13" (2064×2752 / 2048×2732) if `supportsTablet`. 1–10 per size, PNG/JPEG, **no alpha**. Must be 4+-appropriate (2.3.8). Don't show Android devices or other stores (2.3.10).
-- Privacy Policy URL (required, A6): `https://tobob.github.io/pasujki-site/privacy/`. Support URL: required in ASC (UNVERIFIED that it can equal the policy page; better a small support page).
+- Privacy Policy URL (required, A6): `https://pastelki.club/en/apps/pasujki/privacy`. Support URL: required in ASC (UNVERIFIED that it can equal the policy page; better a small support page).
 - Optional "Age Suitability URL" (A3) can point to the same site.
 - Localise listing PL + EN.
 
@@ -195,7 +195,7 @@ Guidelines checked (2026-11-19):
 - **Google Play in-app review:** "Your app shouldn't ask the user any questions before or while presenting the rating button or card, including … 'Do you like the app?'" and "should not have a call-to-action option (such as a button) to trigger the API". → On Android we never call the in-app review API: "Yes" and the button open the Play listing (`market://details?id=com.tobob.pasujki`). This is the one deviation from Bob's flow (Yes → `requestReview()` only on iOS).
 - **Expo docs (v58, expo-store-review):** "Don't call `requestReview()` from a button … Don't ask the user questions before or while showing the rating prompt." → Residual risk on iOS: the Yes tap that leads to the prompt is an answer to a question. Apple's 5.6.1 only bans custom prompts, and this pattern is widely accepted, but if a reviewer objects, switch iOS "Yes" to the write-review link like Android (one line in `rateAfterYes`).
 
-### 2.4 Privacy policy (host at `https://tobob.github.io/pasujki-site/privacy/`)
+### 2.4 Privacy policy (host at `https://pastelki.club/en/apps/pasujki/privacy`)
 
 Requirements it must meet: what data is collected (none) and how it's used; third parties (none); retention/deletion; how to revoke consent or request deletion (A1 5.1.1(i)). Developer identity + privacy contact, clearly titled "Privacy Policy", names the app, public non-PDF non-geofenced URL (G5). Replace the `[…]` placeholders (developer name exactly as shown in both store listings, contact e-mail) before publishing.
 
@@ -397,6 +397,6 @@ Host as an **unlisted** video or a file link that works without login (e.g. unli
 - [ ] Parental gate implemented and protecting settings + policy + any link (C-3, C-4)
 - [ ] Proxy test: zero network traffic; airplane mode works end-to-end (C-5)
 - [ ] Full content progression in v1.0 (C-9)
-- [ ] Privacy policy live at tobob.github.io/pasujki-site/privacy/ (PL + EN) and in-app
+- [ ] Privacy policy live at https://pastelki.club/en/apps/pasujki/privacy (PL + EN) and in-app
 - [ ] ASC: age rating (Made for Kids, 5 and under), App Privacy "not collected", screenshots 6.9"/6.1"(/13"), notes + recording link
 - [ ] Play: account + identity verification, closed test 12+ testers × 14 days, Data safety "No", target audience 5 & under, ads No, AD_ID No, IARC, listing assets

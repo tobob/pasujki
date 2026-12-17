@@ -18,8 +18,8 @@ deleted without commit). The App Store text work is in `docs/ASO.md`; this file 
 | 7" tablet screenshots | none | **Fixed 2026-12-17** (see 2) |
 | 10" tablet screenshots | none | **Fixed 2026-12-17** (see 2) |
 | Video | none | Optional |
-| Contact | website `http://tobob.github.io/pasujki-site/` (http, not https), public email set | Change the website to `https://` |
-| Privacy policy | `https://tobob.github.io/pasujki-site/privacy/` answers 200 | OK (the URL in Console is not readable through the API) |
+| Contact | website `http://https://pastelki.club/en/apps/pasujki/support` (http, not https), public email set | Change the website to `https://` |
+| Privacy policy | `https://pastelki.club/en/apps/pasujki/privacy` answers 200 | OK (the URL in Console is not readable through the API) |
 
 Not readable through the API, check in Play Console (expected answers are in `store/play/console-answers.md`):
 category (Games > Educational), tags, target audience (only "5 and under"), Families declarations, Teacher Approved,
@@ -90,8 +90,8 @@ searched.
 
 ### 3.4 Contact details
 
-Website `http://` -> `https://tobob.github.io/pasujki-site/` (Play Console > Store settings, or
-`bin/play details com.tobob.pasujki --website https://tobob.github.io/pasujki-site/`).
+Website `http://` -> `https://pastelki.club/en/apps/pasujki/support` (Play Console > Store settings, or
+`bin/play details com.tobob.pasujki --website https://pastelki.club/en/apps/pasujki/support`).
 
 ## 4. Production launch checklist (in order)
 

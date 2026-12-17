@@ -89,7 +89,7 @@ Aplikacje → Bezpieczeństwo danych:
 | (jeśli pyta) szyfrowanie w tranzycie | nie dotyczy (nic nie jest przesyłane) |
 | (jeśli pyta) możliwość usunięcia danych / URL usuwania konta | nie dotyczy (brak kont; postępy tylko na urządzeniu; strefa rodzica ma „zeruj postępy”) |
 | Znacznik „zobowiązanie do polityki Play Families” (sekcja bezpieczeństwo: grupa docelowa i treść) | **zaznacz**, jeśli Konsola oferuje |
-| URL polityki prywatności | `https://tobob.github.io/pasujki-site/privacy/` |
+| URL polityki prywatności | `https://pastelki.club/en/apps/pasujki/privacy` |
 
 Wynik na stronie sklepu: „Brak zbieranych danych”, „Brak udostępnianych danych”.
 Sprawdzone w kodzie (`src/`): aplikacja sama nie wykonuje żadnych zapytań sieciowych. Jedyne ruchy w sieć to otwarcie linków w zewnętrznej przeglądarce po przejściu bramki: ocena w Google Play, `pastelki.club/<język>/feedback?app=pasujki&version=…&build=…&platform=android[&liked=1|0]`, YouTube, `pastelki.club`. Wersja, numer buildu, platforma, język i ewentualna odpowiedź „czy lubisz” są dopisane do adresu strony formularza (informacja jest w polityce prywatności) — to robi przeglądarka na żądanie rodzica, nie aplikacja. Uznajemy to za brak „zbierania” w sensie Data safety (patrz pytanie otwarte w README). Automatyczna kopia Androida (Auto Backup do Dysku Google użytkownika) nie jest zbieraniem przez dewelopera.
@@ -109,7 +109,7 @@ Sprawdzone w kodzie (`src/`): aplikacja sama nie wykonuje żadnych zapytań siec
 | COVID-19 (śledzenie kontaktów / status) | **Nie** (jeśli ta sekcja jeszcze się pojawia) |
 | Uprawnienia usługi działającej na pierwszym planie (foreground service) | **brak** — `FOREGROUND_SERVICE*` zablokowane, audio w tle wyłączone |
 | Uprawnienia do zdjęć i filmów | nie dotyczy |
-| Polityka prywatności | `https://tobob.github.io/pasujki-site/privacy/` |
+| Polityka prywatności | `https://pastelki.club/en/apps/pasujki/privacy` |
 | Ograniczenie dostępu dla nieletnich / wiek | nie dotyczy (aplikacja dla dzieci) |
 | Deklaracja DSA (handlarz, UE) | wg konta: konto osobiste, nie-handlowiec/handlarz — zdecyduj przy weryfikacji konta (to samo, co w Apple) |
 
@@ -120,7 +120,7 @@ Sprawdzone w kodzie (`src/`): aplikacja sama nie wykonuje żadnych zapytań siec
 | Aplikacja/gra | Gra |
 | Kategoria | **Gry → Edukacyjne** (alternatywa: Logiczne/Puzzle). Powód: gra do dopasowywania kolorów, kształtów i cieni, bez rywalizacji; „Edukacyjne” zgadza się z Apple (Education) i z opisem; miejsce w zakładce dla dzieci wynika z grupy docelowej + Families, nie z kategorii. Jest to zmienialne później. |
 | Tagi | wybierz z listy (max 5): dziecięce/dla maluchów, edukacja (przedszkole), dopasowywanie / układanki, logiczne, offline (te tagi, które Konsola oferuje; nie wymyślaj własnych) |
-| Dane kontaktowe | E-mail: `<publiczny e-mail kontaktowy>` (wymagany, widoczny publicznie). Strona: `https://tobob.github.io/pasujki-site/`. Telefon: opcjonalnie, można pominąć. |
+| Dane kontaktowe | E-mail: `<publiczny e-mail kontaktowy>` (wymagany, widoczny publicznie). Strona: `https://pastelki.club/en/apps/pasujki/support`. Telefon: opcjonalnie, można pominąć. |
 | Zewnętrzny marketing | zostaw włączone (domyślnie) lub wyłącz — bez znaczenia |
 
 ## 9. Główna wersja sklepowa (Obecność w sklepie → Główna wersja)
