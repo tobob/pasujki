@@ -1,19 +1,6 @@
 {
   "_doc": "Store \"What's New\" per store locale (keys = apple.info locales in store.config.json). Edit 'unreleased'; studio build/release moves it to versions[x.y.z] and into store.config.json releaseNotes. Short, friendly, for parents; max 500 characters (Google Play), 4000 (Apple).",
-  "unreleased": {
-    "de-DE": "Jetzt auch im Querformat: Auf dem iPad und auf einem aufgeklappten iPhone füllt die App den ganzen Bildschirm. Dazu kleine Verbesserungen.",
-    "en-GB": "Now in landscape too: on iPad and on an unfolded iPhone the app fills the whole screen. Plus small fixes.",
-    "en-US": "Now in landscape too: on iPad and on an unfolded iPhone the app fills the whole screen. Plus small fixes.",
-    "es-ES": "Ahora también en horizontal: en el iPad y en un iPhone desplegado la app ocupa toda la pantalla. Además, pequeñas mejoras.",
-    "es-MX": "Ahora también en horizontal: en el iPad y en un iPhone desplegado la app ocupa toda la pantalla. Además, pequeñas mejoras.",
-    "fr-CA": "Désormais aussi en paysage : sur iPad et sur un iPhone déplié, l'app occupe tout l'écran. Et quelques petites corrections.",
-    "fr-FR": "Désormais aussi en paysage : sur iPad et sur un iPhone déplié, l'app occupe tout l'écran. Et quelques petites corrections.",
-    "it": "Ora anche in orizzontale: su iPad e su un iPhone aperto l'app riempie tutto lo schermo. In più piccole correzioni.",
-    "nl-NL": "Nu ook liggend: op de iPad en op een opengevouwen iPhone vult de app het hele scherm. Plus kleine verbeteringen.",
-    "pl": "Teraz także w poziomie: na iPadzie i na rozłożonym iPhonie aplikacja wypełnia cały ekran. Do tego drobne poprawki.",
-    "pt-BR": "Agora também na horizontal: no iPad e em um iPhone aberto o app ocupa a tela inteira. E pequenas correções.",
-    "pt-PT": "Agora também na horizontal: no iPad e num iPhone aberto a app ocupa o ecrã inteiro. E pequenas correções."
-  },
+  "unreleased": {},
   "versions": {
     "1.0.2": {
       "pl": "- Poprawa obrazków",
@@ -70,6 +57,20 @@
       "pt-BR": "Imagens renovadas e pequenas melhorias.",
       "pt-PT": "Imagens renovadas e pequenas melhorias.",
       "nl-NL": "Opgefriste plaatjes en kleine verbeteringen."
+    },
+    "1.0.6": {
+      "de-DE": "Jetzt auch im Querformat: Auf dem iPad und auf einem aufgeklappten iPhone füllt die App den ganzen Bildschirm. Dazu kleine Verbesserungen.",
+      "en-GB": "Now in landscape too: on iPad and on an unfolded iPhone the app fills the whole screen. Plus small fixes.",
+      "en-US": "Now in landscape too: on iPad and on an unfolded iPhone the app fills the whole screen. Plus small fixes.",
+      "es-ES": "Ahora también en horizontal: en el iPad y en un iPhone desplegado la app ocupa toda la pantalla. Además, pequeñas mejoras.",
+      "es-MX": "Ahora también en horizontal: en el iPad y en un iPhone desplegado la app ocupa toda la pantalla. Además, pequeñas mejoras.",
+      "fr-CA": "Désormais aussi en paysage : sur iPad et sur un iPhone déplié, l'app occupe tout l'écran. Et quelques petites corrections.",
+      "fr-FR": "Désormais aussi en paysage : sur iPad et sur un iPhone déplié, l'app occupe tout l'écran. Et quelques petites corrections.",
+      "it": "Ora anche in orizzontale: su iPad e su un iPhone aperto l'app riempie tutto lo schermo. In più piccole correzioni.",
+      "nl-NL": "Nu ook liggend: op de iPad en op een opengevouwen iPhone vult de app het hele scherm. Plus kleine verbeteringen.",
+      "pl": "Teraz także w poziomie: na iPadzie i na rozłożonym iPhonie aplikacja wypełnia cały ekran. Do tego drobne poprawki.",
+      "pt-BR": "Agora também na horizontal: no iPad e em um iPhone aberto o app ocupa a tela inteira. E pequenas correções.",
+      "pt-PT": "Agora também na horizontal: no iPad e num iPhone aberto a app ocupa o ecrã inteiro. E pequenas correções."
     }
   }
 }
