@@ -55,6 +55,11 @@ export type UiStrings = {
   leaveIos: (url: string) => string;
   leaveAndroid: (url: string) => string;
   open: string;
+  /** Grown-ups' "Check for updates" (Bob 2026-12-18): the same notice in store wording, then this app's store page. */
+  siteUpdate: string;
+  storeTitle: string;
+  storeIos: (url: string) => string;
+  storeAndroid: (url: string) => string;
   likeTitle: string;
   likeYes: string;
   likeNo: string;

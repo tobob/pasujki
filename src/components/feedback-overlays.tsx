@@ -87,15 +87,16 @@ export function NotReallyCard({ onTellUs, onRate, onClose }: { onTellUs: () => v
   );
 }
 
-/** Before a web page opens: it opens in the browser (Safari on iOS), outside the app. `url` is shown without the scheme and query. */
-export function LeaveNotice({ url, onOpen, onClose }: { url: string; onOpen: () => void; onClose: () => void }) {
+/** Before a web page opens: it opens in the browser (Safari on iOS), outside the app. `url` is shown without the scheme and query.
+ * `store`: this app's own store page ("Check for updates"), the same notice in store wording. */
+export function LeaveNotice({ url, store, onOpen, onClose }: { url: string; store?: boolean; onOpen: () => void; onClose: () => void }) {
   const shown = url.replace(/^https?:\/\//, '').replace(/[?#].*$/, '');
   return (
     <Overlay onClose={onClose}>
       <AppText style={styles.title} accessibilityRole="header">
-        {t.leaveTitle}
+        {store ? t.storeTitle : t.leaveTitle}
       </AppText>
-      <AppText style={styles.body}>{Platform.OS === 'ios' ? t.leaveIos(shown) : t.leaveAndroid(shown)}</AppText>
+      <AppText style={styles.body}>{store ? (Platform.OS === 'ios' ? t.storeIos(shown) : t.storeAndroid(shown)) : Platform.OS === 'ios' ? t.leaveIos(shown) : t.leaveAndroid(shown)}</AppText>
       <View style={styles.buttons}>
         <PillButton label={t.open} kind="primary" onPress={onOpen} />
         <PillButton label={t.cancel} kind="quiet" onPress={onClose} />

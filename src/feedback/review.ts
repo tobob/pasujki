@@ -70,6 +70,10 @@ export function appPageUrl(page: 'support' | 'privacy' | 'terms'): string {
   return `https://pastelki.club/${lang}/apps/pasujki/${page}`;
 }
 
+/** This app's own store page, for the grown-ups' "Check for updates" (no tracking parameters, no version check). */
+export const STORE_PAGE_URL =
+  Platform.OS === 'ios' ? 'https://apps.apple.com/app/id6835474239' : 'https://play.google.com/store/apps/details?id=com.tobob.pasujki';
+
 /** Opens one of the links above in the external browser (never an in-app web view). Never throws. */
 export async function openExternal(url: string): Promise<void> {
   try {

@@ -9,7 +9,7 @@ import { ParentalGate } from '@/components/parental-gate';
 import { Screen } from '@/components/screen';
 import { TopBar } from '@/components/top-bar';
 import { RADIUS, TONE } from '@/constants/ui';
-import { appPageUrl, feedbackUrl, markReviewAnswered, openExternal, openWriteReview, rateAfterYes, recordGrownUpsVisit, siteUrl, snoozeReview, STORE_NAME, YOUTUBE_URL } from '@/feedback/review';
+import { appPageUrl, feedbackUrl, markReviewAnswered, openExternal, openWriteReview, rateAfterYes, recordGrownUpsVisit, siteUrl, snoozeReview, STORE_NAME, STORE_PAGE_URL, YOUTUBE_URL } from '@/feedback/review';
 import { devGate, devSite } from '@/game/engine/dev';
 import { useMusic } from '@/hooks/use-music';
 import { PRIVACY_ALL, t } from '@/i18n';
@@ -142,6 +142,11 @@ export default function Parents() {
               <PillButton label={t.siteSupport} onPress={() => askToOpen(appPageUrl('support'))} />
               <PillButton label={t.sitePrivacy} onPress={() => askToOpen(appPageUrl('privacy'))} />
               <PillButton label={t.siteTerms} onPress={() => askToOpen(appPageUrl('terms'))} />
+              {/* "Check for updates" (Bob 2026-12-18): the installed version; the notice, then this app's store page. No version check. */}
+              <PillButton label={t.siteUpdate} onPress={() => askToOpen(STORE_PAGE_URL)} />
+              <AppText style={styles.linkNote}>
+                {t.version} {Constants.expoConfig?.version ?? '1.0.0'}
+              </AppText>
             </View>
 
             <View style={styles.card}>
@@ -170,6 +175,7 @@ export default function Parents() {
       {passed && leave ? (
         <LeaveNotice
           url={leave}
+          store={leave === STORE_PAGE_URL}
           onOpen={() => {
             const url = leave;
             setLeave(null);
