@@ -1,6 +1,19 @@
 {
   "_doc": "Store \"What's New\" per store locale (keys = apple.info locales in store.config.json). Edit 'unreleased'; studio build/release moves it to versions[x.y.z] and into store.config.json releaseNotes. Short, friendly, for parents; max 500 characters (Google Play), 4000 (Apple).",
-  "unreleased": {},
+  "unreleased": {
+    "de-DE": "Neu im Bereich für Erwachsene: „Auf unserer Website“ mit Hilfe, Datenschutz und der Möglichkeit, nach Updates zu suchen. Flüssigeres Spielen auf Android.",
+    "en-GB": "New in the grown-ups area: “On our website” with help, privacy and a way to check for updates. Smoother play on Android.",
+    "en-US": "New in the grown-ups area: “On our website” with help, privacy and a way to check for updates. Smoother play on Android.",
+    "es-ES": "Novedad en la zona para adultos: «En nuestra web» con ayuda, privacidad y comprobación de actualizaciones. Juego más fluido en Android.",
+    "es-MX": "Novedad en la zona para adultos: «En nuestra web» con ayuda, privacidad y búsqueda de actualizaciones. Juego más fluido en Android.",
+    "fr-CA": "Nouveau dans l’espace adultes : « Sur notre site » avec l’aide, la confidentialité et la vérification des mises à jour. Un jeu plus fluide sur Android.",
+    "fr-FR": "Nouveau dans l’espace adultes : « Sur notre site » avec l’aide, la confidentialité et la vérification des mises à jour. Un jeu plus fluide sur Android.",
+    "it": "Novità nell’area per adulti: «Sul nostro sito» con assistenza, privacy e controllo degli aggiornamenti. Gioco più fluido su Android.",
+    "nl-NL": "Nieuw in het gedeelte voor volwassenen: „Op onze website” met hulp, privacy en het controleren op updates. Soepeler spelen op Android.",
+    "pl": "Nowa sekcja dla dorosłych „Na naszej stronie”: pomoc, prywatność i sprawdzanie aktualizacji. Płynniejsza gra na Androidzie.",
+    "pt-BR": "Novidade na área para adultos: “No nosso site”, com ajuda, privacidade e verificação de atualizações. Jogo mais fluido no Android.",
+    "pt-PT": "Novidade na área para adultos: «No nosso site», com ajuda, privacidade e verificação de atualizações. Jogo mais fluido no Android."
+  },
   "versions": {
     "1.0.2": {
       "pl": "- Poprawa obrazków",
