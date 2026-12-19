@@ -310,8 +310,11 @@ export function GameBoard({ level, showHints, onFinished }: Props) {
       // Breathing pauses while the prompt is held.
       { scale: scale.value * (1 + lift.value * 0.08) * (lift.value > 0 ? 1 : breath.value) },
     ],
-    boxShadow: lift.value > 0.5 ? SHADOW.lifted : SHADOW.soft,
   }));
+  // The shadow lives in its own style: it reads only `lift`, so it is re-applied when the prompt is picked up or put
+  // down, not on every frame of the endless breathing (boxShadow is not a fast-path prop: each write re-creates the
+  // native shadow drawable).
+  const shadowStyle = useAnimatedStyle(() => ({ boxShadow: lift.value > 0.5 ? SHADOW.lifted : SHADOW.soft }));
   const boardStyle = useAnimatedStyle(() => ({ opacity: boardOpacity.value }));
 
   const hintIndex = answer !== null && (misses >= 2 || idleHint) ? answer : -1;
@@ -355,6 +358,7 @@ export function GameBoard({ level, showHints, onFinished }: Props) {
                     height: geo.card,
                     borderRadius: geo.card / 2,
                   },
+                  shadowStyle,
                   promptStyle,
                 ]}
               >

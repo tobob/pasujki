@@ -54,5 +54,10 @@
     "check-art": "npx tsx tools/art/check-art-style.ts",
     "sync-art": "npx tsx tools/pastelki/sync.ts"
   },
-  "private": true
+  "private": true,
+  "reanimated": {
+    "staticFeatureFlags": {
+      "ANDROID_SYNCHRONOUSLY_UPDATE_UI_PROPS": true
+    }
+  }
 }
