@@ -2,6 +2,7 @@
  * Language-independent i18n logic (no native modules, so scripts and the site generator can use it
  * for any language). The app uses the LANG-bound wrappers in ./index.ts.
  */
+import { GROUP_OF, PLACE_OF } from '../game/item-attributes';
 import type { Level, Round, World } from '../game/types';
 import de from './locales/de';
 import en from './locales/en';
@@ -83,6 +84,18 @@ export function hintVariants(h: HintPack, r: Round): (string | undefined)[] {
           return [h.weather[p.id as keyof HintPack['weather']]];
         case 'pair':
           return [h.pair(p.id)];
+        case 'bigger':
+          return [h.bigger(p.id)];
+        case 'smaller':
+          return [h.smaller(p.id)];
+        case 'kind': {
+          const g = GROUP_OF[p.id];
+          return [g ? h.kind[g] : undefined];
+        }
+        case 'place': {
+          const pl = PLACE_OF[p.id];
+          return [pl ? h.place[pl] : undefined];
+        }
         default:
           return [];
       }

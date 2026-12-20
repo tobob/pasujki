@@ -13,10 +13,13 @@
 import { SILHOUETTE_CLEAR } from '../art/silhouette-ok';
 import {
   BABY_OF,
+  GROUP_OF,
   ITEM_ATTRS,
   LIVES_IN,
   PAIRS,
+  PLACE_OF,
   SIL_FAMILY,
+  SIZE,
   WEATHER_NEEDS,
   plausible,
   relatesUnderAnyRule,
@@ -119,6 +122,38 @@ const WEATHER_HINTS: Partial<Record<ItemId, [string, string]>> = {
   cloud: ['Chmurka! Zaraz będzie padać. Co się przyda?', 'A cloud! Rain is coming. What do we need?'],
   snowflake: ['Pada śnieżek! Co się przyda?', "It's snowing! What do we need?"],
 };
+/** Polish genitive ("większe od kotka") for items whose attribute table has no `gen` (only those used as size prompts). */
+const GEN_EXTRA: Partial<Record<ItemId, string>> = {
+  mouse: 'myszki', chick: 'kurczaczka', frog: 'żabki', egg: 'jajka', apple: 'jabłuszka', strawberry: 'truskawki', pear: 'gruszki',
+  orange: 'pomarańczy', banana: 'banana', cup: 'kubeczka', shoe: 'bucika', hedgehog: 'jeżyka', bird: 'ptaszka', duckling: 'kaczuszki',
+  carrot: 'marchewki', lemon: 'cytrynki', plum: 'śliwki', tomato: 'pomidorka', cat: 'kotka', rabbit: 'króliczka', hen: 'kurki',
+  duck: 'kaczki', fox: 'liska', squirrel: 'wiewiórki', monkey: 'małpki', owl: 'sowy', penguin: 'pingwinka', ball: 'piłki',
+  teddy: 'pluszowego misia', book: 'książeczki', bucket: 'wiaderka', pumpkin: 'dyni', balloon: 'balonika', drum: 'bębenka', kitten: 'kociątka',
+  puppy: 'szczeniaczka', pig: 'świnki', sheep: 'owieczki', dog: 'pieska', bear: 'misia', lion: 'lwa', tiger: 'tygrysa', car: 'autka',
+  bed: 'łóżeczka', bicycle: 'rowerka', snowman: 'bałwanka', horse: 'konika', cow: 'krówki', giraffe: 'żyrafy', dinosaur: 'dinozaura',
+  crow: 'wrony', parrot: 'papużki', turtle: 'żółwika', flamingo: 'flaminga', lamb: 'jagniątka', calf: 'cielątka', zebra: 'zebry',
+  octopus: 'ośmiornicy', watermelon: 'arbuza', pillow: 'poduszki', kite: 'latawca', lamp: 'lampki', clock: 'zegara', block: 'klocka',
+  gift: 'prezentu', boot: 'kalosza', scarf: 'szalika', sandwich: 'kanapki', cake: 'torcika', bread: 'chlebka', grapes: 'winogronek',
+  doghouse: 'budy', boat: 'łódki', hat: 'czapki', sock: 'skarpetki', mitten: 'rękawiczki', spoon: 'łyżeczki', mushroom: 'grzybka',
+};
+const genOf = (i: ItemId) => ITEM_ATTRS[i].gen ?? need(GEN_EXTRA[i], i + '.gen');
+/** "Same group" lines (Polish, English), by the prompt's group. */
+const KIND_HINTS: Record<import('./item-attributes').GroupId, [string, string]> = {
+  animal: ['Kto jeszcze jest zwierzątkiem?', 'Who else is an animal?'],
+  food: ['Co jeszcze można zjeść?', 'What else can we eat?'],
+  clothes: ['Co jeszcze możemy ubrać?', 'What else can we wear?'],
+  vehicle: ['Czym jeszcze można podróżować?', 'What else can we travel in?'],
+  toy: ['Czym jeszcze możemy się bawić?', 'What else can we play with?'],
+};
+/** "Where is it?" lines, by the prompt's place. */
+const PLACE_HINTS: Record<import('./item-attributes').PlaceId, [string, string]> = {
+  kitchen: ['Co jeszcze jest w kuchni?', 'What else is in the kitchen?'],
+  bedroom: ['Co jeszcze jest w sypialni?', 'What else is in the bedroom?'],
+  garden: ['Co jeszcze jest w ogrodzie?', 'What else is in the garden?'],
+  farm: ['Co jeszcze jest na wsi?', 'What else is on the farm?'],
+  sky: ['Co jeszcze jest na niebie?', 'What else is in the sky?'],
+  water: ['Co jeszcze jest w wodzie?', 'What else is in the water?'],
+};
 const SHADOW_HINTS: [string, string][] = [
   ['Czyj to cień?', 'Whose shadow is this?'],
   ['Kto się schował w cieniu?', 'Who is hiding in the shadow?'],
@@ -203,6 +238,14 @@ function hintFor(rule: MatchRule, p: Prompt, theme: FreeTheme, k: number): [stri
           return need(WEATHER_HINTS[p.id], p.id + '.weather');
         case 'pair':
           return [`Co pasuje do ${need(at.gen, p.id + '.gen')}?`, `What goes with the ${at.en}?`];
+        case 'bigger':
+          return [`Co jest większe od ${genOf(p.id)}?`, `What is bigger than the ${at.en}?`];
+        case 'smaller':
+          return [`Co jest mniejsze od ${genOf(p.id)}?`, `What is smaller than the ${at.en}?`];
+        case 'kind':
+          return KIND_HINTS[need(GROUP_OF[p.id], p.id + '.group')];
+        case 'place':
+          return PLACE_HINTS[need(PLACE_OF[p.id], p.id + '.place')];
         default:
           throw new Error(`levels: no hint for ${rule}/${p.id}`);
       }
@@ -230,7 +273,7 @@ type LevelSpec = {
   theme?: FreeTheme;
   rounds: RoundSpec[];
 };
-type WorldSpec = { title_pl: string; title_en: string; tint: string; levels: LevelSpec[] };
+type WorldSpec = { id: number; title_pl: string; title_en: string; tint: string; levels: LevelSpec[] };
 
 const it = (id: ItemId): Prompt => ({ kind: 'item', id });
 const col = (id: ColorId): Prompt => ({ kind: 'color', id });
@@ -254,7 +297,7 @@ const L = (title_pl: string, title_en: string, o: LvlOpts, rounds: RoundSpec[]):
 const WORLD_SPECS: WorldSpec[] = [
   // ── W1: identical picture (2+) ───────────────────────────────────────────────────────────────
   {
-    title_pl: 'Takie same', title_en: 'The same', tint: WORLD_TINTS[0],
+    id: 1, title_pl: 'Takie same', title_en: 'The same', tint: WORLD_TINTS[0],
     levels: [
       L('Pierwsze kroki', 'First steps', { age: '2+', active: 2, diff: 'easy' }, same('cat', 'ball', 'banana', 'car', 'duck', 'sun')),
       L('Gdzie jest drugi?', 'Where is the other one?', { age: '2+', active: 2, diff: 'easy' }, same('dog', 'strawberry', 'fish', 'star', 'teddy', 'boat')),
@@ -264,11 +307,15 @@ const WORLD_SPECS: WorldSpec[] = [
       L('Zgadnij!', 'Guess!', { age: '2+', active: 3, diff: 'medium' }, same('lion', 'cake', 'bucket', 'hat', 'snail', 'gift')),
       L('Cztery okienka', 'Four windows', { age: '2+', active: 4, diff: 'medium' }, same('giraffe', 'block', 'mushroom', 'owl', 'bicycle', 'cherry')),
       L('Bystre oczka', 'Bright eyes', { age: '2+', active: 4, diff: 'medium' }, same('hedgehog', 'fox', 'shovel', 'key', 'rainbow', 'octopus')),
+      L('Nowi przyjaciele', 'New friends', { age: '2+', active: 3, diff: 'medium' }, same('horse', 'orange', 'book', 'penguin', 'tomato', 'clock')),
+      L('Kto się schował?', 'Who is hiding?', { age: '2+', active: 4, diff: 'medium' }, same('cow', 'grapes', 'scarf', 'butterfly', 'house', 'crayon')),
+      L('Dwa takie same', 'Two of a kind', { age: '3+', active: 4, diff: 'hard' }, same('tiger', 'pumpkin', 'mitten', 'turtle', 'pillow', 'ladybug')),
+      L('Mistrz bliźniaków', 'Twin champion', { age: '3+', active: 4, diff: 'hard' }, same('monkey', 'lemon', 'tree', 'squirrel', 'spoon', 'sheep')),
     ],
   },
   // ── W2: colours (2.5+ → 4+) ──────────────────────────────────────────────────────────────────
   {
-    title_pl: 'Kolory', title_en: 'Colours', tint: WORLD_TINTS[1],
+    id: 2, title_pl: 'Kolory', title_en: 'Colours', tint: WORLD_TINTS[1],
     levels: [
       L('Pierwsze kolory', 'First colours', { age: '2+', active: 2, diff: 'easy' }, colors('red', 'yellow', 'blue', 'green', 'orange', 'white')),
       L('Kolorowy dzień', 'A colourful day', { age: '2+', active: 2, diff: 'easy' }, colors('blue', 'green', 'red', 'yellow', 'pink', 'brown')),
@@ -278,11 +325,15 @@ const WORLD_SPECS: WorldSpec[] = [
       L('Cztery kolory', 'Four colours', { age: '3+', active: 4, diff: 'medium' }, colors('red', 'green', 'orange', 'white', 'purple', 'black')),
       L('Wszystkie kolory', 'All the colours', { age: '3+', active: 4, diff: 'medium' }, colors('pink', 'grey', 'brown', 'yellow', 'blue', 'purple')),
       L('Podobne kolory', 'Look-alike colours', { age: '4+', active: 4, diff: 'hard' }, colors('red', 'pink', 'orange', 'purple', 'grey', 'white')),
+      L('Kolorowe zabawy', 'Colourful play', { age: '3+', active: 3, diff: 'medium' }, colors('brown', 'blue', 'orange', 'grey', 'green', 'white')),
+      L('Tęczowy świat', 'Rainbow world', { age: '3+', active: 4, diff: 'medium' }, colors('yellow', 'purple', 'red', 'black', 'pink', 'brown')),
+      L('Prawie takie same', 'Almost the same', { age: '4+', active: 4, diff: 'hard' }, colors('blue', 'purple', 'orange', 'brown', 'black', 'green')),
+      L('Mistrz kolorów', 'Colour champion', { age: '4+', active: 4, diff: 'hard' }, colors('white', 'grey', 'pink', 'red', 'yellow', 'orange')),
     ],
   },
   // ── W3: shapes (3+ → 4+) ─────────────────────────────────────────────────────────────────────
   {
-    title_pl: 'Kształty', title_en: 'Shapes', tint: WORLD_TINTS[2],
+    id: 3, title_pl: 'Kształty', title_en: 'Shapes', tint: WORLD_TINTS[2],
     levels: [
       L('Kółko i gwiazdka', 'Circle and star', { age: '3+', active: 2, diff: 'easy' }, shapes('circle', 'star', 'heart', 'square', 'triangle', 'crescent')),
       L('Kwadrat i serduszko', 'Square and heart', { age: '3+', active: 2, diff: 'easy' }, shapes('circle', 'square', 'heart', 'oval', 'crescent', 'triangle')),
@@ -291,11 +342,15 @@ const WORLD_SPECS: WorldSpec[] = [
       L('Prostokąt', 'Rectangle', { age: '3+', active: 3, diff: 'medium' }, shapes('star', 'rectangle', 'circle', 'square', 'crescent', 'oval')),
       L('Cztery kształty', 'Four shapes', { age: '4+', active: 4, diff: 'medium' }, shapes('heart', 'triangle', 'oval', 'square', 'circle', 'crescent')),
       L('Wszystkie kształty', 'All the shapes', { age: '4+', active: 4, diff: 'hard' }, shapes('circle', 'square', 'triangle', 'star', 'oval', 'rectangle')),
+      L('Znajdź kształt', 'Find the shape', { age: '4+', active: 3, diff: 'medium' }, shapes('crescent', 'rectangle', 'star', 'oval', 'heart', 'triangle')),
+      L('Gwiazdki i serduszka', 'Stars and hearts', { age: '4+', active: 4, diff: 'medium' }, shapes('star', 'heart', 'square', 'circle', 'triangle', 'rectangle')),
+      L('Łowca kształtów', 'Shape hunter', { age: '4+', active: 4, diff: 'hard' }, shapes('oval', 'triangle', 'crescent', 'square', 'rectangle', 'heart')),
+      L('Mistrz kształtów', 'Shape champion', { age: '4+', active: 4, diff: 'hard' }, shapes('circle', 'star', 'rectangle', 'heart', 'oval', 'crescent')),
     ],
   },
   // ── W4: shadows (3+ → 4+) ────────────────────────────────────────────────────────────────────
   {
-    title_pl: 'Cienie', title_en: 'Shadows', tint: '#ECEEF6',
+    id: 4, title_pl: 'Cienie', title_en: 'Shadows', tint: '#ECEEF6',
     levels: [
       L('Czyj to cień?', 'Whose shadow?', { age: '3+', active: 2, diff: 'easy' }, shadows(6)),
       L('Schowani w cieniu', 'Hiding in the shadow', { age: '3+', active: 3, diff: 'easy' }, shadows(6)),
@@ -303,11 +358,14 @@ const WORLD_SPECS: WorldSpec[] = [
       L('Cztery cienie', 'Four shadows', { age: '4+', active: 4, diff: 'medium' }, shadows(6)),
       L('Podobne cienie', 'Look-alike shadows', { age: '4+', active: 4, diff: 'hard' }, shadows(6)),
       L('Mistrz cieni', 'Shadow champion', { age: '4+', active: 4, diff: 'hard' }, shadows(6)),
+      L('Zgadnij cień', 'Guess the shadow', { age: '4+', active: 3, diff: 'medium' }, shadows(6)),
+      L('Zagadkowe cienie', 'Puzzling shadows', { age: '4+', active: 4, diff: 'hard' }, shadows(6)),
+      L('Detektyw cieni', 'Shadow detective', { age: '4+', active: 4, diff: 'hard' }, shadows(6)),
     ],
   },
   // ── W5: textures / patterns (3+ → 4+) ────────────────────────────────────────────────────────
   {
-    title_pl: 'Wzorki', title_en: 'Patterns', tint: WORLD_TINTS[3],
+    id: 5, title_pl: 'Wzorki', title_en: 'Patterns', tint: WORLD_TINTS[3],
     levels: [
       L('Paski i kropki', 'Stripes and spots', { age: '3+', active: 2, diff: 'easy' },
         textures('stripes_bw', 'spots_red_black', ['wool', 'sheep'], 'scales', ['feathers', 'hen'], ['fur_brown', 'bear'])),
@@ -325,11 +383,19 @@ const WORLD_SPECS: WorldSpec[] = [
         textures('spots_giraffe', ['wool', 'lamb'], ['fur_brown', 'bear'], ['feathers', 'duck'], 'stripes_bw', 'ice')),
       L('Mistrz wzorków', 'Pattern champion', { age: '4+', active: 4, diff: 'hard' },
         textures('honeycomb', 'waves', 'scales', 'stripes_orange', ['wood', 'hutch'], 'spots_red_black')),
+      L('Miękkie futerko', 'Soft fur', { age: '3+', active: 3, diff: 'medium' },
+        textures(['wool', 'lamb'], 'stripes_orange', ['feathers', 'parrot'], 'bricks', ['fur_brown', 'dog'], 'scales')),
+      L('Wzorki wokół nas', 'Patterns around us', { age: '3+', active: 4, diff: 'medium' },
+        textures('spots_red_black', ['wool', 'sheep'], 'waves', ['wood', 'tree'], ['feathers', 'flamingo'], 'stripes_bw')),
+      L('Łatki i lód', 'Patches and ice', { age: '4+', active: 4, diff: 'hard' },
+        textures('spots_giraffe', ['fur_brown', 'horse'], 'ice', ['feathers', 'crow'], 'honeycomb', ['wood', 'barn'])),
+      L('Detektyw wzorków', 'Pattern detective', { age: '4+', active: 4, diff: 'hard' },
+        textures('stripes_orange', 'scales', 'bricks', ['wool', 'lamb'], ['fur_brown', 'monkey'], ['feathers', 'owl'])),
     ],
   },
   // ── W6: mother & baby, food, homes (3+ → 4+) ─────────────────────────────────────────────────
   {
-    title_pl: 'Kto z kim?', title_en: 'Who goes with whom?', tint: WORLD_TINTS[4],
+    id: 6, title_pl: 'Kto z kim?', title_en: 'Who goes with whom?', tint: WORLD_TINTS[4],
     levels: [
       L('Mama i maluszek', 'Mummy and baby', { age: '3+', active: 3, diff: 'easy' },
         [...rel('baby', 'chick', 'kitten', 'lamb'), ...rel('food', ['carrot', 'rabbit'], ['banana', 'monkey'], ['honey', 'bear'])]),
@@ -355,11 +421,23 @@ const WORLD_SPECS: WorldSpec[] = [
         [...rel('baby', 'lamb', 'duckling'), ...rel('food', ['hay', 'horse'], ['worm', 'bird']), ...rel('home', ['bee', 'beehive'], ['fish', 'pond'])]),
       L('Mistrz zwierzaków', 'Animal champion', { age: '4+', active: 4, diff: 'hard' },
         [...rel('baby', 'calf', 'puppy'), ...rel('food', ['acorn', 'squirrel'], ['milk', 'kitten']), ...rel('home', ['rabbit', 'hutch'], ['whale', 'sea'])]),
+      L('Na farmie', 'On the farm', { age: '3+', active: 3, diff: 'medium' },
+        [...rel('home', ['horse', 'barn'], ['duck', 'pond'], ['hen', 'nest']), ...rel('baby', ['lamb', 'sheep'], ['calf', 'cow']), ...rel('food', ['leaf', 'giraffe'])]),
+      L('Jedzonko dla zwierzaków', 'Food for animals', { age: '3+', active: 3, diff: 'medium' },
+        [...rel('food', ['worm', 'frog'], ['bread', 'duck'], ['corn', 'horse'], ['grapes', 'parrot']), ...rel('baby', ['chick', 'hen']), ...rel('home', ['rabbit', 'hutch'])]),
+      L('Kto gdzie śpi?', 'Who sleeps where?', { age: '4+', active: 4, diff: 'medium' },
+        [...rel('home', ['dog', 'doghouse'], ['penguin', 'iceberg'], ['frog', 'pond'], ['monkey', 'tree']), ...rel('baby', ['duckling', 'duck'], ['calf', 'cow'])]),
+      L('Maluszki i mamy', 'Babies and mummies', { age: '4+', active: 4, diff: 'medium' },
+        [...rel('baby', ['chick', 'hen'], ['puppy', 'dog'], ['lamb', 'sheep'], ['calf', 'cow']), ...rel('food', ['cheese', 'mouse'], ['egg', 'fox'])]),
+      L('Podchwytliwi przyjaciele', 'Tricky friends', { age: '4+', active: 4, diff: 'hard' },
+        [...rel('baby', ['duckling', 'duck'], ['kitten', 'cat']), ...rel('food', ['carrot', 'horse'], ['leaf', 'cow']), ...rel('home', ['bee', 'beehive'], ['hen', 'barn'])]),
+      L('Wielki sprawdzian', 'The big test', { age: '4+', active: 4, diff: 'hard' },
+        [...rel('baby', ['lamb', 'sheep']), ...rel('food', ['bone', 'dog'], ['honey', 'bear'], ['acorn', 'squirrel']), ...rel('home', ['owl', 'tree'], ['octopus', 'sea'])]),
     ],
   },
   // ── W7: weather & pairs, then lures (4+ → 5+) ────────────────────────────────────────────────
   {
-    title_pl: 'Pogoda i pary', title_en: 'Weather and pairs', tint: WORLD_TINTS[5],
+    id: 7, title_pl: 'Pogoda i pary', title_en: 'Weather and pairs', tint: WORLD_TINTS[5],
     levels: [
       L('Jaka pogoda?', "What's the weather?", { age: '4+', active: 3, diff: 'easy' },
         [...rel('weather', 'sun', ['raindrop', 'umbrella'], ['snowflake', 'scarf']), ...rel('pair', ['sock', 'shoe'], ['spoon', 'cup'], ['key', 'house'])]),
@@ -383,11 +461,81 @@ const WORLD_SPECS: WorldSpec[] = [
         ...colors('purple'), ...shapes('square'), ...textures('stripes_orange'),
         ...rel('food', ['carrot', 'rabbit']), ...rel('baby', 'kitten'), ...rel('pair', ['bone', 'dog']),
       ]),
+      L('Słonecznie i deszczowo', 'Sunny and rainy', { age: '4+', active: 3, diff: 'easy' },
+        [...rel('weather', 'sun', ['cloud', 'umbrella'], ['snowflake', 'hat']), ...rel('pair', ['bed', 'teddy'], ['spoon', 'cup'], ['bucket', 'shovel'])]),
+      L('Na spacer', 'Out for a walk', { age: '4+', active: 3, diff: 'medium' },
+        [...rel('weather', ['raindrop', 'boot'], ['snowflake', 'scarf'], 'sun'), ...rel('pair', ['sock', 'shoe'], ['crayon', 'book'], ['key', 'house'])]),
+      L('Wieczorem w domu', 'An evening at home', { age: '4+', active: 4, diff: 'medium' },
+        [...rel('weather', ['cloud', 'umbrella'], ['snowflake', 'mitten']), ...rel('pair', ['lamp', 'book'], ['moon', 'star'], ['milk', 'cup'], ['egg', 'hen'])]),
+      L('Pogoda z niespodzianką', 'Weather surprise', { age: '5+', active: 4, diff: 'hard' },
+        [...rel('weather', ['raindrop', 'umbrella'], 'sun', ['snowflake', 'scarf']), ...rel('pair', ['toothbrush', 'cup'], ['gift', 'balloon'], ['cake', 'party_hat'])]),
+      L('Pogodowy mistrz', 'Weather champion', { age: '5+', active: 4, diff: 'hard' },
+        [...rel('weather', ['cloud', 'boot'], ['snowflake', 'snowman'], 'sun'), ...rel('pair', ['pillow', 'bed'], ['bone', 'kennel_bowl'], ['flower', 'bee'])]),
+    ],
+  },
+  // ── W9: big and small (3+ → 5+) ──────────────────────────────────────────────────────────────
+  {
+    id: 9, title_pl: 'Duże i małe', title_en: 'Big and small', tint: '#FCE9E3',
+    levels: [
+      L('Co jest większe?', "What's bigger?", { age: '3+', active: 2, diff: 'easy' }, rel('bigger', 'mouse', 'apple', 'frog', 'cup', 'chick', 'egg')),
+      L('Co jest mniejsze?', "What's smaller?", { age: '3+', active: 2, diff: 'easy' }, rel('smaller', 'dog', 'horse', 'bear', 'pig', 'cow', 'car')),
+      L('Wielkie i maleńkie', 'Huge and tiny', { age: '3+', active: 3, diff: 'easy' }, rel('bigger', 'cat', 'rabbit', 'ball', 'hen', 'teddy', 'pumpkin')),
+      L('Olbrzymy i okruszki', 'Giants and crumbs', { age: '3+', active: 3, diff: 'easy' }, rel('smaller', 'horse', 'cow', 'bed', 'lion', 'giraffe', 'snowman')),
+      L('Duży czy mały?', 'Big or small?', { age: '4+', active: 3, diff: 'medium' },
+        [...rel('bigger', 'pear', 'shoe', 'strawberry'), ...rel('smaller', 'bicycle', 'pig', 'dinosaur')]),
+      L('Zmierz wzrokiem', 'Size it up', { age: '4+', active: 3, diff: 'medium' },
+        [...rel('bigger', 'orange', 'carrot', 'bird'), ...rel('smaller', 'tiger', 'zebra', 'bear')]),
+      L('Od myszki do słonia', 'From mouse to elephant', { age: '4+', active: 4, diff: 'medium' },
+        [...rel('bigger', 'duck', 'owl', 'balloon'), ...rel('smaller', 'sheep', 'car', 'horse')]),
+      L('Kto jest największy?', 'Who is the biggest?', { age: '4+', active: 4, diff: 'medium' },
+        [...rel('bigger', 'tomato', 'hedgehog', 'fox'), ...rel('smaller', 'dog', 'cow', 'lion')]),
+      L('Maluchy i duże zwierzaki', 'Little ones, big ones', { age: '4+', active: 4, diff: 'medium' },
+        [...rel('bigger', 'squirrel', 'kitten', 'lemon'), ...rel('smaller', 'giraffe', 'bicycle', 'snowman')]),
+      L('Uważne oczka', 'Careful eyes', { age: '4+', active: 4, diff: 'hard' },
+        [...rel('bigger', 'penguin', 'duckling', 'banana'), ...rel('smaller', 'pig', 'dinosaur', 'zebra')]),
+      L('Prawie jak olbrzym', 'Nearly a giant', { age: '4+', active: 4, diff: 'hard' },
+        [...rel('bigger', 'monkey', 'puppy', 'plum'), ...rel('smaller', 'bear', 'cow', 'car')]),
+      L('Mistrz wielkości', 'Size champion', { age: '5+', active: 4, diff: 'hard' },
+        [...rel('bigger', 'mouse', 'cat', 'drum'), ...rel('smaller', 'horse', 'dog', 'tiger')]),
+    ],
+  },
+  // ── W10: same group (3+ → 5+) ────────────────────────────────────────────────────────────────
+  {
+    id: 10, title_pl: 'Do jednej gromadki', title_en: 'Same group', tint: '#E9F7E1',
+    levels: [
+      L('Kto do kogo?', 'Who belongs together?', { age: '3+', active: 2, diff: 'easy' }, rel('kind', 'cat', 'apple', 'sock', 'car', 'ball', 'cow')),
+      L('Zwierzątka razem', 'Animals together', { age: '3+', active: 2, diff: 'easy' }, rel('kind', 'dog', 'duck', 'frog', 'lion', 'fish', 'owl')),
+      L('Jedzonko razem', 'Food together', { age: '3+', active: 3, diff: 'easy' }, rel('kind', 'banana', 'carrot', 'bread', 'strawberry', 'cheese', 'egg')),
+      L('Ubranka razem', 'Clothes together', { age: '3+', active: 3, diff: 'easy' }, rel('kind', 'hat', 'shoe', 'scarf', 'sock', 'mitten', 'boot')),
+      L('Pojazdy i zabawki', 'Vehicles and toys', { age: '3+', active: 3, diff: 'easy' }, rel('kind', 'boat', 'teddy', 'train', 'drum', 'airplane', 'kite')),
+      L('Co z czym?', 'What goes with what?', { age: '4+', active: 3, diff: 'medium' }, rel('kind', 'rabbit', 'pear', 'boot', 'bicycle', 'block', 'horse')),
+      L('Kto jeszcze?', 'Who else?', { age: '4+', active: 4, diff: 'medium' }, rel('kind', 'penguin', 'tomato', 'mitten', 'car', 'balloon', 'bee')),
+      L('Wszystkie gromadki', 'All the groups', { age: '4+', active: 4, diff: 'medium' }, rel('kind', 'monkey', 'cake', 'scarf', 'train', 'bucket', 'whale')),
+      L('Smakołyki i zwierzaki', 'Treats and pets', { age: '4+', active: 4, diff: 'medium' }, rel('kind', 'cherry', 'pig', 'milk', 'turtle', 'grapes', 'fox')),
+      L('Podobni, a jednak różni', 'Alike but different', { age: '4+', active: 4, diff: 'hard' }, rel('kind', 'tiger', 'orange', 'hat', 'airplane', 'ball', 'elephant')),
+      L('Mistrz gromadek', 'Group champion', { age: '5+', active: 4, diff: 'hard' }, rel('kind', 'lamb', 'sandwich', 'shoe', 'boat', 'heart_toy', 'parrot')),
+    ],
+  },
+  // ── W11: where is it? (3+ → 5+) ──────────────────────────────────────────────────────────────
+  {
+    id: 11, title_pl: 'Gdzie to jest?', title_en: 'Where is it?', tint: '#F4EAD9',
+    levels: [
+      L('W kuchni', 'In the kitchen', { age: '3+', active: 2, diff: 'easy' }, rel('place', 'cup', 'spoon', 'sandwich', 'bread', 'cheese', 'cake')),
+      L('Na niebie', 'In the sky', { age: '3+', active: 2, diff: 'easy' }, rel('place', 'sun', 'moon', 'cloud', 'star', 'airplane', 'rainbow')),
+      L('W ogrodzie', 'In the garden', { age: '3+', active: 3, diff: 'easy' }, rel('place', 'flower', 'bucket', 'butterfly', 'snail', 'tree', 'ladybug')),
+      L('Na wsi', 'On the farm', { age: '3+', active: 3, diff: 'easy' }, rel('place', 'cow', 'barn', 'pig', 'hay', 'sheep', 'horse')),
+      L('W wodzie', 'In the water', { age: '3+', active: 3, diff: 'easy' }, rel('place', 'fish', 'boat', 'whale', 'sea', 'octopus')),
+      L('Sypialnia i nie tylko', 'Bedroom and more', { age: '4+', active: 3, diff: 'medium' }, rel('place', ['bed', 'pillow'], ['pillow', 'teddy'], ['teddy', 'lamp'], ['lamp', 'bed'], ['cup', 'spoon'], ['cloud', 'sun'])),
+      L('Gdzie to leży?', 'Where does it belong?', { age: '4+', active: 3, diff: 'medium' }, rel('place', 'spoon', 'cloud', 'shovel', 'hen', 'whale', 'pillow')),
+      L('Dom i podwórko', 'Home and yard', { age: '4+', active: 4, diff: 'medium' }, rel('place', 'cheese', 'kite', 'worm', 'calf', 'boat', 'lamp')),
+      L('Wszystkie miejsca', 'All the places', { age: '4+', active: 4, diff: 'medium' }, rel('place', 'sandwich', 'rainbow', 'bee', 'lamb', 'octopus', 'teddy')),
+      L('Znajdź miejsce', 'Find the place', { age: '4+', active: 4, diff: 'hard' }, rel('place', 'cake', 'moon', 'flower', 'pig', 'sea', 'bed')),
+      L('Mistrz miejsc', 'Place champion', { age: '5+', active: 4, diff: 'hard' }, rel('place', 'cheese', 'star', 'butterfly', 'hay', 'sea', 'bed')),
     ],
   },
   // ── W8: abstract "Wymyślanki" – nothing truly fits, every choice is celebrated ───────────────
   {
-    title_pl: 'Wymyślanki', title_en: 'Make-believe', tint: '#FDEFE3',
+    id: 8, title_pl: 'Wymyślanki', title_en: 'Make-believe', tint: '#FDEFE3',
     levels: [
       L('Kto lubi ten kolor?', 'Who likes this colour?', { age: '3+', active: 4, diff: 'easy' },
         free(col('purple'), col('pink'), col('blue'), col('green'), col('orange'), col('black'))),
@@ -407,6 +555,14 @@ const WORLD_SPECS: WorldSpec[] = [
         free(col('red'), col('yellow'), col('white'), col('brown'), col('grey'), col('blue'))),
       L('Pobawmy się!', "Let's play!", { age: '3+', active: 4, diff: 'easy', theme: 'play' },
         freeItems('ball', 'bucket', 'block', 'rainbow', 'shovel', 'bicycle')),
+      L('Kto lubi ten kształt?', 'Who likes this shape?', { age: '3+', active: 4, diff: 'easy' },
+        free(shp('circle'), shp('triangle'), col('green'), tex('feathers'), shp('oval'), it('strawberry'))),
+      L('Co zje tęcza?', 'What would a rainbow eat?', { age: '3+', active: 4, diff: 'easy', theme: 'eat' },
+        freeItems('rainbow', 'dinosaur', 'balloon', 'teddy', 'snowman', 'sun')),
+      L('Kto by tu zamieszkał?', 'Who would live here?', { age: '3+', active: 4, diff: 'easy', theme: 'live' },
+        freeItems('house', 'barn', 'tree', 'sea', 'cloud', 'moon')),
+      L('Zabawa w kółko', 'Playtime again', { age: '3+', active: 4, diff: 'easy', theme: 'play' },
+        freeItems('drum', 'car', 'train', 'teddy', 'kite', 'book')),
     ],
   },
 ];
@@ -420,6 +576,8 @@ const THINGS = ITEM_IDS.filter((i) => !has(i, 'animal'));
 const SIL_OK = ITEM_IDS.filter((i) => (SILHOUETTE_CLEAR as readonly ItemId[]).includes(i));
 const MOTHERS = new Set<ItemId>(Object.values(BABY_OF) as ItemId[]);
 const WEATHER_STUFF = new Set<ItemId>(Object.values(WEATHER_NEEDS).flat() as ItemId[]);
+const SIZED = ITEM_IDS.filter((i) => SIZE[i] !== undefined);
+const PLACED = ITEM_IDS.filter((i) => PLACE_OF[i] !== undefined);
 const PAIR_STUFF = new Set<ItemId>(Object.keys(PAIRS) as ItemId[]);
 
 /** Colours a toddler easily mixes up. Kept apart in easy/medium rounds, used as lures in hard ones. */
@@ -459,6 +617,11 @@ function answerCandidates(s: RoundSpec, p: Prompt): ItemId[] {
       return p.kind === 'item' ? (LIVES_IN[p.id] ?? []).slice(0, 1) : [];
     case 'food':
       return ANIMALS.filter((i) => satisfies('food', p, i));
+    case 'bigger':
+    case 'smaller':
+    case 'kind':
+    case 'place': // a baby next to its mother reads as a mother/baby round, not a size or group one
+      return ITEM_IDS.filter((i) => satisfies(s.rule, p, i) && i !== promptItem(p) && !(p.kind === 'item' && kin(i, p.id)));
     default:
       return ITEM_IDS.filter((i) => satisfies(s.rule, p, i) && i !== promptItem(p));
   }
@@ -478,6 +641,11 @@ function domain(rule: MatchRule, answer: ItemId): readonly ItemId[] {
       return HOMES;
     case 'weather':
       return THINGS;
+    case 'bigger':
+    case 'smaller':
+      return SIZED;
+    case 'place':
+      return PLACED;
     case 'pair':
       return THINGS.filter((i) => !has(i, 'food')); // food next to food/kitchen prompts reads as "goes together"
     case 'shadow':
@@ -667,13 +835,17 @@ function buildLevel(world: number, idx: number, spec: LevelSpec, ws: WorldState)
   return { id, world, title_pl: spec.title_pl, title_en: spec.title_en, age: spec.age, rounds };
 }
 
-export const WORLDS: World[] = WORLD_SPECS.map((w, wi) => {
+/**
+ * World ids are what players' saved progress ("w3-l5") and the translations key on, so they never change; the ORDER
+ * of the map is the order of WORLD_SPECS (the make-believe world stays last).
+ */
+export const WORLDS: World[] = WORLD_SPECS.map((w) => {
   const ws: WorldState = { seen: new Map(), prevAnswers: new Set() };
   return {
-    id: wi + 1,
+    id: w.id,
     title_pl: w.title_pl,
     title_en: w.title_en,
     tint: w.tint,
-    levels: w.levels.map((l, li) => buildLevel(wi + 1, li, l, ws)),
+    levels: w.levels.map((l, li) => buildLevel(w.id, li, l, ws)),
   };
 });

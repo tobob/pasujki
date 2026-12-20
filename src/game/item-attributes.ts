@@ -131,7 +131,7 @@ export const ITEM_ATTRS: Record<ItemId, ItemAttr> = {
   orange: a('orange', ['food', 'fruit'], 'pomarańcza', 'f', 'orange', { outline: 'circle' }),
   apple: a('red', ['food', 'fruit'], 'jabłuszko', 'n', 'apple', { shapeAmbiguous: true, acc: 'jabłuszko' }),
   pear: a('green', ['food', 'fruit'], 'gruszka', 'f', 'pear', AMB),
-  grapes: a('purple', ['food', 'fruit'], 'winogronka', 'pl', 'grapes', AMB),
+  grapes: a('purple', ['food', 'fruit'], 'winogronka', 'pl', 'grapes', { shapeAmbiguous: true, acc: 'winogronka' }),
   carrot: a('orange', ['food', 'vegetable'], 'marchewka', 'f', 'carrot', { outline: 'triangle', acc: 'marchewkę' }),
   cheese: a('yellow', ['food'], 'serek', 'm', 'cheese', { shapeAmbiguous: true, gen: 'serka', acc: 'serek' }),
   bone: a('white', ['food', 'pet'], 'kostka', 'f', 'bone', { acc: 'kostkę', gen: 'kostki' }),
@@ -421,6 +421,70 @@ export function silhouetteTwins(a: ItemId, b: ItemId): boolean {
   return a !== b && SIL_TWINS.some((g) => g.includes(a) && g.includes(b));
 }
 
+
+// ── size / group / place (worlds "Big and small", "Same group", "Where is it?") ────────────────
+/**
+ * Real-world size, 1 (tiny) … 6 (huge). Only things whose size a child knows are listed (no sea, sun, flower…):
+ * unlisted items never take part in size rounds. 'bigger' answers are ≥ 2 steps above the prompt and every
+ * distractor is strictly smaller than it; 'smaller' is the mirror image.
+ */
+export const SIZE: Partial<Record<ItemId, 1 | 2 | 3 | 4 | 5 | 6>> = {
+  ladybug: 1, bee: 1, butterfly: 1, worm: 1, snail: 1, cherry: 1, acorn: 1, peas: 1, blueberries: 1, key: 1, leaf: 1,
+  mouse: 2, chick: 2, duckling: 2, frog: 2, egg: 2, strawberry: 2, plum: 2, apple: 2, lemon: 2, orange: 2, pear: 2, tomato: 2,
+  banana: 2, carrot: 2, cheese: 2, cup: 2, spoon: 2, toothbrush: 2, soap: 2, sock: 2, shoe: 2, mitten: 2, crayon: 2, bird: 2,
+  hat: 2, bone: 2, grapes: 2, mushroom: 2, hedgehog: 2, heart_toy: 2, honey: 2, milk: 2,
+  kitten: 3, puppy: 3, cat: 3, rabbit: 3, hen: 3, duck: 3, fox: 3, squirrel: 3, monkey: 3, owl: 3, penguin: 3, crow: 3, parrot: 3,
+  ball: 3, teddy: 3, book: 3, bucket: 3, shovel: 3, pumpkin: 3, watermelon: 3, balloon: 3, drum: 3, lamp: 3, kite: 3, pillow: 3,
+  clock: 3, block: 3, gift: 3, boot: 3, scarf: 3, sandwich: 3, cake: 3, flamingo: 3, turtle: 3, octopus: 3, bread: 3,
+  pig: 4, sheep: 4, calf: 4, lamb: 4, dog: 4, bear: 4, lion: 4, tiger: 4, zebra: 4, bicycle: 4, car: 4, bed: 4, snowman: 4, doghouse: 4, boat: 4,
+  horse: 5, cow: 5, giraffe: 5, dinosaur: 5,
+  elephant: 6, whale: 6, house: 6, barn: 6, tree: 6, airplane: 6, train: 6,
+};
+
+export type GroupId = 'animal' | 'food' | 'clothes' | 'vehicle' | 'toy';
+export const GROUP_IDS: readonly GroupId[] = ['animal', 'food', 'clothes', 'vehicle', 'toy'];
+const grp = (g: GroupId, ids: ItemId[]): [ItemId, GroupId][] => ids.map((i) => [i, g]);
+/** The one group a thing belongs to for "Same group" rounds (a deliberately short, unambiguous list). */
+export const GROUP_OF: Partial<Record<ItemId, GroupId>> = Object.fromEntries([
+  ...grp('animal', ['cat', 'dog', 'cow', 'pig', 'sheep', 'horse', 'hen', 'duck', 'frog', 'fish', 'elephant', 'lion', 'giraffe', 'zebra', 'tiger',
+    'ladybug', 'bee', 'butterfly', 'bear', 'rabbit', 'mouse', 'owl', 'penguin', 'monkey', 'snail', 'turtle', 'squirrel', 'flamingo', 'whale',
+    'parrot', 'chick', 'kitten', 'puppy', 'lamb', 'calf', 'duckling', 'crow', 'bird', 'fox', 'hedgehog', 'octopus']),
+  ...grp('food', ['strawberry', 'banana', 'lemon', 'orange', 'apple', 'pear', 'grapes', 'carrot', 'cheese', 'milk', 'watermelon', 'blueberries',
+    'corn', 'bread', 'egg', 'tomato', 'sandwich', 'cake', 'cherry', 'plum', 'peas']),
+  ...grp('clothes', ['sock', 'shoe', 'boot', 'mitten', 'hat', 'scarf', 'sunglasses']),
+  ...grp('vehicle', ['car', 'boat', 'airplane', 'train', 'bicycle']),
+  ...grp('toy', ['ball', 'teddy', 'drum', 'block', 'kite', 'balloon', 'heart_toy', 'bucket', 'shovel']),
+]);
+/**
+ * Broad kinds used to keep "Same group" distractors honest: a distractor may not share ANY of these with the
+ * prompt (a hen is an animal, a worm is food AND an animal, a dinosaur is a toy AND an animal…).
+ */
+function broadKinds(i: ItemId): Set<GroupId> {
+  const t = ITEM_ATTRS[i].tags as string[];
+  const k = new Set<GroupId>();
+  if (t.includes('animal')) k.add('animal');
+  if (t.includes('food')) k.add('food');
+  if (t.includes('clothing')) k.add('clothes');
+  if (t.includes('vehicle')) k.add('vehicle');
+  if (t.includes('toy')) k.add('toy');
+  const g = GROUP_OF[i];
+  if (g) k.add(g);
+  return k;
+}
+
+export type PlaceId = 'kitchen' | 'bedroom' | 'garden' | 'farm' | 'sky' | 'water';
+export const PLACE_IDS: readonly PlaceId[] = ['kitchen', 'bedroom', 'garden', 'farm', 'sky', 'water'];
+const plc = (g: PlaceId, ids: ItemId[]): [ItemId, PlaceId][] => ids.map((i) => [i, g]);
+/** Where a thing is found for "Where is it?" rounds. Each thing has ONE place; anything that fits two is left out. */
+export const PLACE_OF: Partial<Record<ItemId, PlaceId>> = Object.fromEntries([
+  ...plc('kitchen', ['cup', 'spoon', 'bread', 'cheese', 'sandwich', 'cake']),
+  ...plc('bedroom', ['bed', 'pillow', 'teddy', 'lamp']),
+  ...plc('garden', ['flower', 'tree', 'bucket', 'shovel', 'butterfly', 'bee', 'ladybug', 'snail', 'worm']),
+  ...plc('farm', ['cow', 'pig', 'sheep', 'horse', 'hen', 'calf', 'lamb', 'barn', 'hay']),
+  ...plc('sky', ['sun', 'moon', 'star', 'cloud', 'rainbow', 'airplane', 'kite']),
+  ...plc('water', ['fish', 'whale', 'octopus', 'boat', 'sea']),
+]);
+
 // ── rule evaluation ───────────────────────────────────────────────────────────────────────────
 
 const rel = (m: Partial<Record<ItemId, ItemId[]>>, x: ItemId, y: ItemId) =>
@@ -450,10 +514,19 @@ export function satisfies(rule: MatchRule, prompt: Prompt, item: ItemId): boolea
       return prompt.kind === 'item' && rel(PAIRS, prompt.id, item);
     case 'shadow':
       return prompt.kind === 'shadow' && prompt.id === item;
+    case 'bigger':
+      return prompt.kind === 'item' && sized(prompt.id, item) && SIZE[item]! >= SIZE[prompt.id]! + 2;
+    case 'smaller':
+      return prompt.kind === 'item' && sized(prompt.id, item) && SIZE[item]! <= SIZE[prompt.id]! - 2;
+    case 'kind':
+      return prompt.kind === 'item' && item !== prompt.id && !!GROUP_OF[item] && GROUP_OF[item] === GROUP_OF[prompt.id];
+    case 'place':
+      return prompt.kind === 'item' && item !== prompt.id && !!PLACE_OF[item] && PLACE_OF[item] === PLACE_OF[prompt.id];
     case 'free':
       return false;
   }
 }
+const sized = (a: ItemId, b: ItemId) => a !== b && SIZE[a] !== undefined && SIZE[b] !== undefined;
 
 /**
  * Could a child reasonably think `item` answers `prompt` under `rule`? True for the real answer AND for
@@ -475,6 +548,14 @@ export function plausible(rule: MatchRule, prompt: Prompt, item: ItemId): boolea
     case 'same':
       // the same animal at a different age (cat vs kitten) is too close for "identical picture"
       return prompt.kind === 'item' && (BABY_OF[prompt.id] === item || BABY_OF[item] === prompt.id);
+    case 'bigger': // anything not clearly smaller (equal size counts as unclear)
+      return prompt.kind === 'item' && item !== prompt.id && (SIZE[item] === undefined || SIZE[item]! >= SIZE[prompt.id]!);
+    case 'smaller':
+      return prompt.kind === 'item' && item !== prompt.id && (SIZE[item] === undefined || SIZE[item]! <= SIZE[prompt.id]!);
+    case 'kind': // shares any broad kind with the prompt
+      return prompt.kind === 'item' && item !== prompt.id && [...broadKinds(item)].some((k) => broadKinds(prompt.id).has(k));
+    case 'place': // anything that could also be found there (no place on record = unclear)
+      return prompt.kind === 'item' && item !== prompt.id && (!PLACE_OF[item] || PLACE_OF[item] === PLACE_OF[prompt.id]);
     case 'shadow':
       // near-identical outline (ball vs orange) or the same animal at another age
       return (

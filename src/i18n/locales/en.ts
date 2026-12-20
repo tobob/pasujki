@@ -55,6 +55,23 @@ const HINTS: HintPack = {
     duckling: "Where is the duckling's mummy?",
   },
   pair: (i) => `What goes with ${the(i)}?`,
+  bigger: (i) => `What is bigger than ${the(i)}?`,
+  smaller: (i) => `What is smaller than ${the(i)}?`,
+  kind: {
+    animal: 'Who else is an animal?',
+    food: 'What else can we eat?',
+    clothes: 'What else can we wear?',
+    vehicle: 'What else can we travel in?',
+    toy: 'What else can we play with?',
+  },
+  place: {
+    kitchen: 'What else is in the kitchen?',
+    bedroom: 'What else is in the bedroom?',
+    garden: 'What else is in the garden?',
+    farm: 'What else is on the farm?',
+    sky: 'What else is in the sky?',
+    water: 'What else is in the water?',
+  },
   likesColor: (c) => `Who likes ${COLOR[c]}?`,
   suitsColor: (c) => `Who suits ${COLOR[c]}?`,
   freeTexture: {
@@ -107,7 +124,7 @@ const en: Locale = {
       'Pasujki is a calm matching game for children aged 2–5. The child drags the picture from the middle to the matching corner (or simply taps the corner). There is no timer, no penalty and no rush — a mistake is just another try. After a second miss the right corner glows softly.',
     worldsTitle: 'Worlds and ages',
     worlds:
-      'The same (from age 2) → Colours → Shapes → Shadows → Patterns (3+) → Who goes with whom? (food, homes, mummies) → Weather and pairs (4–5). The next world opens once half of the previous one is done. "Make-believe" is always open: there are no wrong answers there — every choice is right and an invitation to talk ("Why does the cow like blue?").',
+      'The same (from age 2) → Colours → Shapes → Shadows → Patterns (3+) → Who goes with whom? (food, homes, mummies) → Weather and pairs (4–5) → Big and small, Same group, Where is it? (from 3). The next world opens once half of the previous one is done. "Make-believe" is always open: there are no wrong answers there - every choice is right and an invitation to talk ("Why does the cow like blue?").',
     soundTitle: 'Sound',
     soundNote:
       "The game respects the iPhone's silent switch: when the phone is muted, music and sounds are off. Music is quiet and stops when you leave the app.",

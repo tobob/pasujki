@@ -59,12 +59,13 @@ for (const lang of LANGS) {
   if (H) {
     const probe = (where: string, s: string | undefined) => blank(s) && err(lang, `hints.${where}`, `empty: ${JSON.stringify(s)}`);
     for (const id of ITEM_IDS) {
-      for (const k of ['same', 'food', 'home', 'pair', 'eat', 'wants'] as const) probe(`${k}(${id})`, H[k](id));
+      for (const k of ['same', 'food', 'home', 'pair', 'bigger', 'smaller', 'eat', 'wants'] as const) probe(`${k}(${id})`, H[k](id));
     }
     for (const id of COLOR_IDS) for (const k of ['isColor', 'likesColor', 'suitsColor'] as const) probe(`${k}(${id})`, H[k](id));
     for (const id of SHAPE_IDS) for (const k of ['looksLike', 'getsShape'] as const) probe(`${k}(${id})`, H[k](id));
     for (const id of TEXTURE_IDS) probe(`texture.${id}`, H.texture[id]);
-    for (const [k, v] of Object.entries({ ...H.weather, ...H.baby, ...H.freeTexture })) probe(k, v);
+    for (const [k, v] of Object.entries({ ...H.weather, ...H.baby, ...H.freeTexture, ...H.kind, ...H.place })) probe(k, v);
+    if (Object.keys(H.kind).length !== 5 || Object.keys(H.place).length !== 6) err(lang, 'hints', 'kind needs 5 and place 6 lines');
     [...H.shadow, ...H.live, ...H.wear, ...H.play, H.suits, H.give].forEach((s, i) => probe(`lines[${i}]`, s));
     // en has duplicates (wear[1] = suits, play[1] = give); indexOf picks the first, so they must agree
     if (H.wear[1] !== H.suits) err(lang, 'hints', 'wear[1] must equal suits');

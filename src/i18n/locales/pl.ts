@@ -36,7 +36,7 @@ const pl: Locale = {
       'Pasujki to spokojna gra w dopasowywanie dla dzieci w wieku 2–5 lat. Dziecko przeciąga obrazek ze środka do pasującego rogu (albo po prostu stuka w róg). Nie ma limitu czasu, punktów karnych ani pośpiechu — każda pomyłka to po prostu kolejna próba. Po drugiej pomyłce właściwy róg delikatnie się podświetla.',
     worldsTitle: 'Światy i wiek',
     worlds:
-      'Takie same (od 2 lat) → Kolory → Kształty → Cienie → Wzorki (3+) → Kto z kim? (jedzenie, domki, mamy) → Pogoda i pary (4–5 lat). Kolejny świat otwiera się po ukończeniu połowy poprzedniego. „Wymyślanki” są otwarte zawsze: tam nie ma złych odpowiedzi — każdy wybór jest dobry i to zaproszenie do rozmowy („Dlaczego krówka lubi niebieski?”).',
+      'Takie same (od 2 lat) → Kolory → Kształty → Cienie → Wzorki (3+) → Kto z kim? (jedzenie, domki, mamy) → Pogoda i pary (4–5 lat) → Duże i małe, Do jednej gromadki, Gdzie to jest? (od 3 lat). Kolejny świat otwiera się po ukończeniu połowy poprzedniego. „Wymyślanki” są otwarte zawsze: tam nie ma złych odpowiedzi - każdy wybór jest dobry i to zaproszenie do rozmowy („Dlaczego krówka lubi niebieski?”).',
     soundTitle: 'Dźwięk',
     soundNote:
       'Gra szanuje przełącznik wyciszenia w iPhonie: gdy telefon jest wyciszony, muzyki i dźwięków nie słychać. Muzyka jest cicha i wyłącza się, gdy zamkniesz aplikację.',

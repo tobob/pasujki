@@ -49,6 +49,21 @@ export const guide: Guide = {
       tip: 'Wyjrzyjcie przez okno: „A dziś jaka jest pogoda? Co zabierzemy na spacer?”.',
     },
     {
+      what:
+        'Na środku jest rzecz, a dziecko szuka w rogach czegoś większego albo mniejszego od niej, np. większe od myszki jest cielątko, a mniejsza od konika jest biedronka. Różnica jest zawsze wyraźna. To świat od 3 lat, z trudniejszymi poziomami dla starszaków.',
+      tip: 'Porównujcie w ciągu dnia: „Co jest większe, krzesło czy stół?”. Pokazujcie rękami: duże i małe.',
+    },
+    {
+      what:
+        'Na środku jest rzecz, a dziecko szuka w rogach drugiej z tej samej gromadki: kolejnego zwierzątka, owocu, ubranka, pojazdu albo zabawki. Np. do kotka pasuje piesek, a do jabłuszka gruszka.',
+      tip: 'Układajcie razem rzeczy w domu: „Gdzie jest jeszcze jedno ubranko? A jeszcze jedna zabawka?”. Nazywajcie gromadki na głos.',
+    },
+    {
+      what:
+        'Na środku jest rzecz, a dziecko szuka w rogach czegoś, co jest w tym samym miejscu: w kuchni, w sypialni, w ogrodzie, na wsi, na niebie albo w wodzie. Np. do kubeczka pasuje chleb, a do słoneczka chmurka.',
+      tip: 'Opowiedzcie, co gdzie leży u was w domu: „Co jest w kuchni? A co mamy w ogrodzie?”.',
+    },
+    {
       what: 'To nasza „Kraina marzeń”: nic tu nie pasuje „naprawdę”, więc nie ma złych odpowiedzi. Każdy wybór dziecka dostaje nagrodę. Pytania są zabawą wyobraźni: „Kto lubi fiolet?”, „Co zje dinozaur?”, „Komu damy prezent?”.',
       tip: 'To zaproszenie do rozmowy. Zapytaj: „Dlaczego krówka lubi niebieski?” i posłuchaj. Nie poprawiaj: dobra jest każda odpowiedź.',
     },

@@ -1,3 +1,4 @@
+import type { GroupId, PlaceId } from '../game/item-attributes';
 import type { ColorId, ItemId, ShapeId, TextureId } from '../game/types';
 
 export const LANGS = ['pl', 'en', 'de', 'fr', 'it', 'es', 'pt', 'nl'] as const;
@@ -91,6 +92,10 @@ export type HintPack = {
   home: (i: ItemId) => string; //                 "Where does the bee live?"
   baby: Record<'chick' | 'kitten' | 'puppy' | 'lamb' | 'calf' | 'duckling', string>; // "Where is the chick's mummy?"
   pair: (i: ItemId) => string; //                 "What goes with the sock?"
+  bigger: (i: ItemId) => string; //               "What is bigger than the cat?"
+  smaller: (i: ItemId) => string; //              "What is smaller than the horse?"
+  kind: Record<GroupId, string>; //               "Who else is an animal?"
+  place: Record<PlaceId, string>; //              "What else is in the kitchen?"
   // free ("make-believe") rounds
   likesColor: (c: ColorId) => string; //          "Who likes red?"
   suitsColor: (c: ColorId) => string; //          "Who suits red?"

@@ -66,6 +66,10 @@ export type MatchRule =
   | 'baby'        // mother → baby
   | 'weather'     // weather → thing you need (rain → umbrella)
   | 'pair'        // things that go together (toothbrush → cup, sock → shoe)
+  | 'bigger'      // what is clearly bigger than the prompt (cat → elephant)
+  | 'smaller'     // what is clearly smaller than the prompt (horse → ladybug)
+  | 'kind'        // another one of the same group (cat → dog: animals; apple → pear: food)
+  | 'place'       // another thing found in the same place (cup → bread: the kitchen)
   | 'shadow'      // silhouette → the item it belongs to
   | 'free';       // ABSTRACT: no right answer — every choice is celebrated
 

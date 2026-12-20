@@ -137,7 +137,7 @@ export const SUITES: Record<string, () => Promise<void>> = {
     await until('the guide', () => route() === '/guide' && guide());
     const g = guide()!;
     expect(g.basics === 4, `${g.basics} general cards (intro + tips), not 4`);
-    expect(g.worlds === WORLDS.length && WORLDS.length === 8, `${g.worlds} world cards of ${WORLDS.length}`);
+    expect(g.worlds === WORLDS.length && WORLDS.length === 11, `${g.worlds} world cards of ${WORLDS.length}`);
     await wait(1500);
     expect(route() === '/guide', 'the guide closed by itself');
     log({ guide: `${g.basics}+${g.worlds}` });
@@ -145,7 +145,7 @@ export const SUITES: Record<string, () => Promise<void>> = {
     await atHome();
   },
 
-  /** the guide in every language: its title, 4 + 8 cards, filled texts; Home leaves it */
+  /** the guide in every language: its title, 4 + 11 cards, filled texts; Home leaves it */
   async 'i18n-guide'() {
     for (const l of LANGS) {
       setLanguage(l);
@@ -155,7 +155,7 @@ export const SUITES: Record<string, () => Promise<void>> = {
       await until(`guide in ${l}`, () => route() === '/guide' && guide()?.lang === l);
       const g = guide()!;
       const G = GUIDES[l];
-      expect(g.title === G.title && g.basics === 1 + G.basics.length && g.basics === 4 && g.worlds === 8, `${l}: title/cards wrong (${JSON.stringify(g)})`);
+      expect(g.title === G.title && g.basics === 1 + G.basics.length && g.basics === 4 && g.worlds === 11, `${l}: title/cards wrong (${JSON.stringify(g)})`);
       const empty = [G.intro, G.worldsTitle, G.tipLabel, ...G.basics.flatMap((b) => [b.title, b.body]), ...G.worlds.flatMap((w) => [w.what, w.tip])].some((s) => !s.trim());
       expect(!empty, `${l}: an empty guide text`);
       log({ guideLang: l });

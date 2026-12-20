@@ -27,18 +27,23 @@ Caveat: no study gives an exact "best number of choices per age". The 2 → 3 �
 
 ## 2. Worlds and the difficulty curve (v0.2)
 
-8 worlds, 68 levels, 408 rounds. Every level has 6 rounds.
+11 worlds, 136 levels, 815 rounds (v1.0.9: levels doubled, three new worlds). Every level has 5-6 rounds. Level and world ids never change once shipped (players' stars are saved by id); `scripts/levels-snapshot.json` + `npm run test-logic` fail if a shipped level changes.
 
 | World | Title (PL / EN) | Levels | Age | Corners | What changes |
 |---|---|---|---|---|---|
-| 1 | Takie same / The same | 8 | 2+ | 2,2,2 → 3,3,3 → 4,4 | Identical picture. Distractors come from another category with a clearly different colour; from L6 the category can be the same. 48 different pictures, none repeated in the world. |
-| 2 | Kolory / Colours | 8 | 2+ → 3+ → 4+ | 2,2 → 3,3,3 → 4,4,4 | Six different colours per level. Easy levels never show confusable hues, and every corner has a different colour. The last level uses confusable hues as lures (4+). |
-| 3 | Kształty / Shapes | 7 | 3+ → 4+ | 2,2 → 3,3,3 → 4,4 | Six different shapes per level (square via gift/block, triangle via carrot/party hat). Shapeless animals as distractors first, then other clear shapes. |
-| 4 | **Cienie / Shadows** (new) | 6 | 3+ → 4+ | 2 → 3,3 → 4,4,4 | Dark silhouette → the item in colour. Easy levels use other silhouette families; hard levels use the same family (cat among horse and mouse). Look-alike outlines (ball/orange, sock/boot, cat/fox…) are never shown together. |
-| 5 | Wzorki / Patterns | 8 | 3+ → 4+ | 2,2 → 3,3,3 → 4,4,4 | Stripes, spots, wool, scales, feathers, fur, then materials (wood, waves, bricks, ice, honeycomb). The last two levels add same-colour lures. |
-| 6 | Kto z kim? / Who goes with whom? | 12 | 3+ → 4+ | 3 ×6 → 4 ×6 | Every level mixes mother & baby, food and homes (2–4 rounds of each), so the six mother/baby pairs never fill a level on their own. Easy → medium (same domain) → hard (colour lures). |
-| 7 | Pogoda i pary / Weather and pairs | 10 | 4+ → 5+ | 3 ×4 → 4 ×6 | Weather (max. 3 per level, since there are only 4 weather prompts) mixed with pairs (party set, beach set, bedtime, bathroom, clothes). Then lures, then a finale that mixes all rules. |
-| 8 | Wymyślanki / Make-believe | 9 | 3+ (all ages) | 4 | Rule `free`, answer `null`, themed: "Kto lubi ten kolor?", "Czyje wzorki?", "Komu prezent?", "Co zje dinozaur?", "Kto by tu zamieszkał?", "Wymyśl sam", "Co założymy?", "Komu ten kolor?", "Pobawmy się!". Nothing truly fits, and every choice is celebrated. |
+| 1 | Takie same / The same | 12 | 2+ | 2,2,2 → 3,3,3 → 4,4 | Identical picture. Distractors come from another category with a clearly different colour; from L6 the category can be the same. 48 different pictures, none repeated in the world. |
+| 2 | Kolory / Colours | 12 | 2+ → 3+ → 4+ | 2,2 → 3,3,3 → 4,4,4 | Six different colours per level. Easy levels never show confusable hues, and every corner has a different colour. The last level uses confusable hues as lures (4+). |
+| 3 | Kształty / Shapes | 11 | 3+ → 4+ | 2,2 → 3,3,3 → 4,4 | Six different shapes per level (square via gift/block, triangle via carrot/party hat). Shapeless animals as distractors first, then other clear shapes. |
+| 4 | Cienie / Shadows | 9 | 3+ → 4+ | 2 → 3,3 → 4,4,4 | Dark silhouette → the item in colour. Easy levels use other silhouette families; hard levels use the same family (cat among horse and mouse). Look-alike outlines (ball/orange, sock/boot, cat/fox…) are never shown together. |
+| 5 | Wzorki / Patterns | 12 | 3+ → 4+ | 2,2 → 3,3,3 → 4,4,4 | Stripes, spots, wool, scales, feathers, fur, then materials (wood, waves, bricks, ice, honeycomb). The last two levels add same-colour lures. |
+| 6 | Kto z kim? / Who goes with whom? | 18 | 3+ → 4+ | 3 ×6 → 4 ×6 | Every level mixes mother & baby, food and homes (2–4 rounds of each), so the six mother/baby pairs never fill a level on their own. Easy → medium (same domain) → hard (colour lures). |
+| 7 | Pogoda i pary / Weather and pairs | 15 | 4+ → 5+ | 3 ×4 → 4 ×6 | Weather (max. 3 per level, since there are only 4 weather prompts) mixed with pairs (party set, beach set, bedtime, bathroom, clothes). Then lures, then a finale that mixes all rules. |
+| 8 | Wymyślanki / Make-believe | 13 | 3+ (all ages) | 4 | Rule `free`, answer `null`, themed: "Kto lubi ten kolor?", "Czyje wzorki?", "Komu prezent?", "Co zje dinozaur?", "Kto by tu zamieszkał?", "Wymyśl sam", "Co założymy?", "Komu ten kolor?", "Pobawmy się!". Nothing truly fits, and every choice is celebrated. |
+| 9 | Duże i małe / Big and small | 12 | 3+ → 5+ | 2,2 → 3 ×2 → 4 ×6 | Rules `bigger` / `smaller` (`SIZE`, 1-6 in item-attributes.ts): the answer is at least 2 steps bigger (smaller) than the prompt and every distractor is strictly smaller (bigger), so nothing is ambiguous. Only things whose size a child knows (no sea, sun, flower, iceberg). Prompts of size 1 (bigger) and 6 (smaller) are impossible and never used. |
+| 10 | Do jednej gromadki / Same group | 11 | 3+ → 5+ | 2,2 → 3 ×3 → 4 ×6 | Rule `kind`: animals, food, clothes, vehicles, toys (`GROUP_OF`). A distractor may share NO broad kind with the prompt (a worm is food and an animal, a dinosaur a toy and an animal, so they never appear next to those prompts). |
+| 11 | Gdzie to jest? / Where is it? | 11 | 3+ → 5+ | 2,2 → 3 ×4 → 4 ×5 | Rule `place`: kitchen, bedroom, garden, farm, sky, water (`PLACE_OF`). Each thing has ONE place; anything that fits two places (clock, milk, pond, egg, snowflake, mushroom...) was left out on purpose. Small places (bedroom, water) pin their answers. |
+
+Map order is WORLD_SPECS order: 1-7, 9, 10, 11, then the make-believe world 8 last (ids are kept for saved progress and translations).
 
 Distractor difficulty is set per level in `levels.ts` (`diff`):
 - **easy**: clearly wrong. Another category or silhouette family, a different and non-confusable colour from the answer, and every corner a different colour.

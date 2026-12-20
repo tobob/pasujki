@@ -28,7 +28,7 @@
 
 Four pictures sit in the corners of the screen. A prompt appears in the middle: a picture, a colour, a shape, a shadow or a pattern. The child drags it to the corner where it belongs. The youngest players can just tap the corner.
 
-- **8 worlds, 68 levels:** The same, Colours, Shapes, Shadows, Patterns, Who goes with whom?, Weather and pairs, and Make-believe (where every answer is right).
+- **11 worlds, 136 levels:** The same, Colours, Shapes, Shadows, Patterns, Who goes with whom?, Weather and pairs, Big and small, Same group, Where is it?, and Make-believe (where every answer is right).
 - **Calm by design:**
   - Slow, soft animations and pastel colours, with nothing flashing.
   - No timers, no streaks and no "wrong" buzzer. A mistake just floats back to the middle.
@@ -100,7 +100,7 @@ src/
 │   ├── types.ts            # shared contract: item, colour, texture, shape and sound ids
 │   ├── palette.ts          # calm colour palette (every picture uses these exact colours)
 │   ├── item-attributes.ts  # what each picture is: colour, outline, food, home, baby, …
-│   ├── levels.ts           # seeded level generator (68 levels in 8 worlds)
+│   ├── levels.ts           # seeded level generator (136 levels in 11 worlds)
 │   └── engine/             # progression and unlocking, sound
 ├── art/                    # every picture, texture and shape as an SVG component
 ├── audio/                  # sound registry

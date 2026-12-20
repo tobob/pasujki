@@ -27,8 +27,8 @@ runs the fast simulator-free `scripts/test-logic.ts` instead.
 |---|---|
 | `launch` | the start screen: Play / map / "?" / grown-ups buttons exist, Polish labels, no console errors |
 | `play-flow` | Play -> level w1-l1: every round answered through the real corner handlers (the engine knows the right corner), "well done" with 3 stars and its buttons, stars saved, map, back to the start |
-| `guide` | the "?" opens the guide: 4 general cards (intro + 3 tips) and a card for each of the 8 worlds; it stays open; its Home button leaves |
-| `i18n-guide` | the guide in all 8 languages: title, 4 + 8 cards, no empty texts; the start screen's "?" label follows the language |
+| `guide` | the "?" opens the guide: 4 general cards (intro + 3 tips) and a card for each of the 11 worlds; it stays open; its Home button leaves |
+| `i18n-guide` | the guide in all 8 languages: title, 4 + 11 cards, no empty texts; the start screen's "?" label follows the language |
 | `gate` | grown-ups' gate: the area is closed before it; a wrong answer leaves (back at the start, area closed); the right answer opens it |
 | `language` | in the grown-ups' area pl -> de -> pl: the start screen's button labels and the "?" label change each time, the language is saved; ends in German, then a **relaunch** (`language-check`, no reset) is still German |
 | `lang-device` | a first launch with `-AppleLanguages (de)` and no saved language starts in German and saves it |

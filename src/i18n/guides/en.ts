@@ -49,6 +49,21 @@ export const guide: Guide = {
       tip: 'Look out of the window: "What is the weather today? What shall we take for a walk?"',
     },
     {
+      what:
+        'The middle shows a thing and the child looks in the corners for something bigger or smaller than it, for example a calf is bigger than a mouse and a ladybird is smaller than a horse. The difference is always easy to see. It starts at age 3, with trickier levels for older children.',
+      tip: 'Compare things during the day: "Which is bigger, the chair or the table?" Show it with your hands: big and small.',
+    },
+    {
+      what:
+        'The middle shows a thing and the child finds another one from the same group in the corners: another animal, fruit, piece of clothing, vehicle or toy. A dog goes with the cat, a pear goes with the apple.',
+      tip: 'Sort things at home together: "Where is another piece of clothing? And one more toy?" Say the group names out loud.',
+    },
+    {
+      what:
+        'The middle shows a thing and the child looks for something found in the same place: the kitchen, the bedroom, the garden, the farm, the sky or the water. Bread goes with the cup, a cloud goes with the sun.',
+      tip: 'Talk about where things are at home: "What is in the kitchen? And what do we have in the garden?"',
+    },
+    {
       what: 'This is our make-believe land: nothing really fits, so there are no wrong answers. Every choice the child makes is celebrated. The questions are play for the imagination: "Who likes purple?", "What would a dinosaur eat?", "Who gets the present?"',
       tip: 'It is an invitation to talk. Ask "Why does the cow like blue?" and listen. Do not correct: every answer is a good one.',
     },

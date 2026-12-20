@@ -70,3 +70,4 @@ Spokojna gra w dopasowywanie dla dzieci 2–4 lat. Ekran podzielony na 4 ćwiart
 - 2026-12-20 13:03 — 1.0.8: EAS bez limitu buildów, więc build lokalny (iOS .ipa przez eas submit do ASC, Android .aab na Google Play alpha). Nowy ekran startowy z magicznym tłem, '?' z instrukcją, wybór języka, testy e2e. Mail z linkiem Play wysłany do Boba.
 - 2026-12-20 13:12 — metadata:push 1.0.8 (bez apple.review)
 - 2026-12-20 13:20 — 1.0.8 (14) wysłane do App Review przez Chrome (ASC), status Waiting for Review; wydanie automatyczne po akceptacji.
+- 2026-12-20 — poziomy x2 (68 → 136), 3 nowe światy (Duże i małe, Do jednej gromadki, Gdzie to jest?: reguły bigger/smaller/kind/place), opisy w ? i tłumaczenia 8 języków, test bezpieczeństwa aktualizacji (scripts/levels-snapshot.json: wydane poziomy nie mogą się zmienić), jeszcze nie wydane
