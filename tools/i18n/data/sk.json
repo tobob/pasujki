@@ -1,0 +1,1249 @@
+{
+ "code": "sk",
+ "name": "Slovenčina",
+ "titles": {
+  "world-1": "To isté",
+  "world-2": "Farby",
+  "world-3": "Tvary",
+  "world-4": "Tiene",
+  "world-5": "Vzory",
+  "world-6": "Kto patrí ku komu?",
+  "world-7": "Počasie a páry",
+  "world-8": "Vymýšľanky",
+  "world-9": "Veľké a malé",
+  "world-10": "Rovnaká skupina",
+  "world-11": "Kde to je?",
+  "w1-l1": "Prvé kroky",
+  "w1-l2": "Kde je ten druhý?",
+  "w1-l3": "Nájdi dvojča",
+  "w1-l4": "Tri okienka",
+  "w1-l5": "Čo tu máme?",
+  "w1-l6": "Hádaj!",
+  "w1-l7": "Štyri okienka",
+  "w1-l8": "Bystré očká",
+  "w1-l9": "Noví kamaráti",
+  "w1-l10": "Kto sa skrýva?",
+  "w1-l11": "Dvaja rovnakí",
+  "w1-l12": "Majster dvojičiek",
+  "w2-l1": "Prvé farby",
+  "w2-l2": "Farebný deň",
+  "w2-l3": "Dúha",
+  "w2-l4": "Nové farby",
+  "w2-l5": "Tmavé a svetlé",
+  "w2-l6": "Štyri farby",
+  "w2-l7": "Všetky farby",
+  "w2-l8": "Podobné farby",
+  "w2-l9": "Farebná hra",
+  "w2-l10": "Dúhový svet",
+  "w2-l11": "Skoro rovnaké",
+  "w2-l12": "Majster farieb",
+  "w3-l1": "Kruh a hviezda",
+  "w3-l2": "Štvorec a srdce",
+  "w3-l3": "Trojuholník a polmesiac",
+  "w3-l4": "Ovál",
+  "w3-l5": "Obdĺžnik",
+  "w3-l6": "Štyri tvary",
+  "w3-l7": "Všetky tvary",
+  "w3-l8": "Nájdi tvar",
+  "w3-l9": "Hviezdy a srdcia",
+  "w3-l10": "Lovec tvarov",
+  "w3-l11": "Majster tvarov",
+  "w4-l1": "Čí je to tieň?",
+  "w4-l2": "Skrytý v tieni",
+  "w4-l3": "Tiene na stene",
+  "w4-l4": "Štyri tiene",
+  "w4-l5": "Podobné tiene",
+  "w4-l6": "Majster tieňov",
+  "w4-l7": "Hádaj tieň",
+  "w4-l8": "Záhadné tiene",
+  "w4-l9": "Detektív tieňov",
+  "w5-l1": "Prúžky a bodky",
+  "w5-l2": "Srsť a perie",
+  "w5-l3": "Kto to má?",
+  "w5-l4": "Z čoho je to?",
+  "w5-l5": "Mäkké a tvrdé",
+  "w5-l6": "Štyri vzory",
+  "w5-l7": "Ostré oči",
+  "w5-l8": "Majster vzorov",
+  "w5-l9": "Mäkká srsť",
+  "w5-l10": "Vzory okolo nás",
+  "w5-l11": "Škvrny a ľad",
+  "w5-l12": "Detektív vzorov",
+  "w6-l1": "Mama a bábätko",
+  "w6-l2": "Kto čo je?",
+  "w6-l3": "Kde to býva?",
+  "w6-l4": "Domčeky a maškrty",
+  "w6-l5": "Dobrú chuť!",
+  "w6-l6": "Kto kde býva?",
+  "w6-l7": "Všetky mamy",
+  "w6-l8": "Lesní kamaráti",
+  "w6-l9": "Na lúke a pri rybníku",
+  "w6-l10": "Pozor!",
+  "w6-l11": "Podobní kamaráti",
+  "w6-l12": "Majster zvierat",
+  "w6-l13": "Na farme",
+  "w6-l14": "Jedlo pre zvieratká",
+  "w6-l15": "Kto kde spí?",
+  "w6-l16": "Mláďatá a mamy",
+  "w6-l17": "Záludní kamaráti",
+  "w6-l18": "Veľký test",
+  "w7-l1": "Aké je počasie?",
+  "w7-l2": "Čo potrebujeme?",
+  "w7-l3": "Čo k čomu patrí?",
+  "w7-l4": "Páry",
+  "w7-l5": "Dážď a sneh",
+  "w7-l6": "Narodeniny",
+  "w7-l7": "Čo kam patrí?",
+  "w7-l8": "Pozor na farby",
+  "w7-l9": "Záludné páry",
+  "w7-l10": "Majster párov",
+  "w7-l11": "Slnečno a daždivo",
+  "w7-l12": "Na prechádzke",
+  "w7-l13": "Večer doma",
+  "w7-l14": "Prekvapenie z počasia",
+  "w7-l15": "Majster počasia",
+  "w9-l1": "Čo je väčšie?",
+  "w9-l2": "Čo je menšie?",
+  "w9-l3": "Obrovské a maličké",
+  "w9-l4": "Obri a omrvinky",
+  "w9-l5": "Veľké alebo malé?",
+  "w9-l6": "Porovnaj veľkosť",
+  "w9-l7": "Od myši po slona",
+  "w9-l8": "Kto je najväčší?",
+  "w9-l9": "Malí a veľkí",
+  "w9-l10": "Pozorné oči",
+  "w9-l11": "Skoro obor",
+  "w9-l12": "Majster veľkostí",
+  "w10-l1": "Kto patrí k sebe?",
+  "w10-l2": "Zvieratká spolu",
+  "w10-l3": "Jedlo spolu",
+  "w10-l4": "Oblečenie spolu",
+  "w10-l5": "Dopravné prostriedky a hračky",
+  "w10-l6": "Čo ide s čím?",
+  "w10-l7": "Kto ešte?",
+  "w10-l8": "Všetky skupiny",
+  "w10-l9": "Maškrty a maznáčikovia",
+  "w10-l10": "Podobné, ale iné",
+  "w10-l11": "Majster skupín",
+  "w11-l1": "V kuchyni",
+  "w11-l2": "Na oblohe",
+  "w11-l3": "V záhrade",
+  "w11-l4": "Na farme",
+  "w11-l5": "Vo vode",
+  "w11-l6": "Spálňa a ďalšie",
+  "w11-l7": "Kam to patrí?",
+  "w11-l8": "Dom a dvor",
+  "w11-l9": "Všetky miesta",
+  "w11-l10": "Nájdi miesto",
+  "w11-l11": "Majster miest",
+  "w8-l1": "Kto má rád túto farbu?",
+  "w8-l2": "Čie sú to vzory?",
+  "w8-l3": "Darček pre koho?",
+  "w8-l4": "Čo by zjedol dinosaurus?",
+  "w8-l5": "Kto by tu býval?",
+  "w8-l6": "Tvoj vlastný nápad",
+  "w8-l7": "Čo si oblečieme?",
+  "w8-l8": "Čia je to farba?",
+  "w8-l9": "Poďme sa hrať!",
+  "w8-l10": "Kto má rád tento tvar?",
+  "w8-l11": "Čo by zjedla dúha?",
+  "w8-l12": "Kto by tu býval?",
+  "w8-l13": "Zasa hra"
+ },
+ "ui": {
+  "play": "Hrať",
+  "map": "Mapa svetov",
+  "parents": "Pre rodičov",
+  "languageTitle": "Jazyk",
+  "start": "Domov",
+  "back": "Späť",
+  "exit": "Odísť",
+  "next": "Ďalšia úroveň",
+  "bravo": "Šikovné!",
+  "gateTitle": "Pre dospelých",
+  "gateHold": "Požiadaj dospelého. Podrž tlačidlo 3 sekundy.",
+  "gateHoldButton": "Podržať",
+  "gateQuestion": "Koľko je {a} krát {b}?",
+  "music": "Hudba",
+  "sounds": "Zvuky a vibrácie",
+  "hints": "Zobrazovať nápovedy",
+  "hintsDetail": "Krátka veta nad plochou, napr. „Čo je červené?“",
+  "unlockAll": "Odomknúť všetky úrovne",
+  "unlockAllDetail": "Pre staršie deti: hneď otvorí všetky svety.",
+  "reset": "Vynulovať postup",
+  "resetTitle": "Vynulovať postup?",
+  "resetBody": "Hviezdičky a odomknuté úrovne sa odstránia.",
+  "cancel": "Zrušiť",
+  "resetConfirm": "Vynulovať",
+  "aboutTitle": "O hre",
+  "about": "Pasujki je pokojná hra na priraďovanie pre deti vo veku 2–5 rokov. Dieťa pretiahne obrázok zo stredu do zodpovedajúceho rohu (alebo na ten roh jednoducho klepne). Nie je tu žiadny časomer, žiadny trest ani náhlenie, omyl je len ďalší pokus. Po druhom omyle správny roh jemne zažiari.",
+  "worldsTitle": "Svety a vek",
+  "worlds": "To isté (od 2 rokov) → Farby → Tvary → Tiene → Vzory (3+) → Kto patrí ku komu? (jedlo, domčeky, mamy) → Počasie a páry (4–5 rokov) → Veľké a malé, Rovnaká skupina, Kde to je? (od 3 rokov). Ďalší svet sa otvorí, keď je dokončená polovica predchádzajúceho. „Vymýšľanky“ sú otvorené vždy: nie sú tam žiadne zlé odpovede - každá voľba je správna a je pozvaním na rozhovor („Prečo má kravička rada modrú?“).",
+  "soundTitle": "Zvuk",
+  "soundNote": "Hra rešpektuje prepínač stlmenia na iPhone: keď je telefón stlmený, hudba ani zvuky nehrajú. Hudba je tichá a vypne sa, keď aplikáciu opustíš.",
+  "safetyTitle": "Bezpečnosť",
+  "safety": "Žiadne reklamy, účty, internetové pripojenia ani zber údajov, hra funguje úplne offline. Nastavenia, táto stránka a dva odkazy na konci (hodnotenie v obchode a stránka so spätnou väzbou na pastelki.club, obe sa otvárajú mimo aplikácie) sú za bránou pre rodičov.",
+  "version": "Verzia",
+  "rateApp": "Ohodnoť Pasujki v obchode {store}",
+  "rateShort": "Ohodnotiť v obchode {store}",
+  "feedbackButton": "Pošli nám spätnú väzbu",
+  "linksNote": "Oba sa otvoria mimo aplikácie: obchod alebo krátka stránka so spätnou väzbou na pastelki.club v prehliadači.",
+  "moreTitle": "Viac od Pastelkov",
+  "moreYoutube": "Rozprávky na YouTube",
+  "moreSite": "pastelki.club: obrázky a omaľovánky na tlač",
+  "moreNote": "Oba sa otvoria v prehliadači, mimo aplikácie.",
+  "siteTitle": "Na našej stránke",
+  "siteSupport": "Pomoc a kontakt",
+  "sitePrivacy": "Zásady ochrany osobných údajov (úplné znenie)",
+  "siteTerms": "Podmienky používania",
+  "leaveTitle": "Otvárame stránku v prehliadači",
+  "leaveIos": "Otvárame {url} v prehliadači (Safari), mimo aplikácie.",
+  "leaveAndroid": "Otvárame {url} v prehliadači, mimo aplikácie.",
+  "open": "Otvoriť",
+  "siteUpdate": "Skontrolovať aktualizácie",
+  "storeTitle": "Otvárame stránku obchodu",
+  "storeIos": "Otvárame {url} v App Store, mimo aplikácie.",
+  "storeAndroid": "Otvárame {url} v Google Play, mimo aplikácie.",
+  "likeTitle": "Páčia sa ti Pasujki?",
+  "likeYes": "Áno",
+  "likeNo": "Nie veľmi",
+  "notNow": "Teraz nie",
+  "noTitle": "Ďakujeme, že nám to hovoríš",
+  "noBody": "V prehliadači sa otvorí krátka stránka na pastelki.club, kde nám môžeš napísať, čo by mohlo byť lepšie.",
+  "tellUs": "Napíš, čo by mohlo byť lepšie"
+ },
+ "numbers": [
+  "nula",
+  "jeden",
+  "dva",
+  "tri",
+  "štyri",
+  "päť",
+  "šesť",
+  "sedem",
+  "osem",
+  "deväť"
+ ],
+ "fixed": {
+  "texture.stripes_bw": "Kto má čierne a biele pruhy?",
+  "texture.stripes_orange": "Kto má takéto pruhy?",
+  "texture.spots_red_black": "Kto má takéto bodky?",
+  "texture.spots_giraffe": "Kto má takéto škvrny?",
+  "texture.wool": "Kto má mäkkú vlnu?",
+  "texture.feathers": "Kto má perie?",
+  "texture.scales": "Kto má šupiny?",
+  "texture.honeycomb": "Kde je medová plástva?",
+  "texture.wood": "Čo je z dreva?",
+  "texture.waves": "Kde sú vlny?",
+  "texture.polka": "Kto by chcel bodky?",
+  "texture.checks": "Kto by chcel kocky?",
+  "texture.bricks": "Čo je z tehál?",
+  "texture.grass": "Kto by chcel trávu?",
+  "texture.ice": "Čo je z ľadu?",
+  "texture.fur_brown": "Kto má hnedú srsť?",
+  "weather.sun": "Svieti slnko! Čo potrebujeme?",
+  "weather.raindrop": "Prší! Čo potrebujeme?",
+  "weather.cloud": "Obláčik! Bude pršať. Čo potrebujeme?",
+  "weather.snowflake": "Sneží! Čo potrebujeme?",
+  "baby.chick": "Kde je mama kuriatka?",
+  "baby.kitten": "Kde je mama mačiatka?",
+  "baby.puppy": "Kde je mama šteniatka?",
+  "baby.lamb": "Kde je mama jahniatka?",
+  "baby.calf": "Kde je mama teliatka?",
+  "baby.duckling": "Kde je mama káčatka?",
+  "freeTexture.stripes_bw": "Kto by chcel pruhy?",
+  "freeTexture.bricks": "Kto postaví tehlový domček?",
+  "freeTexture.waves": "Kto sa chce ísť kúpať?",
+  "freeTexture.honeycomb": "Komu sa páči tento vzor?",
+  "freeTexture.wool": "Kto dostane vlnený sveter?",
+  "kind.animal": "Kto ešte je zviera?",
+  "kind.food": "Čo ešte môžeme jesť?",
+  "kind.clothes": "Čo ešte môžeme nosiť na sebe?",
+  "kind.vehicle": "Čím ešte môžeme cestovať?",
+  "kind.toy": "S čím sa ešte môžeme hrať?",
+  "place.kitchen": "Čo ešte je v kuchyni?",
+  "place.bedroom": "Čo ešte je v spálni?",
+  "place.garden": "Čo ešte je v záhrade?",
+  "place.farm": "Čo ešte je na farme?",
+  "place.sky": "Čo ešte je na oblohe?",
+  "place.water": "Čo ešte je vo vode?",
+  "shadow.0": "Čí je to tieň?",
+  "shadow.1": "Kto sa skrýva v tieni?",
+  "shadow.2": "Komu patrí tento tieň?",
+  "live.0": "Kto by tu býval?",
+  "live.1": "Čí bude tento domov?",
+  "live.2": "Kto sa sem nasťahuje?",
+  "wear.0": "Kto si to oblečie?",
+  "wear.1": "Kto sa do toho oblečie?",
+  "play.0": "Kto sa s tým bude hrať?",
+  "play.1": "Kto sa chce hrať?",
+  "suits": "Komu to pristane?",
+  "give": "Komu to dáš?"
+ },
+ "templates": {
+  "isColor": "Čo je {c}?",
+  "looksLike": "Čo vyzerá ako {s}?",
+  "same": "Nájdi to isté: {n}",
+  "food": "Kto má rád {a}?",
+  "home": "Kde býva {n}?",
+  "pair": "Čo patrí {w}?",
+  "bigger": "Čo je väčšie ako {t}?",
+  "smaller": "Čo je menšie ako {t}?",
+  "likesColor": "Kto má rád {cn}?",
+  "suitsColor": "Komu dáme {cn}?",
+  "getsShape": "Kto dostane {sa}?",
+  "eat": "Čo zje {n}?",
+  "wants": "Kto chce {a}?"
+ },
+ "colors": {
+  "red": {
+   "c": "červené",
+   "cn": "červenú farbu"
+  },
+  "yellow": {
+   "c": "žlté",
+   "cn": "žltú farbu"
+  },
+  "blue": {
+   "c": "modré",
+   "cn": "modrú farbu"
+  },
+  "green": {
+   "c": "zelené",
+   "cn": "zelenú farbu"
+  },
+  "orange": {
+   "c": "oranžové",
+   "cn": "oranžovú farbu"
+  },
+  "purple": {
+   "c": "fialové",
+   "cn": "fialovú farbu"
+  },
+  "pink": {
+   "c": "ružové",
+   "cn": "ružovú farbu"
+  },
+  "brown": {
+   "c": "hnedé",
+   "cn": "hnedú farbu"
+  },
+  "white": {
+   "c": "biele",
+   "cn": "bielu farbu"
+  },
+  "black": {
+   "c": "čierne",
+   "cn": "čiernu farbu"
+  },
+  "grey": {
+   "c": "sivé",
+   "cn": "sivú farbu"
+  }
+ },
+ "shapes": {
+  "circle": {
+   "s": "kruh",
+   "sa": "kruh"
+  },
+  "square": {
+   "s": "štvorec",
+   "sa": "štvorec"
+  },
+  "triangle": {
+   "s": "trojuholník",
+   "sa": "trojuholník"
+  },
+  "star": {
+   "s": "hviezda",
+   "sa": "hviezdu"
+  },
+  "heart": {
+   "s": "srdce",
+   "sa": "srdce"
+  },
+  "oval": {
+   "s": "ovál",
+   "sa": "ovál"
+  },
+  "rectangle": {
+   "s": "obdĺžnik",
+   "sa": "obdĺžnik"
+  },
+  "crescent": {
+   "s": "polmesiac",
+   "sa": "polmesiac"
+  }
+ },
+ "items": {
+  "cat": {
+   "n": "mačka",
+   "a": "mačku",
+   "t": "mačka",
+   "w": "k mačke"
+  },
+  "dog": {
+   "n": "pes",
+   "a": "psa",
+   "t": "pes",
+   "w": "k psovi"
+  },
+  "cow": {
+   "n": "kravička",
+   "a": "kravičku",
+   "t": "kravička",
+   "w": "ku kravičke"
+  },
+  "pig": {
+   "n": "prasiatko",
+   "a": "prasiatko",
+   "t": "prasiatko",
+   "w": "k prasiatku"
+  },
+  "sheep": {
+   "n": "ovečka",
+   "a": "ovečku",
+   "t": "ovečka",
+   "w": "k ovečke"
+  },
+  "horse": {
+   "n": "koník",
+   "a": "koníka",
+   "t": "koník",
+   "w": "ku koníkovi"
+  },
+  "hen": {
+   "n": "sliepočka",
+   "a": "sliepočku",
+   "t": "sliepočka",
+   "w": "k sliepočke"
+  },
+  "duck": {
+   "n": "kačička",
+   "a": "kačičku",
+   "t": "kačička",
+   "w": "ku kačičke"
+  },
+  "frog": {
+   "n": "žabka",
+   "a": "žabku",
+   "t": "žabka",
+   "w": "k žabke"
+  },
+  "fish": {
+   "n": "rybka",
+   "a": "rybku",
+   "t": "rybka",
+   "w": "k rybke"
+  },
+  "elephant": {
+   "n": "slon",
+   "a": "slona",
+   "t": "slon",
+   "w": "k slonovi"
+  },
+  "lion": {
+   "n": "lev",
+   "a": "leva",
+   "t": "lev",
+   "w": "k levovi"
+  },
+  "giraffe": {
+   "n": "žirafa",
+   "a": "žirafu",
+   "t": "žirafa",
+   "w": "k žirafe"
+  },
+  "zebra": {
+   "n": "zebra",
+   "a": "zebru",
+   "t": "zebra",
+   "w": "k zebre"
+  },
+  "tiger": {
+   "n": "tiger",
+   "a": "tigra",
+   "t": "tiger",
+   "w": "k tigrovi"
+  },
+  "ladybug": {
+   "n": "lienka",
+   "a": "lienku",
+   "t": "lienka",
+   "w": "k lienke"
+  },
+  "bee": {
+   "n": "včielka",
+   "a": "včielku",
+   "t": "včielka",
+   "w": "k včielke"
+  },
+  "butterfly": {
+   "n": "motýlik",
+   "a": "motýlika",
+   "t": "motýlik",
+   "w": "k motýlikovi"
+  },
+  "bear": {
+   "n": "medvedík",
+   "a": "medvedíka",
+   "t": "medvedík",
+   "w": "k medvedíkovi"
+  },
+  "rabbit": {
+   "n": "zajačik",
+   "a": "zajačika",
+   "t": "zajačik",
+   "w": "k zajačikovi"
+  },
+  "mouse": {
+   "n": "myška",
+   "a": "myšku",
+   "t": "myška",
+   "w": "k myške"
+  },
+  "owl": {
+   "n": "sova",
+   "a": "sovu",
+   "t": "sova",
+   "w": "k sove"
+  },
+  "penguin": {
+   "n": "tučniak",
+   "a": "tučniaka",
+   "t": "tučniak",
+   "w": "k tučniakovi"
+  },
+  "monkey": {
+   "n": "opička",
+   "a": "opičku",
+   "t": "opička",
+   "w": "k opičke"
+  },
+  "snail": {
+   "n": "slimák",
+   "a": "slimáka",
+   "t": "slimák",
+   "w": "k slimákovi"
+  },
+  "turtle": {
+   "n": "korytnačka",
+   "a": "korytnačku",
+   "t": "korytnačka",
+   "w": "ku korytnačke"
+  },
+  "squirrel": {
+   "n": "veverička",
+   "a": "veveričku",
+   "t": "veverička",
+   "w": "k veveričke"
+  },
+  "flamingo": {
+   "n": "plameniak",
+   "a": "plameniaka",
+   "t": "plameniak",
+   "w": "k plameniakovi"
+  },
+  "whale": {
+   "n": "veľryba",
+   "a": "veľrybu",
+   "t": "veľryba",
+   "w": "k veľrybe"
+  },
+  "parrot": {
+   "n": "papagáj",
+   "a": "papagája",
+   "t": "papagáj",
+   "w": "k papagájovi"
+  },
+  "chick": {
+   "n": "kuriatko",
+   "a": "kuriatko",
+   "t": "kuriatko",
+   "w": "ku kuriatku"
+  },
+  "kitten": {
+   "n": "mačiatko",
+   "a": "mačiatko",
+   "t": "mačiatko",
+   "w": "k mačiatku"
+  },
+  "puppy": {
+   "n": "šteniatko",
+   "a": "šteniatko",
+   "t": "šteniatko",
+   "w": "k šteniatku"
+  },
+  "lamb": {
+   "n": "jahniatko",
+   "a": "jahniatko",
+   "t": "jahniatko",
+   "w": "k jahniatku"
+  },
+  "calf": {
+   "n": "teliatko",
+   "a": "teliatko",
+   "t": "teliatko",
+   "w": "k teliatku"
+  },
+  "duckling": {
+   "n": "káčatko",
+   "a": "káčatko",
+   "t": "káčatko",
+   "w": "ku káčatku"
+  },
+  "strawberry": {
+   "n": "jahoda",
+   "a": "jahodu",
+   "t": "jahoda",
+   "w": "k jahode"
+  },
+  "banana": {
+   "n": "banán",
+   "a": "banán",
+   "t": "banán",
+   "w": "k banánu"
+  },
+  "lemon": {
+   "n": "citrón",
+   "a": "citrón",
+   "t": "citrón",
+   "w": "k citrónu"
+  },
+  "orange": {
+   "n": "pomaranč",
+   "a": "pomaranč",
+   "t": "pomaranč",
+   "w": "k pomaranču"
+  },
+  "apple": {
+   "n": "jablko",
+   "a": "jablko",
+   "t": "jablko",
+   "w": "k jablku"
+  },
+  "pear": {
+   "n": "hruška",
+   "a": "hrušku",
+   "t": "hruška",
+   "w": "k hruške"
+  },
+  "grapes": {
+   "n": "hrozno",
+   "a": "hrozno",
+   "t": "hrozno",
+   "w": "k hroznu"
+  },
+  "carrot": {
+   "n": "mrkva",
+   "a": "mrkvu",
+   "t": "mrkva",
+   "w": "k mrkve"
+  },
+  "cheese": {
+   "n": "syr",
+   "a": "syr",
+   "t": "syr",
+   "w": "k syru"
+  },
+  "bone": {
+   "n": "kosť",
+   "a": "kosť",
+   "t": "kosť",
+   "w": "ku kosti"
+  },
+  "honey": {
+   "n": "med",
+   "a": "med",
+   "t": "med",
+   "w": "k medu"
+  },
+  "leaf": {
+   "n": "lístok",
+   "a": "lístok",
+   "t": "lístok",
+   "w": "k lístku"
+  },
+  "acorn": {
+   "n": "žaluď",
+   "a": "žaluď",
+   "t": "žaluď",
+   "w": "k žaluďu"
+  },
+  "milk": {
+   "n": "mlieko",
+   "a": "mlieko",
+   "t": "mlieko",
+   "w": "k mlieku"
+  },
+  "watermelon": {
+   "n": "melón",
+   "a": "melón",
+   "t": "melón",
+   "w": "k melónu"
+  },
+  "blueberries": {
+   "n": "čučoriedky",
+   "a": "čučoriedky",
+   "t": "čučoriedky",
+   "w": "k čučoriedkam"
+  },
+  "corn": {
+   "n": "kukurica",
+   "a": "kukuricu",
+   "t": "kukurica",
+   "w": "ku kukurici"
+  },
+  "bread": {
+   "n": "chlebík",
+   "a": "chlebík",
+   "t": "chlebík",
+   "w": "k chlebíku"
+  },
+  "egg": {
+   "n": "vajíčko",
+   "a": "vajíčko",
+   "t": "vajíčko",
+   "w": "k vajíčku"
+  },
+  "worm": {
+   "n": "červík",
+   "a": "červíka",
+   "t": "červík",
+   "w": "k červíkovi"
+  },
+  "doghouse": {
+   "n": "búda",
+   "a": "búdu",
+   "t": "búda",
+   "w": "k búde"
+  },
+  "beehive": {
+   "n": "úľ",
+   "a": "úľ",
+   "t": "úľ",
+   "w": "k úľu"
+  },
+  "nest": {
+   "n": "hniezdo",
+   "a": "hniezdo",
+   "t": "hniezdo",
+   "w": "k hniezdu"
+  },
+  "pond": {
+   "n": "rybník",
+   "a": "rybník",
+   "t": "rybník",
+   "w": "k rybníku"
+  },
+  "barn": {
+   "n": "stodola",
+   "a": "stodolu",
+   "t": "stodola",
+   "w": "k stodole"
+  },
+  "iceberg": {
+   "n": "ľadová kryha",
+   "a": "ľadovú kryhu",
+   "t": "ľadová kryha",
+   "w": "k ľadovej kryhe"
+  },
+  "tree": {
+   "n": "strom",
+   "a": "strom",
+   "t": "strom",
+   "w": "k stromu"
+  },
+  "sea": {
+   "n": "more",
+   "a": "more",
+   "t": "more",
+   "w": "k moru"
+  },
+  "hutch": {
+   "n": "klietka",
+   "a": "klietku",
+   "t": "klietka",
+   "w": "ku klietke"
+  },
+  "kennel_bowl": {
+   "n": "miska",
+   "a": "misku",
+   "t": "miska",
+   "w": "k miske"
+  },
+  "ball": {
+   "n": "lopta",
+   "a": "loptu",
+   "t": "lopta",
+   "w": "k lopte"
+  },
+  "sun": {
+   "n": "slniečko",
+   "a": "slniečko",
+   "t": "slniečko",
+   "w": "k slniečku"
+  },
+  "moon": {
+   "n": "mesiac",
+   "a": "mesiac",
+   "t": "mesiac",
+   "w": "k mesiacu"
+  },
+  "star": {
+   "n": "hviezdička",
+   "a": "hviezdičku",
+   "t": "hviezdička",
+   "w": "k hviezdičke"
+  },
+  "cloud": {
+   "n": "obláčik",
+   "a": "obláčik",
+   "t": "obláčik",
+   "w": "k obláčiku"
+  },
+  "umbrella": {
+   "n": "dáždnik",
+   "a": "dáždnik",
+   "t": "dáždnik",
+   "w": "k dáždniku"
+  },
+  "raindrop": {
+   "n": "kvapka",
+   "a": "kvapku",
+   "t": "kvapka",
+   "w": "ku kvapke"
+  },
+  "snowflake": {
+   "n": "snehová vločka",
+   "a": "snehovú vločku",
+   "t": "snehová vločka",
+   "w": "k snehovej vločke"
+  },
+  "snowman": {
+   "n": "snehuliak",
+   "a": "snehuliaka",
+   "t": "snehuliak",
+   "w": "k snehuliakovi"
+  },
+  "scarf": {
+   "n": "šál",
+   "a": "šál",
+   "t": "šál",
+   "w": "k šálu"
+  },
+  "sunglasses": {
+   "n": "slnečné okuliare",
+   "a": "slnečné okuliare",
+   "t": "slnečné okuliare",
+   "w": "k slnečným okuliarom"
+  },
+  "boot": {
+   "n": "gumák",
+   "a": "gumák",
+   "t": "gumák",
+   "w": "ku gumáku"
+  },
+  "hat": {
+   "n": "čiapka",
+   "a": "čiapku",
+   "t": "čiapka",
+   "w": "k čiapke"
+  },
+  "mitten": {
+   "n": "rukavička",
+   "a": "rukavičku",
+   "t": "rukavička",
+   "w": "k rukavičke"
+  },
+  "cup": {
+   "n": "šálka",
+   "a": "šálku",
+   "t": "šálka",
+   "w": "k šálke"
+  },
+  "spoon": {
+   "n": "lyžička",
+   "a": "lyžičku",
+   "t": "lyžička",
+   "w": "k lyžičke"
+  },
+  "toothbrush": {
+   "n": "zubná kefka",
+   "a": "zubnú kefku",
+   "t": "zubná kefka",
+   "w": "k zubnej kefke"
+  },
+  "soap": {
+   "n": "mydlo",
+   "a": "mydlo",
+   "t": "mydlo",
+   "w": "k mydlu"
+  },
+  "bed": {
+   "n": "postieľka",
+   "a": "postieľku",
+   "t": "postieľka",
+   "w": "k postieľke"
+  },
+  "pillow": {
+   "n": "vankúš",
+   "a": "vankúš",
+   "t": "vankúš",
+   "w": "k vankúšu"
+  },
+  "car": {
+   "n": "autíčko",
+   "a": "autíčko",
+   "t": "autíčko",
+   "w": "k autíčku"
+  },
+  "boat": {
+   "n": "loďka",
+   "a": "loďku",
+   "t": "loďka",
+   "w": "k loďke"
+  },
+  "airplane": {
+   "n": "lietadlo",
+   "a": "lietadlo",
+   "t": "lietadlo",
+   "w": "k lietadlu"
+  },
+  "train": {
+   "n": "vlak",
+   "a": "vlak",
+   "t": "vlak",
+   "w": "k vlaku"
+  },
+  "bicycle": {
+   "n": "bicykel",
+   "a": "bicykel",
+   "t": "bicykel",
+   "w": "k bicyklu"
+  },
+  "flower": {
+   "n": "kvietok",
+   "a": "kvietok",
+   "t": "kvietok",
+   "w": "ku kvietku"
+  },
+  "house": {
+   "n": "domček",
+   "a": "domček",
+   "t": "domček",
+   "w": "k domčeku"
+  },
+  "key": {
+   "n": "kľúčik",
+   "a": "kľúčik",
+   "t": "kľúčik",
+   "w": "ku kľúčiku"
+  },
+  "drum": {
+   "n": "bubienok",
+   "a": "bubienok",
+   "t": "bubienok",
+   "w": "k bubienku"
+  },
+  "balloon": {
+   "n": "balónik",
+   "a": "balónik",
+   "t": "balónik",
+   "w": "k balóniku"
+  },
+  "book": {
+   "n": "knižka",
+   "a": "knižku",
+   "t": "knižka",
+   "w": "ku knižke"
+  },
+  "crayon": {
+   "n": "pastelka",
+   "a": "pastelku",
+   "t": "pastelka",
+   "w": "k pastelke"
+  },
+  "sock": {
+   "n": "ponožka",
+   "a": "ponožku",
+   "t": "ponožka",
+   "w": "k ponožke"
+  },
+  "shoe": {
+   "n": "topánka",
+   "a": "topánku",
+   "t": "topánka",
+   "w": "k topánke"
+  },
+  "teddy": {
+   "n": "plyšový medvedík",
+   "a": "plyšového medvedíka",
+   "t": "plyšový medvedík",
+   "w": "k plyšovému medvedíkovi"
+  },
+  "clock": {
+   "n": "hodiny",
+   "a": "hodiny",
+   "t": "hodiny",
+   "w": "k hodinám"
+  },
+  "lamp": {
+   "n": "lampa",
+   "a": "lampu",
+   "t": "lampa",
+   "w": "k lampe"
+  },
+  "tomato": {
+   "n": "paradajka",
+   "a": "paradajku",
+   "t": "paradajka",
+   "w": "k paradajke"
+  },
+  "pumpkin": {
+   "n": "tekvica",
+   "a": "tekvicu",
+   "t": "tekvica",
+   "w": "k tekvici"
+  },
+  "heart_toy": {
+   "n": "srdiečko",
+   "a": "srdiečko",
+   "t": "srdiečko",
+   "w": "k srdiečku"
+  },
+  "gift": {
+   "n": "darček",
+   "a": "darček",
+   "t": "darček",
+   "w": "k darčeku"
+  },
+  "block": {
+   "n": "kocka",
+   "a": "kocku",
+   "t": "kocka",
+   "w": "ku kocke"
+  },
+  "party_hat": {
+   "n": "narodeninová čiapočka",
+   "a": "narodeninovú čiapočku",
+   "t": "narodeninová čiapočka",
+   "w": "k narodeninovej čiapočke"
+  },
+  "crow": {
+   "n": "vrana",
+   "a": "vranu",
+   "t": "vrana",
+   "w": "k vrane"
+  },
+  "hay": {
+   "n": "seno",
+   "a": "seno",
+   "t": "seno",
+   "w": "k senu"
+  },
+  "bird": {
+   "n": "vtáčik",
+   "a": "vtáčika",
+   "t": "vtáčik",
+   "w": "k vtáčikovi"
+  },
+  "kite": {
+   "n": "šarkan",
+   "a": "šarkana",
+   "t": "šarkan",
+   "w": "k šarkanovi"
+  },
+  "rainbow": {
+   "n": "dúha",
+   "a": "dúhu",
+   "t": "dúha",
+   "w": "k dúhe"
+  },
+  "sandwich": {
+   "n": "sendvič",
+   "a": "sendvič",
+   "t": "sendvič",
+   "w": "k sendviču"
+  },
+  "cake": {
+   "n": "tortička",
+   "a": "tortičku",
+   "t": "tortička",
+   "w": "k tortičke"
+  },
+  "bucket": {
+   "n": "vedierko",
+   "a": "vedierko",
+   "t": "vedierko",
+   "w": "k vedierku"
+  },
+  "shovel": {
+   "n": "lopatka",
+   "a": "lopatku",
+   "t": "lopatka",
+   "w": "k lopatke"
+  },
+  "mushroom": {
+   "n": "hríbik",
+   "a": "hríbik",
+   "t": "hríbik",
+   "w": "k hríbiku"
+  },
+  "cherry": {
+   "n": "čerešňa",
+   "a": "čerešňu",
+   "t": "čerešňa",
+   "w": "k čerešni"
+  },
+  "plum": {
+   "n": "slivka",
+   "a": "slivku",
+   "t": "slivka",
+   "w": "k slivke"
+  },
+  "peas": {
+   "n": "hrášok",
+   "a": "hrášok",
+   "t": "hrášok",
+   "w": "k hrášku"
+  },
+  "fox": {
+   "n": "líška",
+   "a": "líšku",
+   "t": "líška",
+   "w": "k líške"
+  },
+  "hedgehog": {
+   "n": "ježko",
+   "a": "ježka",
+   "t": "ježko",
+   "w": "k ježkovi"
+  },
+  "octopus": {
+   "n": "chobotnica",
+   "a": "chobotnicu",
+   "t": "chobotnica",
+   "w": "k chobotnici"
+  },
+  "dinosaur": {
+   "n": "dinosaurus",
+   "a": "dinosaura",
+   "t": "dinosaurus",
+   "w": "k dinosaurovi"
+  }
+ },
+ "privacy": {
+  "title": "Zásady ochrany osobných údajov - Pasujki",
+  "sections": [
+   {
+    "body": "Posledná aktualizácia: {updated}"
+   },
+   {
+    "body": "Pasujki je hra na priraďovanie pre malé deti, ktorú vytvoril {developer} („my“). Tieto zásady vysvetľujú, ako aplikácia nakladá s informáciami. Skrátene: Pasujki nezhromažďuje, neukladá na našich serveroch ani nezdieľa žiadne osobné údaje. Funguje úplne offline."
+   },
+   {
+    "heading": "Čo zhromažďujeme",
+    "body": "Nič. Pasujki nemá žiadne účty, prihlasovanie, reklamu, analytiku, sledovanie, hlásenie pádov ani sady SDK tretích strán, ktoré by zbierali údaje. Aplikácia nevytvára žiadne internetové pripojenia a nikdy nedostávame žiadne informácie o vás, vašom dieťati ani vašom zariadení."
+   },
+   {
+    "heading": "Čo zostáva v zariadení",
+    "body": "Aby si aplikácia pamätala postup v hre (dokončené úrovne a nálepky) a nastavenia (zapnutie a vypnutie hudby a zvukov), ukladá malé množstvo údajov iba vo vašom zariadení. Nemáme k nim prístup. Po odstránení aplikácie sa vymažú. Ak používate vlastné zálohovanie zariadenia (napríklad iCloud alebo zálohu Google), túto kópiu spravuje Apple alebo Google pod vaším účtom a podľa svojich zásad ochrany súkromia."
+   },
+   {
+    "heading": "Oprávnenia",
+    "body": "Pasujki nežiada o prístup k fotoaparátu, mikrofónu, fotografiám, kontaktom ani polohe a neposiela upozornenia."
+   },
+   {
+    "heading": "Odkazy pre dospelých",
+    "body": "V časti pre dospelých, za bránou pre rodičov, sú dva odkazy, ktoré sa otvárajú mimo aplikácie: jeden na ohodnotenie Pasujki v App Store alebo Google Play a druhý na stránku so spätnou väzbou na pastelki.club (naša webová stránka), ktorá sa otvorí vo vašom webovom prehliadači. Odkaz tejto stránke oznámi verziu aplikácie, číslo zostavenia, platformu, jazyk a, ak ste odpovedali, či sa vám Pasujki páčia, aby sme vedeli, akú verziu máte na mysli. Samotná aplikácia nič neodosiela; na všetko, čo sa rozhodnete na tej stránke napísať, sa vzťahujú zásady ochrany súkromia pastelki.club a na hodnotenia zásady spoločnosti Apple alebo Google. Pri neskoršej návšteve časti pre dospelých sa vás aplikácia môže raz opýtať „Páčia sa ti Pasujki?“; vaša odpoveď zostane v zariadení, pokiaľ potom neotvoríte stránku so spätnou väzbou. Aby sa spýtala len raz, aplikácia v zariadení počíta, koľkokrát sa časť pre dospelých otvorila. V tej istej časti sú aj dva obyčajné odkazy, na náš kanál YouTube a na pastelki.club, ktoré sa otvárajú vo vašom webovom prehliadači; odkaz na pastelki.club iba oznámi, že bol otvorený z Pasujki."
+   },
+   {
+    "heading": "Deti",
+    "body": "Pasujki je určené pre deti vo veku 2–5 rokov. Keďže nezhromažďuje žiadne osobné údaje, nepotrebuje osobné údaje dieťaťa ani rodiča a ani sa na ne nepýta. Nastavenia, tieto zásady a všetko, čo vedie mimo hry, sú za bránou pre rodičov. Dodržiavame požiadavky zákona Children's Online Privacy Protection Act (COPPA), nariadenia GDPR (vrátane článku 8) a britského kódexu Age Appropriate Design Code."
+   },
+   {
+    "heading": "Tretie strany",
+    "body": "S nikým nezdieľame údaje, pretože žiadne nemáme. Aplikácia sa sťahuje cez App Store alebo Google Play. Informácie o stiahnutí a platbe spracúvajú spoločnosti Apple a Google podľa vlastných zásad ochrany súkromia."
+   },
+   {
+    "heading": "Vaše práva a vymazanie",
+    "body": "Keďže o vás nemáme žiadne údaje, na našej strane nie je čo sprístupniť, opraviť ani vymazať. Ak chcete odstrániť postup uložený vo vašom zariadení, odstráňte aplikáciu."
+   },
+   {
+    "heading": "Zmeny",
+    "body": "Ak sa spôsob, akým aplikácia nakladá s informáciami, niekedy zmení, aktualizujeme túto stránku a vyššie uvedený dátum ešte pred vydaním tej verzie."
+   },
+   {
+    "heading": "Kontakt",
+    "body": "{developer}: otázky a žiadosti na github.com/{developer}/pasujki-site/issues."
+   }
+  ]
+ },
+ "guide": {
+  "title": "Ako hrať",
+  "intro": "Pasujki je pokojná hra na priraďovanie pre deti vo veku 2–5 rokov. V strede obrazovky sa objaví obrázok, farba, vzor alebo tvar. Dieťa ho pretiahne do rohu, ktorý k nemu patrí, alebo na ten roh jednoducho klepne. Nie je tu žiadny časomer, žiadny trest ani náhlenie.",
+  "basics": [
+   {
+    "title": "Ťahať alebo klepnúť",
+    "body": "Najmenšie deti môžu len klepnúť na roh. Počíta sa ktorékoľvek miesto vnútri rohu, takže nie je treba mieriť."
+   },
+   {
+    "title": "Keď sa to nepodarí",
+    "body": "Nič zlé sa nestane: obrázok sa jemne vráti do stredu. Po druhom omyle správny roh jemne zažiari. Prosím, neopravujte, len povzbudzujte: „Skúsime to ešte raz.“"
+   },
+   {
+    "title": "Hrajte spolu",
+    "body": "Hovorte nahlas, čo vidíte („Je to červené!“), a nechajte dieťa ukázať na roh. Stačia krátke hry. Každá úroveň sa končí tichým „šikovné“ a nálepkou."
+   }
+  ],
+  "worldsTitle": "Svety",
+  "worlds": [
+   {
+    "what": "V strede je obrázok a v rohoch sú rôzne veci. Dieťa nájde rovnakú. Spočiatku sú aktívne len 2 rohy, neskôr 3 a 4. Je to najľahší svet, od 2 rokov.",
+    "tip": "Ukážte a opýtajte sa: „Kde je to druhé mačiatko?“"
+   },
+   {
+    "what": "V strede sa objaví farba a dieťa vyberie roh s niečím v tejto farbe, napríklad červená patrí k červenej jahode.",
+    "tip": "Pomenúvajte farby nahlas. Červená a ružová sa často zamieňajú, a to je úplne v poriadku."
+   },
+   {
+    "what": "V strede je tvar (kruh, štvorec, hviezda, srdce) a hodí sa k veci s tým tvarom.",
+    "tip": "Hľadajte tvary doma: tanier je kruh, okno je štvorec."
+   },
+   {
+    "what": "V strede je tmavá silueta (tieň) a dieťa hľadá obrázok, ktorému patrí.",
+    "tip": "Opýtajte sa: „Čí je to tieň?“ Rozvíja to pozornosť a predstavivosť."
+   },
+   {
+    "what": "V strede je vzor (pruhy, bodky, kocky, šupiny) a hodí sa k zvieratku alebo veci, ktoré ho má, napríklad pruhy patria k zebre.",
+    "tip": "Po úrovni hľadajte vzory v izbe: oblečenie, koberec."
+   },
+   {
+    "what": "Priraďujeme veci, ktoré k sebe patria: mama a bábätko, kto čo je, kto kde býva.",
+    "tip": "Kladte otázky: „Kto má rád med?“, „Kde býva včielka?“ Povedzte prečo."
+   },
+   {
+    "what": "Počasie si vyberá veci, ktoré potrebuje (slnko a slnečné okuliare, dážď a dáždnik, sneh a šál). Páry sú veci, ktoré zvyčajne idú spolu, ako ponožka a topánka alebo lyžička a šálka. Tento svet je pre staršie deti, 4–5 rokov.",
+    "tip": "Pozrite sa z okna: „Aké je dnes počasie? Čo si vezmeme na prechádzku?“"
+   },
+   {
+    "what": "V strede je vec a dieťa hľadá v rohoch niečo väčšie alebo menšie, napríklad teliatko je väčšie ako myš a lienka je menšia ako kôň. Rozdiel je vždy ľahko vidieť. Začína sa od 3 rokov, pre staršie deti sú náročnejšie úrovne.",
+    "tip": "Porovnávajte veci počas dňa: „Čo je väčšie, stolička alebo stôl?“ Ukážte to rukami: veľké a malé."
+   },
+   {
+    "what": "V strede je vec a dieťa v rohoch nájde ďalšiu z tej istej skupiny: ďalšie zviera, ovocie, kus oblečenia, dopravný prostriedok alebo hračku. Pes patrí k mačke, hruška k jablku.",
+    "tip": "Triedte spolu veci doma: „Kde je ďalší kus oblečenia? A ešte jedna hračka?“ Hovorte nahlas názvy skupín."
+   },
+   {
+    "what": "V strede je vec a dieťa hľadá niečo, čo nájdeme na tom istom mieste: v kuchyni, v spálni, v záhrade, na farme, na oblohe alebo vo vode. Chlieb patrí k šálke, obláčik k slnku.",
+    "tip": "Rozprávajte sa o tom, kde veci doma sú: „Čo je v kuchyni? A čo máme v záhrade?“"
+   },
+   {
+    "what": "Toto je naša krajina predstavivosti: nič sa tu naozaj nehodí, takže neexistujú zlé odpovede. Každá voľba dieťaťa sa oslavuje. Otázky sú hra pre fantáziu: „Kto má rád fialovú?“, „Čo by zjedol dinosaurus?“, „Kto dostane darček?“",
+    "tip": "Je to pozvanie na rozhovor. Opýtajte sa „Prečo má kravička rada modrú?“ a počúvajte. Neopravujte: každá odpoveď je dobrá."
+   }
+  ],
+  "tipLabel": "Pre dospelých"
+ }
+}

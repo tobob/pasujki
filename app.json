@@ -22,7 +22,16 @@
           "it",
           "es",
           "pt",
-          "nl"
+          "nl",
+          "sv",
+          "tr",
+          "ja",
+          "zh-Hans",
+          "uk",
+          "cs",
+          "sk",
+          "ro",
+          "hu"
         ]
       },
       "privacyManifests": {

@@ -1,7 +1,7 @@
 import type { GroupId, PlaceId } from '../game/item-attributes';
 import type { ColorId, ItemId, ShapeId, TextureId } from '../game/types';
 
-export const LANGS = ['pl', 'en', 'de', 'fr', 'it', 'es', 'pt', 'nl'] as const;
+export const LANGS = ['pl', 'en', 'de', 'fr', 'it', 'es', 'pt', 'nl', 'sv', 'tr', 'ja', 'zh', 'uk', 'cs', 'sk', 'ro', 'hu'] as const;
 export type Lang = (typeof LANGS)[number];
 
 /** UI strings (parents' area, parental gate, buttons). Same keys in every language. */

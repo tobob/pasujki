@@ -11,6 +11,15 @@ import it from '../i18n/locales/it';
 import nl from '../i18n/locales/nl';
 import pl from '../i18n/locales/pl';
 import pt from '../i18n/locales/pt';
+import sv from '../i18n/locales/sv';
+import tr from '../i18n/locales/tr';
+import ja from '../i18n/locales/ja';
+import zh from '../i18n/locales/zh';
+import uk from '../i18n/locales/uk';
+import cs from '../i18n/locales/cs';
+import sk from '../i18n/locales/sk';
+import ro from '../i18n/locales/ro';
+import hu from '../i18n/locales/hu';
 import type { Lang, Policy } from '../i18n/types';
 
 export { CONTACT, DEVELOPER, PRIVACY_URL } from './contact';
@@ -28,4 +37,13 @@ export const PRIVACY_BY_LANG: Record<Lang, Policy> = {
   es: es.privacy,
   pt: pt.privacy,
   nl: nl.privacy,
+  sv: sv.privacy,
+  tr: tr.privacy,
+  ja: ja.privacy,
+  zh: zh.privacy,
+  uk: uk.privacy,
+  cs: cs.privacy,
+  sk: sk.privacy,
+  ro: ro.privacy,
+  hu: hu.privacy,
 };

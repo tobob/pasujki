@@ -1,0 +1,1249 @@
+{
+ "code": "tr",
+ "name": "Türkçe",
+ "titles": {
+  "world-1": "Aynı olanlar",
+  "world-2": "Renkler",
+  "world-3": "Şekiller",
+  "world-4": "Gölgeler",
+  "world-5": "Desenler",
+  "world-6": "Hangisi hangisiyle?",
+  "world-7": "Hava durumu ve çiftler",
+  "world-8": "Hayal dünyası",
+  "world-9": "Büyük ve küçük",
+  "world-10": "Aynı grup",
+  "world-11": "Nerede?",
+  "w1-l1": "İlk adımlar",
+  "w1-l2": "Diğeri nerede?",
+  "w1-l3": "İkizini bul",
+  "w1-l4": "Üç pencere",
+  "w1-l5": "Burada ne var?",
+  "w1-l6": "Tahmin et!",
+  "w1-l7": "Dört pencere",
+  "w1-l8": "Parlak gözler",
+  "w1-l9": "Yeni arkadaşlar",
+  "w1-l10": "Kim saklanıyor?",
+  "w1-l11": "Aynı türden ikili",
+  "w1-l12": "İkiz şampiyonu",
+  "w2-l1": "İlk renkler",
+  "w2-l2": "Renkli bir gün",
+  "w2-l3": "Gökkuşağı",
+  "w2-l4": "Yeni renkler",
+  "w2-l5": "Koyu ve açık",
+  "w2-l6": "Dört renk",
+  "w2-l7": "Tüm renkler",
+  "w2-l8": "Benzer renkler",
+  "w2-l9": "Renkli oyun",
+  "w2-l10": "Gökkuşağı dünyası",
+  "w2-l11": "Neredeyse aynı",
+  "w2-l12": "Renk şampiyonu",
+  "w3-l1": "Daire ve yıldız",
+  "w3-l2": "Kare ve kalp",
+  "w3-l3": "Üçgen ve hilal",
+  "w3-l4": "Oval",
+  "w3-l5": "Dikdörtgen",
+  "w3-l6": "Dört şekil",
+  "w3-l7": "Tüm şekiller",
+  "w3-l8": "Şekli bul",
+  "w3-l9": "Yıldızlar ve kalpler",
+  "w3-l10": "Şekil avcısı",
+  "w3-l11": "Şekil şampiyonu",
+  "w4-l1": "Kimin gölgesi?",
+  "w4-l2": "Gölgede saklanan",
+  "w4-l3": "Duvardaki gölgeler",
+  "w4-l4": "Dört gölge",
+  "w4-l5": "Benzer gölgeler",
+  "w4-l6": "Gölge şampiyonu",
+  "w4-l7": "Gölgeyi tahmin et",
+  "w4-l8": "Gizemli gölgeler",
+  "w4-l9": "Gölge dedektifi",
+  "w5-l1": "Çizgiler ve benekler",
+  "w5-l2": "Tüyler ve kuş tüyleri",
+  "w5-l3": "Kimin üzerinde?",
+  "w5-l4": "Neyden yapılmış?",
+  "w5-l5": "Yumuşak ve sert",
+  "w5-l6": "Dört desen",
+  "w5-l7": "Keskin gözler",
+  "w5-l8": "Desen şampiyonu",
+  "w5-l9": "Yumuşak kürk",
+  "w5-l10": "Etrafımızdaki desenler",
+  "w5-l11": "Yamalar ve buz",
+  "w5-l12": "Desen dedektifi",
+  "w6-l1": "Anne ve bebek",
+  "w6-l2": "Kim ne yer?",
+  "w6-l3": "Nerede yaşar?",
+  "w6-l4": "Yuvalar ve ödüller",
+  "w6-l5": "Afiyet olsun!",
+  "w6-l6": "Kim nerede yaşar?",
+  "w6-l7": "Tüm anneler",
+  "w6-l8": "Orman dostları",
+  "w6-l9": "Çayırda ve gölette",
+  "w6-l10": "Dikkat!",
+  "w6-l11": "Benzerler",
+  "w6-l12": "Hayvan şampiyonu",
+  "w6-l13": "Çiftlikte",
+  "w6-l14": "Hayvan yiyecekleri",
+  "w6-l15": "Kim nerede uyur?",
+  "w6-l16": "Bebekler ve anneler",
+  "w6-l17": "Şaşırtıcı dostlar",
+  "w6-l18": "Büyük sınav",
+  "w7-l1": "Hava nasıl?",
+  "w7-l2": "Neye ihtiyacımız var?",
+  "w7-l3": "Hangisi eşleşir?",
+  "w7-l4": "Eşler",
+  "w7-l5": "Yağmur ve kar",
+  "w7-l6": "Doğum günü",
+  "w7-l7": "Hangisi nereye ait?",
+  "w7-l8": "Renklere dikkat",
+  "w7-l9": "Zor eşleşmeler",
+  "w7-l10": "Eşleştirme şampiyonu",
+  "w7-l11": "Güneşli ve yağmurlu",
+  "w7-l12": "Yürüyüşe çıkalım",
+  "w7-l13": "Evde bir akşam",
+  "w7-l14": "Hava sürprizi",
+  "w7-l15": "Hava şampiyonu",
+  "w9-l1": "Hangisi daha büyük?",
+  "w9-l2": "Hangisi daha küçük?",
+  "w9-l3": "Dev ve minik",
+  "w9-l4": "Devler ve kırıntılar",
+  "w9-l5": "Büyük mü, küçük mü?",
+  "w9-l6": "Boyutları karşılaştır",
+  "w9-l7": "Fareden fileye",
+  "w9-l8": "En büyük hangisi?",
+  "w9-l9": "Küçükler, büyükler",
+  "w9-l10": "Dikkatli gözler",
+  "w9-l11": "Neredeyse dev",
+  "w9-l12": "Boyut şampiyonu",
+  "w10-l1": "Hangisi birlikte?",
+  "w10-l2": "Hayvanlar birlikte",
+  "w10-l3": "Yiyecekler birlikte",
+  "w10-l4": "Kıyafetler birlikte",
+  "w10-l5": "Araçlar ve oyuncaklar",
+  "w10-l6": "Hangisi neyle eşleşir?",
+  "w10-l7": "Başka kim var?",
+  "w10-l8": "Tüm gruplar",
+  "w10-l9": "Atıştırmalıklar ve evcil hayvanlar",
+  "w10-l10": "Benzer ama farklı",
+  "w10-l11": "Grup şampiyonu",
+  "w11-l1": "Mutfakta",
+  "w11-l2": "Gökyüzünde",
+  "w11-l3": "Bahçede",
+  "w11-l4": "Çiftlikte",
+  "w11-l5": "Suda",
+  "w11-l6": "Yatak odası ve daha fazlası",
+  "w11-l7": "Nereye ait?",
+  "w11-l8": "Ev ve bahçe",
+  "w11-l9": "Tüm yerler",
+  "w11-l10": "Yeri bul",
+  "w11-l11": "Yer şampiyonu",
+  "w8-l1": "Bu rengi kim sever?",
+  "w8-l2": "Kimin desenleri?",
+  "w8-l3": "Kime hediye?",
+  "w8-l4": "Dinozor ne yerdi?",
+  "w8-l5": "Burada kim yaşardı?",
+  "w8-l6": "Senin fikrin",
+  "w8-l7": "Ne giyelim?",
+  "w8-l8": "Bu kimin rengi?",
+  "w8-l9": "Hadi oynayalım!",
+  "w8-l10": "Bu şekli kim sever?",
+  "w8-l11": "Gökkuşağı ne yerdi?",
+  "w8-l12": "Burada kim yaşardı?",
+  "w8-l13": "Tekrar oyun vakti"
+ },
+ "ui": {
+  "play": "Oyna",
+  "map": "Dünya haritası",
+  "parents": "Ebeveynler için",
+  "languageTitle": "Dil",
+  "start": "Ana sayfa",
+  "back": "Geri",
+  "exit": "Çıkış",
+  "next": "Sonraki seviye",
+  "bravo": "Aferin!",
+  "gateTitle": "Yetişkinler için",
+  "gateHold": "Bir yetişkinden yardım iste. Düğmeyi 3 saniye boyunca basılı tut.",
+  "gateHoldButton": "Basılı tut",
+  "gateQuestion": "{a} çarpı {b} kaç eder?",
+  "music": "Müzik",
+  "sounds": "Sesler ve titreşim",
+  "hints": "İpuçlarını göster",
+  "hintsDetail": "Tahtanın üzerinde kısa bir satır, örneğin: \"Kırmızı hangisi?\"",
+  "unlockAll": "Tüm seviyeleri aç",
+  "unlockAllDetail": "Büyük çocuklar için: tüm dünyaları hemen açar.",
+  "reset": "İlerlemeyi sıfırla",
+  "resetTitle": "İlerlemeyi sıfırla?",
+  "resetBody": "Yıldızlar ve açılan seviyeler kaldırılacak.",
+  "cancel": "İptal",
+  "resetConfirm": "Sıfırla",
+  "aboutTitle": "Oyun hakkında",
+  "about": "Pasujki, 2-5 yaş arası çocuklar için sakin bir eşleştirme oyunudur. Çocuk, ortadaki resmi eşleşen köşeye sürükler (veya sadece köşeye dokunur). Zaman sınırı, ceza veya acele yok: bir hata sadece yeni bir deneme demektir. İkinci kez yanlış seçim yapıldığında doğru köşe hafifçe parlar.",
+  "worldsTitle": "Dünyalar ve yaşlar",
+  "worlds": "Aynı olanlar (2 yaştan itibaren) → Renkler → Şekiller → Gölgeler → Desenler (3+) → Hangisi hangisiyle? (yiyecekler, evler, mumyalar) → Hava durumu ve çiftler (4-5) → Büyük ve küçük, Aynı grup, Nerede? (3 yaştan itibaren). Bir sonraki dünya, önceki dünyanın yarısı tamamlandığında açılır. \"Hayal dünyası\" her zaman açıktır: orada yanlış cevap yoktur, her seçim doğrudur ve konuşmak için bir davettir (\"İnek neden maviyi seviyor?\").",
+  "soundTitle": "Ses",
+  "soundNote": "Oyun, iPhone'un sessiz anahtarını destekler: telefon sessizdeyken müzik ve sesler kapalıdır. Müzik kısık seviyededir ve uygulamadan çıktığınızda durur.",
+  "safetyTitle": "Güvenlik",
+  "safety": "Reklam yok, hesap yok, internet bağlantısı yok ve veri toplama yok: oyun tamamen çevrimdışı çalışır. Ayarlar, bu sayfa ve alttaki iki bağlantı (mağazadaki puanlama ve pastelki.club üzerindeki geri bildirim sayfası, her ikisi de uygulama dışında açılır) ebeveyn kilidinin arkasındadır.",
+  "version": "Versiyon",
+  "rateApp": "Pasujki'yi {store} üzerinde puanla",
+  "rateShort": "{store} üzerinde puanla",
+  "feedbackButton": "Bize geri bildirim gönder",
+  "linksNote": "Her ikisi de uygulama dışında açılır: mağaza veya tarayıcınızdaki pastelki.club üzerindeki kısa geri bildirim sayfası.",
+  "moreTitle": "Pastelki'den daha fazlası",
+  "moreYoutube": "YouTube'da çizgi filmler",
+  "moreSite": "pastelki.club: resimler ve çıktı alınabilir materyaller",
+  "moreNote": "Her ikisi de uygulama dışında, tarayıcınızda açılır.",
+  "siteTitle": "Web sitemizde",
+  "siteSupport": "Yardım ve iletişim",
+  "sitePrivacy": "Gizlilik politikası (tam sürüm)",
+  "siteTerms": "Kullanım koşulları",
+  "leaveTitle": "Sayfayı tarayıcınızda açıyoruz",
+  "leaveIos": "{url} adresini uygulama dışında, tarayıcınızda (Safari) açıyoruz.",
+  "leaveAndroid": "{url} adresini uygulama dışında, tarayıcınızda açıyoruz.",
+  "open": "Aç",
+  "siteUpdate": "Güncellemeleri kontrol et",
+  "storeTitle": "Mağaza sayfasını açıyoruz",
+  "storeIos": "{url} adresini uygulama dışında, App Store'da açıyoruz.",
+  "storeAndroid": "{url} adresini uygulama dışında, Google Play'de açıyoruz.",
+  "likeTitle": "Pasujki'yi sevdiniz mi?",
+  "likeYes": "Evet",
+  "likeNo": "Pek değil",
+  "notNow": "Şimdi değil",
+  "noTitle": "Bize söylediğiniz için teşekkürler",
+  "noBody": "pastelki.club üzerinde kısa bir sayfa tarayıcınızda açılıyor, burada nelerin daha iyi olabileceğini bize söyleyebilirsiniz.",
+  "tellUs": "Nelerin daha iyi olabileceğini bize söyleyin"
+ },
+ "numbers": [
+  "sıfır",
+  "bir",
+  "iki",
+  "üç",
+  "dört",
+  "beş",
+  "altı",
+  "yedi",
+  "sekiz",
+  "dokuz"
+ ],
+ "fixed": {
+  "texture.stripes_bw": "Kimin siyah beyaz çizgileri var?",
+  "texture.stripes_orange": "Kimin bu çizgileri var?",
+  "texture.spots_red_black": "Kimin bu benekleri var?",
+  "texture.spots_giraffe": "Kimin bu lekeleri var?",
+  "texture.wool": "Kimin yumuşak yünü var?",
+  "texture.feathers": "Kimin tüyleri var?",
+  "texture.scales": "Kimin pulları var?",
+  "texture.honeycomb": "Bal peteği nerede?",
+  "texture.wood": "Hangisi tahtadan yapılmış?",
+  "texture.waves": "Dalgalar nerede?",
+  "texture.polka": "Kim noktaları sever?",
+  "texture.checks": "Kim kareli deseni sever?",
+  "texture.bricks": "Hangisi tuğladan yapılmış?",
+  "texture.grass": "Kim çimleri sever?",
+  "texture.ice": "Hangisi buzdan yapılmış?",
+  "texture.fur_brown": "Kimin kahverengi kürkü var?",
+  "weather.sun": "Güneş parlıyor! Ne gerekiyor?",
+  "weather.raindrop": "Yağmur yağıyor! Ne gerekiyor?",
+  "weather.cloud": "Bir bulut! Yağmur geliyor. Ne gerekiyor?",
+  "weather.snowflake": "Kar yağıyor! Ne gerekiyor?",
+  "baby.chick": "Civcivin annesi nerede?",
+  "baby.kitten": "Yavru kedinin annesi nerede?",
+  "baby.puppy": "Yavru köpeğin annesi nerede?",
+  "baby.lamb": "Kuzu annesi nerede?",
+  "baby.calf": "Dana annesi nerede?",
+  "baby.duckling": "Ördek yavrusunun annesi nerede?",
+  "freeTexture.stripes_bw": "Kim çizgileri sever?",
+  "freeTexture.bricks": "Kim tuğladan ev yapacak?",
+  "freeTexture.waves": "Kim yüzmeye gitmek ister?",
+  "freeTexture.honeycomb": "Kim bu deseni sever?",
+  "freeTexture.wool": "Yünlü kazak kimin?",
+  "kind.animal": "Başka hangi hayvan var?",
+  "kind.food": "Başka ne yiyebiliriz?",
+  "kind.clothes": "Başka ne giyebiliriz?",
+  "kind.vehicle": "Başka neyle gidebiliriz?",
+  "kind.toy": "Başka neyle oynayabiliriz?",
+  "place.kitchen": "Mutfakta başka ne var?",
+  "place.bedroom": "Yatak odasında başka ne var?",
+  "place.garden": "Bahçede başka ne var?",
+  "place.farm": "Çiftlikte başka ne var?",
+  "place.sky": "Gökyüzünde başka ne var?",
+  "place.water": "Suda başka ne var?",
+  "shadow.0": "Bu kimin gölgesi?",
+  "shadow.1": "Gölgede kim saklanıyor?",
+  "shadow.2": "Bu gölge kime ait?",
+  "live.0": "Burada kim yaşar?",
+  "live.1": "Burası kimin evi olacak?",
+  "live.2": "Buraya kim taşınacak?",
+  "wear.0": "Bunu kim giyecek?",
+  "wear.1": "Bunu kimin üzerine giyelim?",
+  "play.0": "Bununla kim oynayacak?",
+  "play.1": "Kim oynamak ister?",
+  "suits": "Bu kime uygun?",
+  "give": "Bunu kime vereceksin?"
+ },
+ "templates": {
+  "isColor": "{c} nedir?",
+  "looksLike": "Hangisi {s} gibi görünüyor?",
+  "same": "Aynı {n} nerede?",
+  "food": "Kim {a} sever?",
+  "home": "{n} nerede yaşar?",
+  "pair": "Hangisi {w} ile eşleşir?",
+  "bigger": "Hangisi {t}den daha büyük?",
+  "smaller": "Hangisi {t}den daha küçük?",
+  "likesColor": "Kim {cn} rengini sever?",
+  "suitsColor": "Kime {cn} rengi yakışır?",
+  "getsShape": "Kim {sa} alır?",
+  "eat": "{n} ne yer?",
+  "wants": "Kim {a} ister?"
+ },
+ "colors": {
+  "red": {
+   "c": "kırmızı",
+   "cn": "kırmızı"
+  },
+  "yellow": {
+   "c": "sarı",
+   "cn": "sarı"
+  },
+  "blue": {
+   "c": "mavi",
+   "cn": "mavi"
+  },
+  "green": {
+   "c": "yeşil",
+   "cn": "yeşil"
+  },
+  "orange": {
+   "c": "turuncu",
+   "cn": "turuncu"
+  },
+  "purple": {
+   "c": "mor",
+   "cn": "mor"
+  },
+  "pink": {
+   "c": "pembe",
+   "cn": "pembe"
+  },
+  "brown": {
+   "c": "kahverengi",
+   "cn": "kahverengi"
+  },
+  "white": {
+   "c": "beyaz",
+   "cn": "beyaz"
+  },
+  "black": {
+   "c": "siyah",
+   "cn": "siyah"
+  },
+  "grey": {
+   "c": "gri",
+   "cn": "gri"
+  }
+ },
+ "shapes": {
+  "circle": {
+   "s": "bir daire",
+   "sa": "bir daire"
+  },
+  "square": {
+   "s": "bir kare",
+   "sa": "bir kare"
+  },
+  "triangle": {
+   "s": "bir üçgen",
+   "sa": "bir üçgen"
+  },
+  "star": {
+   "s": "bir yıldız",
+   "sa": "bir yıldız"
+  },
+  "heart": {
+   "s": "bir kalp",
+   "sa": "bir kalp"
+  },
+  "oval": {
+   "s": "bir oval",
+   "sa": "bir oval"
+  },
+  "rectangle": {
+   "s": "bir dikdörtgen",
+   "sa": "bir dikdörtgen"
+  },
+  "crescent": {
+   "s": "bir hilal",
+   "sa": "bir hilal"
+  }
+ },
+ "items": {
+  "cat": {
+   "n": "kediyi",
+   "a": "kediyi",
+   "t": "kediden",
+   "w": "kedisiyle"
+  },
+  "dog": {
+   "n": "köpeği",
+   "a": "köpeği",
+   "t": "köpekten",
+   "w": "köpeğiyle"
+  },
+  "cow": {
+   "n": "ineği",
+   "a": "ineği",
+   "t": "inekten",
+   "w": "ineğiyle"
+  },
+  "pig": {
+   "n": "domuzu",
+   "a": "domuzu",
+   "t": "domuzdan",
+   "w": "domuzla"
+  },
+  "sheep": {
+   "n": "koyunu",
+   "a": "koyunu",
+   "t": "koyundan",
+   "w": "koyunla"
+  },
+  "horse": {
+   "n": "atı",
+   "a": "atı",
+   "t": "attan",
+   "w": "atla"
+  },
+  "hen": {
+   "n": "tavuğu",
+   "a": "tavuğu",
+   "t": "tavuktan",
+   "w": "tavukla"
+  },
+  "duck": {
+   "n": "ördeği",
+   "a": "ördeği",
+   "t": "ördekten",
+   "w": "ördekle"
+  },
+  "frog": {
+   "n": "kurbağayı",
+   "a": "kurbağayı",
+   "t": "kurbağadan",
+   "w": "kurbağayla"
+  },
+  "fish": {
+   "n": "balığı",
+   "a": "balığı",
+   "t": "balıktan",
+   "w": "balıkla"
+  },
+  "elephant": {
+   "n": "fili",
+   "a": "fili",
+   "t": "filden",
+   "w": "fileyle"
+  },
+  "lion": {
+   "n": "aslanı",
+   "a": "aslanı",
+   "t": "aslandan",
+   "w": "aslanla"
+  },
+  "giraffe": {
+   "n": "zürafayı",
+   "a": "zürafayı",
+   "t": "zürafadan",
+   "w": "zürafayla"
+  },
+  "zebra": {
+   "n": "zebrayı",
+   "a": "zebrayı",
+   "t": "zebradan",
+   "w": "zebrayla"
+  },
+  "tiger": {
+   "n": "kaplanı",
+   "a": "kaplanı",
+   "t": "kaplandan",
+   "w": "kaplan"
+  },
+  "ladybug": {
+   "n": "uğur böceğini",
+   "a": "uğur böceğini",
+   "t": "uğur böceğinden",
+   "w": "uğur böceği"
+  },
+  "bee": {
+   "n": "arıyı",
+   "a": "arıyı",
+   "t": "arıdan",
+   "w": "arı"
+  },
+  "butterfly": {
+   "n": "kelebeği",
+   "a": "kelebeği",
+   "t": "kelebekten",
+   "w": "kelebek"
+  },
+  "bear": {
+   "n": "ayıyı",
+   "a": "ayıyı",
+   "t": "ayıdan",
+   "w": "ayı"
+  },
+  "rabbit": {
+   "n": "tavşanı",
+   "a": "tavşanı",
+   "t": "tavşandan",
+   "w": "tavşan"
+  },
+  "mouse": {
+   "n": "fareyi",
+   "a": "fareyi",
+   "t": "fareden",
+   "w": "fare"
+  },
+  "owl": {
+   "n": "baykuşu",
+   "a": "baykuşu",
+   "t": "baykuştan",
+   "w": "baykuş"
+  },
+  "penguin": {
+   "n": "pengueni",
+   "a": "pengueni",
+   "t": "penguenden",
+   "w": "penguen"
+  },
+  "monkey": {
+   "n": "maymunu",
+   "a": "maymunu",
+   "t": "maymundan",
+   "w": "maymun"
+  },
+  "snail": {
+   "n": "salyangozu",
+   "a": "salyangozu",
+   "t": "salyangozdan",
+   "w": "salyangoz"
+  },
+  "turtle": {
+   "n": "kaplumbağayı",
+   "a": "kaplumbağayı",
+   "t": "kaplumbağadan",
+   "w": "kaplumbağa"
+  },
+  "squirrel": {
+   "n": "sincabı",
+   "a": "sincabı",
+   "t": "sincaptan",
+   "w": "sincap"
+  },
+  "flamingo": {
+   "n": "flamingoyu",
+   "a": "flamingoyu",
+   "t": "flamingodan",
+   "w": "flamingo"
+  },
+  "whale": {
+   "n": "balinanın",
+   "a": "balinayı",
+   "t": "balinadan",
+   "w": "balina"
+  },
+  "parrot": {
+   "n": "papağanın",
+   "a": "papağayı",
+   "t": "papağandan",
+   "w": "papağan"
+  },
+  "chick": {
+   "n": "civcivin",
+   "a": "civcivi",
+   "t": "civcivden",
+   "w": "civciv"
+  },
+  "kitten": {
+   "n": "kediciğin",
+   "a": "kediciği",
+   "t": "kedicikten",
+   "w": "kedicik"
+  },
+  "puppy": {
+   "n": "köpeğin",
+   "a": "köpeği",
+   "t": "köpekten",
+   "w": "köpek"
+  },
+  "lamb": {
+   "n": "kuzunun",
+   "a": "kuzuyu",
+   "t": "kuzudan",
+   "w": "kuzu"
+  },
+  "calf": {
+   "n": "buzağının",
+   "a": "buzağını",
+   "t": "buzağıdan",
+   "w": "buzağı"
+  },
+  "duckling": {
+   "n": "ördeğin",
+   "a": "ördeği",
+   "t": "ördekten",
+   "w": "ördek"
+  },
+  "strawberry": {
+   "n": "çileğin",
+   "a": "çileği",
+   "t": "çilekten",
+   "w": "çilek"
+  },
+  "banana": {
+   "n": "muzun",
+   "a": "muzu",
+   "t": "muzdan",
+   "w": "muz"
+  },
+  "lemon": {
+   "n": "limonun",
+   "a": "limonu",
+   "t": "limondan",
+   "w": "limon"
+  },
+  "orange": {
+   "n": "portakalın",
+   "a": "portakalı",
+   "t": "portakaldan",
+   "w": "portakal"
+  },
+  "apple": {
+   "n": "elmanın",
+   "a": "elmayı",
+   "t": "elmadan",
+   "w": "elma"
+  },
+  "pear": {
+   "n": "armudun",
+   "a": "armudu",
+   "t": "armuttan",
+   "w": "armut"
+  },
+  "grapes": {
+   "n": "üzümleri",
+   "a": "üzümleri",
+   "t": "üzümleri",
+   "w": "üzümleri"
+  },
+  "carrot": {
+   "n": "havucu",
+   "a": "havucu",
+   "t": "havucu",
+   "w": "havucu"
+  },
+  "cheese": {
+   "n": "peyniri",
+   "a": "peyniri",
+   "t": "peyniri",
+   "w": "peyniri"
+  },
+  "bone": {
+   "n": "kemiği",
+   "a": "kemiği",
+   "t": "kemiği",
+   "w": "kemiği"
+  },
+  "honey": {
+   "n": "balı",
+   "a": "balı",
+   "t": "balı",
+   "w": "balı"
+  },
+  "leaf": {
+   "n": "yaprağı",
+   "a": "yaprağı",
+   "t": "yaprağı",
+   "w": "yaprağı"
+  },
+  "acorn": {
+   "n": "palamudu",
+   "a": "palamudu",
+   "t": "palamudu",
+   "w": "palamudu"
+  },
+  "milk": {
+   "n": "sütü",
+   "a": "sütü",
+   "t": "sütü",
+   "w": "sütü"
+  },
+  "watermelon": {
+   "n": "karpuzu",
+   "a": "karpuzu",
+   "t": "karpuzu",
+   "w": "karpuzu"
+  },
+  "blueberries": {
+   "n": "yaban mersinlerini",
+   "a": "yaban mersinlerini",
+   "t": "yaban mersinlerini",
+   "w": "yaban mersinlerini"
+  },
+  "corn": {
+   "n": "mısırı",
+   "a": "mısırı",
+   "t": "mısırı",
+   "w": "mısırı"
+  },
+  "bread": {
+   "n": "ekmeği",
+   "a": "ekmeği",
+   "t": "ekmeği",
+   "w": "ekmeği"
+  },
+  "egg": {
+   "n": "yumurtayı",
+   "a": "yumurtayı",
+   "t": "yumurtayı",
+   "w": "yumurtayı"
+  },
+  "worm": {
+   "n": "solucanı",
+   "a": "solucanı",
+   "t": "solucanı",
+   "w": "solucanı"
+  },
+  "doghouse": {
+   "n": "köpekhaneyi",
+   "a": "köpekhaneyi",
+   "t": "köpekhaneden",
+   "w": "köpekhane"
+  },
+  "beehive": {
+   "n": "arı kovanını",
+   "a": "arı kovanını",
+   "t": "arı kovanından",
+   "w": "arı kovanı"
+  },
+  "nest": {
+   "n": "kuşu yuvasını",
+   "a": "kuşu yuvasını",
+   "t": "kuşu yuvasından",
+   "w": "kuşu yuvası"
+  },
+  "pond": {
+   "n": "gölü",
+   "a": "gölü",
+   "t": "gölden",
+   "w": "göl"
+  },
+  "barn": {
+   "n": "ahırı",
+   "a": "ahırı",
+   "t": "ahırdan",
+   "w": "ahır"
+  },
+  "iceberg": {
+   "n": "buz dağını",
+   "a": "buz dağını",
+   "t": "buz dağından",
+   "w": "buz dağı"
+  },
+  "tree": {
+   "n": "ağacı",
+   "a": "ağacı",
+   "t": "ağaçtan",
+   "w": "ağaç"
+  },
+  "sea": {
+   "n": "denizi",
+   "a": "denizi",
+   "t": "denizden",
+   "w": "deniz"
+  },
+  "hutch": {
+   "n": "tavşan kafesini",
+   "a": "tavşan kafesini",
+   "t": "tavşan kafesinden",
+   "w": "tavşan kafesi"
+  },
+  "kennel_bowl": {
+   "n": "mama kabını",
+   "a": "mama kabını",
+   "t": "mama kabından",
+   "w": "mama kabı"
+  },
+  "ball": {
+   "n": "topu",
+   "a": "topu",
+   "t": "topdan",
+   "w": "top"
+  },
+  "sun": {
+   "n": "güneşi",
+   "a": "güneşi",
+   "t": "güneşten",
+   "w": "güneş"
+  },
+  "moon": {
+   "n": "ayı",
+   "a": "ayı",
+   "t": "aydan",
+   "w": "ay"
+  },
+  "star": {
+   "n": "yıldızı",
+   "a": "yıldızı",
+   "t": "yıldızdan",
+   "w": "yıldız"
+  },
+  "cloud": {
+   "n": "bulutu",
+   "a": "bulutu",
+   "t": "buluttan",
+   "w": "bulut"
+  },
+  "umbrella": {
+   "n": "şemsiyeyi",
+   "a": "şemsiyeyi",
+   "t": "şemsiyeden",
+   "w": "şemsiye"
+  },
+  "raindrop": {
+   "n": "yağmur damlasını",
+   "a": "yağmur damlasını",
+   "t": "yağmur damlasından",
+   "w": "yağmur damlası"
+  },
+  "snowflake": {
+   "n": "kar tanesini",
+   "a": "kar tanesini",
+   "t": "kar tanesinden",
+   "w": "kar tanesi"
+  },
+  "snowman": {
+   "n": "kar adamını",
+   "a": "kar adamını",
+   "t": "kar adamından",
+   "w": "kar adamı"
+  },
+  "scarf": {
+   "n": "atkıyı",
+   "a": "atkıyı",
+   "t": "atkıdan",
+   "w": "atkı"
+  },
+  "sunglasses": {
+   "n": "güneş gözlüklerini",
+   "a": "güneş gözlüklerini",
+   "t": "güneş gözlüklerinden",
+   "w": "güneş gözlüğü"
+  },
+  "boot": {
+   "n": "çizmeyi",
+   "a": "çizmeyi",
+   "t": "çizmeden",
+   "w": "çizme"
+  },
+  "hat": {
+   "n": "şapkayı",
+   "a": "şapkayı",
+   "t": "şapkeden",
+   "w": "şapka"
+  },
+  "mitten": {
+   "n": "mumu",
+   "a": "mumu",
+   "t": "mundan",
+   "w": "mu"
+  },
+  "cup": {
+   "n": "bardağı",
+   "a": "bardağı",
+   "t": "bardaktan",
+   "w": "bardak"
+  },
+  "spoon": {
+   "n": "kaşığı",
+   "a": "kaşığı",
+   "t": "kaşıktan",
+   "w": "kaşık"
+  },
+  "toothbrush": {
+   "n": "diş fırçasını",
+   "a": "diş fırçasını",
+   "t": "diş fırçasından",
+   "w": "diş fırçası"
+  },
+  "soap": {
+   "n": "sabunu",
+   "a": "sabunu",
+   "t": "sabundan",
+   "w": "sabun"
+  },
+  "bed": {
+   "n": "yatağı",
+   "a": "yatağı",
+   "t": "yataktan",
+   "w": "yatakla"
+  },
+  "pillow": {
+   "n": "yastığı",
+   "a": "yastığı",
+   "t": "yastıktan",
+   "w": "yastıkla"
+  },
+  "car": {
+   "n": "arabayı",
+   "a": "arabayı",
+   "t": "arabadan",
+   "w": "arabayla"
+  },
+  "boat": {
+   "n": "tekneyi",
+   "a": "tekneyi",
+   "t": "tekneden",
+   "w": "tekneyle"
+  },
+  "airplane": {
+   "n": "uçağı",
+   "a": "uçağı",
+   "t": "uçaktan",
+   "w": "uçakla"
+  },
+  "train": {
+   "n": "treni",
+   "a": "treni",
+   "t": "trenden",
+   "w": "trenle"
+  },
+  "bicycle": {
+   "n": "bisikleti",
+   "a": "bisikleti",
+   "t": "bisikletten",
+   "w": "bisikletle"
+  },
+  "flower": {
+   "n": "çiçeği",
+   "a": "çiçeği",
+   "t": "çiçekten",
+   "w": "çiçekle"
+  },
+  "house": {
+   "n": "evi",
+   "a": "evi",
+   "t": "evden",
+   "w": "evle"
+  },
+  "key": {
+   "n": "anahtarı",
+   "a": "anahtarı",
+   "t": "anahtardan",
+   "w": "anahtarla"
+  },
+  "drum": {
+   "n": "davulu",
+   "a": "davulu",
+   "t": "davuldan",
+   "w": "davulla"
+  },
+  "balloon": {
+   "n": "balonu",
+   "a": "balonu",
+   "t": "balondan",
+   "w": "balonla"
+  },
+  "book": {
+   "n": "kitabı",
+   "a": "kitabı",
+   "t": "kitaptan",
+   "w": "kitapla"
+  },
+  "crayon": {
+   "n": "kalemi",
+   "a": "kalemi",
+   "t": "kalemden",
+   "w": "kalemle"
+  },
+  "sock": {
+   "n": "skarpetayı",
+   "a": "skarpetayı",
+   "t": "skarpetadan",
+   "w": "skarpetayla"
+  },
+  "shoe": {
+   "n": "bucuğu",
+   "a": "bucuğu",
+   "t": "bucuktan",
+   "w": "bucukla"
+  },
+  "teddy": {
+   "n": "ayıcığı",
+   "a": "ayıcığı",
+   "t": "ayıcıktan",
+   "w": "ayıcıklay"
+  },
+  "clock": {
+   "n": "saati",
+   "a": "saati",
+   "t": "saatten",
+   "w": "saatle"
+  },
+  "lamp": {
+   "n": "lambayı",
+   "a": "lambayı",
+   "t": "lambadan",
+   "w": "lambayla"
+  },
+  "tomato": {
+   "n": "domatesi",
+   "a": "domatesi",
+   "t": "domatesten",
+   "w": "domatesle"
+  },
+  "pumpkin": {
+   "n": "kabakı",
+   "a": "kabağı",
+   "t": "kabadan",
+   "w": "kabakla"
+  },
+  "heart_toy": {
+   "n": "kalbi",
+   "a": "kalbi",
+   "t": "kalpten",
+   "w": "kalple"
+  },
+  "gift": {
+   "n": "hediyeyi",
+   "a": "hediyeyi",
+   "t": "hediyeden",
+   "w": "hediyeyle"
+  },
+  "block": {
+   "n": "bloğu",
+   "a": "bloğu",
+   "t": "bloktan",
+   "w": "blokla"
+  },
+  "party_hat": {
+   "n": "şapkayı",
+   "a": "şapkayı",
+   "t": "şapkadan",
+   "w": "şapkayla"
+  },
+  "crow": {
+   "n": "kargayı",
+   "a": "kargayı",
+   "t": "kargadan",
+   "w": "kargayla"
+  },
+  "hay": {
+   "n": "samanı",
+   "a": "samanı",
+   "t": "samandan",
+   "w": "samanla"
+  },
+  "bird": {
+   "n": "kuşu",
+   "a": "kuşu",
+   "t": "kuştan",
+   "w": "kuşla"
+  },
+  "kite": {
+   "n": "uçurtuyu",
+   "a": "uçurtuyu",
+   "t": "uçurtudan",
+   "w": "uçurtu"
+  },
+  "rainbow": {
+   "n": "gökkuşağını",
+   "a": "gökkuşağını",
+   "t": "gökkuşağından",
+   "w": "gökkuşağı"
+  },
+  "sandwich": {
+   "n": "sandviçi",
+   "a": "sandviçi",
+   "t": "sandviçten",
+   "w": "sandviç"
+  },
+  "cake": {
+   "n": "keki",
+   "a": "keki",
+   "t": "kekten",
+   "w": "kek"
+  },
+  "bucket": {
+   "n": "kovayı",
+   "a": "kovayı",
+   "t": "kovadan",
+   "w": "kova"
+  },
+  "shovel": {
+   "n": "küreği",
+   "a": "küreği",
+   "t": "kürekten",
+   "w": "kürek"
+  },
+  "mushroom": {
+   "n": "mantarı",
+   "a": "mantarı",
+   "t": "mantardan",
+   "w": "mantar"
+  },
+  "cherry": {
+   "n": "vişneyi",
+   "a": "vişneyi",
+   "t": "vişneden",
+   "w": "vişne"
+  },
+  "plum": {
+   "n": "eriği",
+   "a": "eriği",
+   "t": "erikten",
+   "w": "erik"
+  },
+  "peas": {
+   "n": "bezelyeleri",
+   "a": "bezelyeleri",
+   "t": "bezelyelerden",
+   "w": "bezelyeler"
+  },
+  "fox": {
+   "n": "tilkiyi",
+   "a": "tilkiyi",
+   "t": "tilkiden",
+   "w": "tilki"
+  },
+  "hedgehog": {
+   "n": "kirpiyi",
+   "a": "kirpiyi",
+   "t": "kirpiden",
+   "w": "kirpi"
+  },
+  "octopus": {
+   "n": "ahtapotu",
+   "a": "ahtapotu",
+   "t": "ahtapottan",
+   "w": "ahtapot"
+  },
+  "dinosaur": {
+   "n": "dinozoru",
+   "a": "dinozoru",
+   "t": "dinozordan",
+   "w": "dinozor"
+  }
+ },
+ "privacy": {
+  "title": "Gizlilik Politikası - Pasujki",
+  "sections": [
+   {
+    "body": "Son güncelleme: {updated}"
+   },
+   {
+    "body": "Pasujki, {developer} (\"biz\") tarafından hazırlanan küçük çocuklar için bir eşleştirme oyunudur. Bu politika, uygulamanın bilgileri nasıl işlediğini açıklar. Kısa özet: Pasujki hiçbir kişisel veriyi toplamaz, sunucularımızda saklamaz veya paylaşmaz. Tamamen çevrimdışı çalışır."
+   },
+   {
+    "heading": "Neleri topluyoruz",
+    "body": "Hiçbir şey. Pasujki'de hesap, giriş yapma, reklam, analiz, takip, hata raporlama veya veri toplayan üçüncü taraf SDK'sı bulunmaz. Uygulama hiçbir internet bağlantisi kurmaz ve biz sizin, çocuğunuzun veya cihazınız hakkında hiçbir bilgi almayız."
+   },
+   {
+    "heading": "Cihazda kalanlar",
+    "body": "Oyun ilerlemesini (tamamlanan seviyeler ve çıkartmalar) ve ayarları (müzik ve ses açık/kapalı) hatırlamak için uygulama sadece cihazınızda küçük miktarda veri kaydeder. Bu verilere erişemeyiz. Uygulamayı sildiğinizde bu veriler de silinir. Cihazınızın kendi yedekleme sistemini (örneğin iCloud veya Google yedekleme) kullanıyorsanız, o kopya Apple veya Google tarafından hesabınız ve onların gizlilik politikaları kapsamında yönetilir."
+   },
+   {
+    "heading": "İzinler",
+    "body": "Pasujki kameranıza, mikrofonunuza, fotoğraflarınıza, kişilerinize veya konumunuza erişim istemez ve bildirim göndermez."
+   },
+   {
+    "heading": "Yetişkinler için bağlantılar",
+    "body": "Ebeveyn kapısının arkasındaki yetişkinler alanı, uygulama dışında açılan iki bağlantı içerir: biri Pasujki'yi App Store veya Google Play üzerinden puanlamak için, diğeri ise web tarayıcınızda açılan pastelki.club (web sitemiz) üzerindeki geri bildirim sayfası içindir. Bağlantı, o sayfaya uygulama sürümünü, yapı numarasını, platformu, dili ve eğer yanıtladıysanız Pasujki'yi beğenip beğenmediğinizi bildirir, böylece hangi sürümden bahsettiğinizi biliriz. Uygulamanın kendisi hiçbir şey göndermez; o sayfada yazmayı seçtiğiniz her şey pastelki.club gizlilik politikası ve Apple veya Google'ın politikaları kapsamındadır. Daha sonraki bir ziyarette, uygulama yetişkinler alanında “Pasujki'yi beğendiniz mi?” diye sorabilir; yanıtınız, geri bildirim sayfasını açmadığınız sürece cihazda kalır. Sadece bir kez sormak için uygulama, yetişkinler alanının cihazda kaç kez açıldığını sayar. Aynı alan ayrıca, web tarayıcınızda açılan YouTube kanalımıza ve pastelki.club'a giden iki düz bağlantı daha içerir; pastelki.club bağlantısı sadece Pasujki üzerinden açıldığını belirtir."
+   },
+   {
+    "heading": "Çocuklar",
+    "body": "Pasujki, 2-5 yaş arası çocuklar için tasarlanmıştır. Kişisel hiçbir bilgi toplamadığı için, bir çocuğun veya ebeveynin kişisel bilgilerine ihtiyaç duymaz ve bunları talep etmez. Ayarlar, bu politika ve oyun dışına çıkan her şey bir ebeveyn kapısının arkasındadır. Çocukların Çevrimiçi Gizliliğini Koruma Yasası (COPPA), GDPR (Madde 8 dahil) ve Birleşik Krallık Yaşa Uygun Tasarım Kodu gerekliliklerine uyuyoruz."
+   },
+   {
+    "heading": "Üçüncü taraflar",
+    "body": "Hiçbir verimiz olmadığı için verileri kimseyle paylaşmıyoruz. Uygulama, App Store veya Google Play üzerinden indirilir. Apple ve Google, indirme ve ödeme bilgilerini kendi gizlilik politikaları kapsamında yönetir."
+   },
+   {
+    "heading": "Haklarınız ve silme",
+    "body": "Hakkınızda hiçbir veri tutmadığımız için, tarafımızda erişilecek, düzeltilecek veya silinecek hiçbir şey yoktur. Cihazınızda saklanan ilerlemeyi kaldırmak için uygulamayı silin."
+   },
+   {
+    "heading": "Değişiklikler",
+    "body": "Uygulama bilgileri işleme yöntemini herhangi bir şekilde değiştirirse, bu sürümü yayınlamadan önce bu sayfayı ve yukarıdaki tarihi güncelleyeceğiz."
+   },
+   {
+    "heading": "İletişim",
+    "body": "{developer}: sorular ve talepler için github.com/{developer}/pasujki-site/issues."
+   }
+  ]
+ },
+ "guide": {
+  "title": "Nasıl oynanır",
+  "intro": "Pasujki, 2-5 yaş arası çocuklar için sakin bir eşleştirme oyunudur. Ekranın ortasında bir resim, bir renk, bir desen veya bir şekil belirir. Çocuk bunu eşleştiği köşeye sürükler veya o köşeye sadece dokunur. Zaman sınırı, ceza veya acele etme durumu yoktur.",
+  "worldsTitle": "Dünyalar",
+  "tipLabel": "Yetişkinler için",
+  "basics": [
+   {
+    "title": "Sürükle veya dokun",
+    "body": "En küçük çocuklar sadece bir köşeye dokunabilir. Köşenin içindeki herhangi bir nokta geçerli sayılır, bu yüzden hedefi tam tutturmaya gerek yoktur."
+   },
+   {
+    "title": "Hata yapıldığında",
+    "body": "Hiçbir şey kötü olmaz: resim nazikçe merkeze geri döner. İkinci yanlış tahminden sonra sağ köşe hafifçe parlar. Lütfen düzeltmeyin, sadece şu şekilde cesaretlendirin: \"Hadi bir kez daha deneyelim\"."
+   },
+   {
+    "title": "Birlikte oynayın",
+    "body": "Gördüğünüz şeyi yüksek sesle söyleyin (\"Bu kırmızı!\") ve çocuğun köşeyi göstermesine izin verin. Kısa seanslar yeterlidir. Her seviye sessiz bir \"Aferin\" ve bir çıkartma ile biter."
+   }
+  ],
+  "worlds": [
+   {
+    "what": "Ortada bir resim durur ve köşelerde farklı şeyler vardır. Çocuk aynı olanı bulur. Başlangıçta sadece 2 köşe aktiftir, daha sonra 3 ve 4. Bu en kolay dünyadır, 2 yaşından itibaren uygundur.",
+    "tip": "İşaret ederek sorun: \"Diğer yavru kedi nerede?\""
+   },
+   {
+    "what": "Ortada bir renk belirir ve çocuk o renkte bir şeyin olduğu köşeyi seçer, örneğin kırmızı bir çilek kırmızı ile eşleşir.",
+    "tip": "Renkleri yüksek sesle söyleyin. Kırmızı ve pembe sık sık karıştırılabilir, bu tamamen normaldir."
+   },
+   {
+    "what": "Ortada bir şekil (daire, kare, yıldız, kalp) bulunur ve bu şekle sahip nesneyle eşleşir.",
+    "tip": "Evde şekilleri arayın: bir tabak dairedir, bir pencere ise karedir."
+   },
+   {
+    "what": "Ortada koyu bir silüet (bir gölge) bulunur ve çocuk ait olduğu resmi arar.",
+    "tip": "Şunu sorun: \"Bu kimin gölgesi?\" Bu, dikkati ve hayal gücünü geliştirir."
+   },
+   {
+    "what": "Ortada bir desen (çizgiler, noktalar, kareler, pullar) bulunur ve bu desene sahip hayvan veya nesneyle eşleşir, örneğin çizgiler zebra ile eşleşir.",
+    "tip": "Her seviyeden sonra odadaki desenlere bakın: kıyafetler, halı."
+   },
+   {
+    "what": "Birbirine ait olan şeyleri eşleştiriyoruz: anne ve bebek, kim ne yer, kim nerede yaşar.",
+    "tip": "Sorular sorun: \"Balı kim sever?\", \"Arı nerede yaşar?\" Nedenini anlatın."
+   },
+   {
+    "what": "Hava durumu ihtiyacı olan eşyaları seçer (güneş ve güneş gözlüğü, yağmur ve şemsiye, kar ve atkı). Çiftler ise genellikle birlikte kullanılan eşyalardır, örneğin bir çorap ve ayakkabı veya bir kaşık ve fincan. Bu dünya 4-5 yaşındaki büyük çocuklar içindir.",
+    "tip": "Pencereden dışarı bakın: \"Bugün hava nasıl? Geziye giderken yanımıza ne alalım?\""
+   },
+   {
+    "what": "Ortada bir nesne görünür ve çocuk köşelerde ondan daha büyük veya küçük bir şey arar; örneğin bir buzağı fareden büyüktür, bir uğur böceği ise attan küçüktür. Fark her zaman kolayca fark edilir. 3 yaşından itibaren başlar, büyük çocuklar için daha zorlayıcı seviyeler içerir.",
+    "tip": "Gün içinde nesneleri karşılaştırın: \"Sandalye mi daha büyük, masa mı?\" Ellerinle gösterin: büyük ve küçük."
+   },
+   {
+    "what": "Ortada bir nesne görünür ve çocuk köşelerde aynı gruptan başka bir nesne bulur: başka bir hayvan, meyve, kıyafet parçası, araç veya oyuncak. Köpek kediyle, armut ise elmayla eşleşir.",
+    "tip": "Evdeki eşyaları birlikte ayırın: \"Diğer kıyafet nerede? Bir oyuncak daha nerede?\" Grup isimlerini yüksek sesle söyleyin."
+   },
+   {
+    "what": "Ortada bir nesne görünür ve çocuk aynı yerde bulunan bir şeyi arar: mutfak, yatak odası, bahçe, çiftlik, gökyüzü veya su. Ekmek fincanla, bulut ise güneşle eşleşir.",
+    "tip": "Evdeki eşyaların nerede olduğunu konuşun: \"Mutfakta ne var? Bahçede nelerimiz var?\""
+   },
+   {
+    "what": "Burası hayal dünyamız: hiçbir şey tam olarak uymak zorunda değil, bu yüzden yanlış cevap yok. Çocuğun yaptığı her seçim kutlanır. Sorular hayal gücü için birer oyun gibidir: \"Kim mor rengi sever?\", \"Bir dinozor ne yer?\", \"Hediyeyi kim alır?\"",
+    "tip": "Bu, sohbet etmek için bir davettir. \"İnek neden maviyi seviyor?\" diye sorun ve onu dinleyin. Düzeltmeyin: her cevap güzel bir cevaptır."
+   }
+  ]
+ }
+}

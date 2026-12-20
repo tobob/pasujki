@@ -1,0 +1,1094 @@
+{
+ "ui": {
+  "play": "Play",
+  "map": "World map",
+  "parents": "For parents",
+  "languageTitle": "Language",
+  "start": "Home",
+  "back": "Back",
+  "exit": "Leave",
+  "next": "Next level",
+  "bravo": "Well done!",
+  "gateTitle": "For grown-ups",
+  "gateHold": "Ask a grown-up. Press and hold the button for 3 seconds.",
+  "gateHoldButton": "Hold",
+  "gateQuestion": "What is {a} times {b}?",
+  "music": "Music",
+  "sounds": "Sounds and vibration",
+  "hints": "Show hints",
+  "hintsDetail": "A short line above the board, e.g. \"What is red?\"",
+  "unlockAll": "Unlock all levels",
+  "unlockAllDetail": "For older children: opens every world straight away.",
+  "reset": "Reset progress",
+  "resetTitle": "Reset progress?",
+  "resetBody": "Stars and unlocked levels will be removed.",
+  "cancel": "Cancel",
+  "resetConfirm": "Reset",
+  "aboutTitle": "About the game",
+  "about": "Pasujki is a calm matching game for children aged 2–5. The child drags the picture from the middle to the matching corner (or simply taps the corner). There is no timer, no penalty and no rush — a mistake is just another try. After a second miss the right corner glows softly.",
+  "worldsTitle": "Worlds and ages",
+  "worlds": "The same (from age 2) → Colours → Shapes → Shadows → Patterns (3+) → Who goes with whom? (food, homes, mummies) → Weather and pairs (4–5) → Big and small, Same group, Where is it? (from 3). The next world opens once half of the previous one is done. \"Make-believe\" is always open: there are no wrong answers there - every choice is right and an invitation to talk (\"Why does the cow like blue?\").",
+  "soundTitle": "Sound",
+  "soundNote": "The game respects the iPhone's silent switch: when the phone is muted, music and sounds are off. Music is quiet and stops when you leave the app.",
+  "safetyTitle": "Safety",
+  "safety": "No ads, no accounts, no internet connections and no data collection — the game works completely offline. Settings, this page and the two links at the bottom (rating in the store and a feedback page on pastelki.club, both opening outside the app) are behind the parental gate.",
+  "version": "Version",
+  "rateApp": "Rate Pasujki on {store}",
+  "rateShort": "Rate on {store}",
+  "feedbackButton": "Send us feedback",
+  "linksNote": "Both open outside the app: the store, or a short feedback page on pastelki.club in your browser.",
+  "moreTitle": "More from Pastelki",
+  "moreYoutube": "Cartoons on YouTube",
+  "moreSite": "pastelki.club: pictures and printables",
+  "moreNote": "Both open in your browser, outside the app.",
+  "siteTitle": "On our website",
+  "siteSupport": "Help and contact",
+  "sitePrivacy": "Privacy policy (full version)",
+  "siteTerms": "Terms of use",
+  "leaveTitle": "Opening the page in your browser",
+  "leaveIos": "We are opening {url} in your browser (Safari), outside the app.",
+  "leaveAndroid": "We are opening {url} in your browser, outside the app.",
+  "open": "Open",
+  "siteUpdate": "Check for updates",
+  "storeTitle": "Opening the store page",
+  "storeIos": "We are opening {url} in the App Store, outside the app.",
+  "storeAndroid": "We are opening {url} in Google Play, outside the app.",
+  "likeTitle": "Do you like Pasujki?",
+  "likeYes": "Yes",
+  "likeNo": "Not really",
+  "notNow": "Not now",
+  "noTitle": "Thank you for telling us",
+  "noBody": "A short page on pastelki.club opens in your browser, where you can tell us what could be better.",
+  "tellUs": "Tell us what could be better"
+ },
+ "uiPl": {
+  "play": "Graj",
+  "map": "Mapa światów",
+  "parents": "Dla rodziców",
+  "languageTitle": "Język",
+  "start": "Start",
+  "back": "Wróć",
+  "exit": "Wyjdź",
+  "next": "Następny poziom",
+  "bravo": "Brawo!",
+  "gateTitle": "Strefa rodzica",
+  "gateHold": "Poproś dorosłego. Przytrzymaj przycisk przez 3 sekundy.",
+  "gateHoldButton": "Przytrzymaj",
+  "gateQuestion": "",
+  "music": "Muzyka",
+  "sounds": "Dźwięki i wibracje",
+  "hints": "Pokazuj podpowiedzi",
+  "hintsDetail": "Krótkie zdanie nad planszą, np. „Co jest czerwone?”",
+  "unlockAll": "Odblokuj wszystkie poziomy",
+  "unlockAllDetail": "Dla starszych dzieci: od razu otwiera wszystkie światy.",
+  "reset": "Wyzeruj postępy",
+  "resetTitle": "Wyzerować postępy?",
+  "resetBody": "Gwiazdki i odblokowane poziomy zostaną usunięte.",
+  "cancel": "Anuluj",
+  "resetConfirm": "Wyzeruj",
+  "aboutTitle": "O grze",
+  "about": "Pasujki to spokojna gra w dopasowywanie dla dzieci w wieku 2–5 lat. Dziecko przeciąga obrazek ze środka do pasującego rogu (albo po prostu stuka w róg). Nie ma limitu czasu, punktów karnych ani pośpiechu — każda pomyłka to po prostu kolejna próba. Po drugiej pomyłce właściwy róg delikatnie się podświetla.",
+  "worldsTitle": "Światy i wiek",
+  "worlds": "Takie same (od 2 lat) → Kolory → Kształty → Cienie → Wzorki (3+) → Kto z kim? (jedzenie, domki, mamy) → Pogoda i pary (4–5 lat) → Duże i małe, Do jednej gromadki, Gdzie to jest? (od 3 lat). Kolejny świat otwiera się po ukończeniu połowy poprzedniego. „Wymyślanki” są otwarte zawsze: tam nie ma złych odpowiedzi - każdy wybór jest dobry i to zaproszenie do rozmowy („Dlaczego krówka lubi niebieski?”).",
+  "soundTitle": "Dźwięk",
+  "soundNote": "Gra szanuje przełącznik wyciszenia w iPhonie: gdy telefon jest wyciszony, muzyki i dźwięków nie słychać. Muzyka jest cicha i wyłącza się, gdy zamkniesz aplikację.",
+  "safetyTitle": "Bezpieczeństwo",
+  "safety": "Bez reklam, kont, połączeń z internetem i zbierania danych — gra działa w całości offline. Ustawienia, ta strona i dwa linki na dole (ocena w sklepie i strona z opinią na pastelki.club, otwierane poza aplikacją) są za bramką rodzica.",
+  "version": "Wersja",
+  "rateApp": "",
+  "rateShort": "",
+  "feedbackButton": "Wyślij nam opinię",
+  "linksNote": "Oba otwierają się poza aplikacją: sklep albo krótka strona z opinią na pastelki.club w przeglądarce.",
+  "moreTitle": "Więcej od Pastelków",
+  "moreYoutube": "Bajki na YouTube",
+  "moreSite": "pastelki.club: obrazki i kolorowanki do druku",
+  "moreNote": "Oba otwierają się w przeglądarce, poza aplikacją.",
+  "siteTitle": "Na naszej stronie",
+  "siteSupport": "Pomoc i kontakt",
+  "sitePrivacy": "Polityka prywatności (pełna wersja)",
+  "siteTerms": "Warunki korzystania",
+  "leaveTitle": "Otwieramy stronę w przeglądarce",
+  "leaveIos": "",
+  "leaveAndroid": "",
+  "open": "Otwórz",
+  "siteUpdate": "Sprawdź aktualizacje",
+  "storeTitle": "Otwieramy stronę w sklepie",
+  "storeIos": "",
+  "storeAndroid": "",
+  "likeTitle": "Podobają Ci się Pasujki?",
+  "likeYes": "Tak",
+  "likeNo": "Nie bardzo",
+  "notNow": "Nie teraz",
+  "noTitle": "Dziękujemy za szczerość",
+  "noBody": "W przeglądarce otworzy się krótka strona na pastelki.club, na której możesz napisać, co mogłoby być lepsze.",
+  "tellUs": "Napisz, co mogłoby być lepsze"
+ },
+ "numbers": [
+  "zero",
+  "one",
+  "two",
+  "three",
+  "four",
+  "five",
+  "six",
+  "seven",
+  "eight",
+  "nine"
+ ],
+ "worlds": {
+  "1": "The same",
+  "2": "Colours",
+  "3": "Shapes",
+  "4": "Shadows",
+  "5": "Patterns",
+  "6": "Who goes with whom?",
+  "7": "Weather and pairs",
+  "8": "Make-believe",
+  "9": "Big and small",
+  "10": "Same group",
+  "11": "Where is it?"
+ },
+ "levels": {
+  "w1-l1": "First steps",
+  "w1-l2": "Where is the other one?",
+  "w1-l3": "Find the twin",
+  "w1-l4": "Three windows",
+  "w1-l5": "What do we have here?",
+  "w1-l6": "Guess!",
+  "w1-l7": "Four windows",
+  "w1-l8": "Bright eyes",
+  "w1-l9": "New friends",
+  "w1-l10": "Who is hiding?",
+  "w1-l11": "Two of a kind",
+  "w1-l12": "Twin champion",
+  "w2-l1": "First colours",
+  "w2-l2": "A colourful day",
+  "w2-l3": "Rainbow",
+  "w2-l4": "New colours",
+  "w2-l5": "Dark and light",
+  "w2-l6": "Four colours",
+  "w2-l7": "All the colours",
+  "w2-l8": "Look-alike colours",
+  "w2-l9": "Colourful play",
+  "w2-l10": "Rainbow world",
+  "w2-l11": "Almost the same",
+  "w2-l12": "Colour champion",
+  "w3-l1": "Circle and star",
+  "w3-l2": "Square and heart",
+  "w3-l3": "Triangle and crescent",
+  "w3-l4": "Oval",
+  "w3-l5": "Rectangle",
+  "w3-l6": "Four shapes",
+  "w3-l7": "All the shapes",
+  "w3-l8": "Find the shape",
+  "w3-l9": "Stars and hearts",
+  "w3-l10": "Shape hunter",
+  "w3-l11": "Shape champion",
+  "w4-l1": "Whose shadow?",
+  "w4-l2": "Hiding in the shadow",
+  "w4-l3": "Shadows on the wall",
+  "w4-l4": "Four shadows",
+  "w4-l5": "Look-alike shadows",
+  "w4-l6": "Shadow champion",
+  "w4-l7": "Guess the shadow",
+  "w4-l8": "Puzzling shadows",
+  "w4-l9": "Shadow detective",
+  "w5-l1": "Stripes and spots",
+  "w5-l2": "Fur and feathers",
+  "w5-l3": "Who has it?",
+  "w5-l4": "What is it made of?",
+  "w5-l5": "Soft and hard",
+  "w5-l6": "Four patterns",
+  "w5-l7": "Sharp eyes",
+  "w5-l8": "Pattern champion",
+  "w5-l9": "Soft fur",
+  "w5-l10": "Patterns around us",
+  "w5-l11": "Patches and ice",
+  "w5-l12": "Pattern detective",
+  "w6-l1": "Mummy and baby",
+  "w6-l2": "Who eats what?",
+  "w6-l3": "Where does it live?",
+  "w6-l4": "Homes and treats",
+  "w6-l5": "Enjoy your meal!",
+  "w6-l6": "Who lives where?",
+  "w6-l7": "All the mummies",
+  "w6-l8": "Forest friends",
+  "w6-l9": "In the meadow and the pond",
+  "w6-l10": "Careful!",
+  "w6-l11": "Look-alikes",
+  "w6-l12": "Animal champion",
+  "w6-l13": "On the farm",
+  "w6-l14": "Food for animals",
+  "w6-l15": "Who sleeps where?",
+  "w6-l16": "Babies and mummies",
+  "w6-l17": "Tricky friends",
+  "w6-l18": "The big test",
+  "w7-l1": "What's the weather?",
+  "w7-l2": "What do we need?",
+  "w7-l3": "What makes a pair?",
+  "w7-l4": "Pairs",
+  "w7-l5": "Rain and snow",
+  "w7-l6": "Birthday",
+  "w7-l7": "What belongs where?",
+  "w7-l8": "Mind the colours",
+  "w7-l9": "Tricky pairs",
+  "w7-l10": "Matching champion",
+  "w7-l11": "Sunny and rainy",
+  "w7-l12": "Out for a walk",
+  "w7-l13": "An evening at home",
+  "w7-l14": "Weather surprise",
+  "w7-l15": "Weather champion",
+  "w9-l1": "What's bigger?",
+  "w9-l2": "What's smaller?",
+  "w9-l3": "Huge and tiny",
+  "w9-l4": "Giants and crumbs",
+  "w9-l5": "Big or small?",
+  "w9-l6": "Size it up",
+  "w9-l7": "From mouse to elephant",
+  "w9-l8": "Who is the biggest?",
+  "w9-l9": "Little ones, big ones",
+  "w9-l10": "Careful eyes",
+  "w9-l11": "Nearly a giant",
+  "w9-l12": "Size champion",
+  "w10-l1": "Who belongs together?",
+  "w10-l2": "Animals together",
+  "w10-l3": "Food together",
+  "w10-l4": "Clothes together",
+  "w10-l5": "Vehicles and toys",
+  "w10-l6": "What goes with what?",
+  "w10-l7": "Who else?",
+  "w10-l8": "All the groups",
+  "w10-l9": "Treats and pets",
+  "w10-l10": "Alike but different",
+  "w10-l11": "Group champion",
+  "w11-l1": "In the kitchen",
+  "w11-l2": "In the sky",
+  "w11-l3": "In the garden",
+  "w11-l4": "On the farm",
+  "w11-l5": "In the water",
+  "w11-l6": "Bedroom and more",
+  "w11-l7": "Where does it belong?",
+  "w11-l8": "Home and yard",
+  "w11-l9": "All the places",
+  "w11-l10": "Find the place",
+  "w11-l11": "Place champion",
+  "w8-l1": "Who likes this colour?",
+  "w8-l2": "Whose patterns?",
+  "w8-l3": "A present for whom?",
+  "w8-l4": "What would a dinosaur eat?",
+  "w8-l5": "Who would live here?",
+  "w8-l6": "Your own idea",
+  "w8-l7": "What shall we wear?",
+  "w8-l8": "Whose colour is it?",
+  "w8-l9": "Let's play!",
+  "w8-l10": "Who likes this shape?",
+  "w8-l11": "What would a rainbow eat?",
+  "w8-l12": "Who would live here?",
+  "w8-l13": "Playtime again"
+ },
+ "fixed": {
+  "texture": {
+   "stripes_bw": "Who has black and white stripes?",
+   "stripes_orange": "Who has these stripes?",
+   "spots_red_black": "Who has these spots?",
+   "spots_giraffe": "Who has these patches?",
+   "wool": "Who has soft wool?",
+   "feathers": "Who has feathers?",
+   "scales": "Who has scales?",
+   "honeycomb": "Where is the honeycomb?",
+   "wood": "What is made of wood?",
+   "waves": "Where are the waves?",
+   "polka": "Who would like dots?",
+   "checks": "Who would like checks?",
+   "bricks": "What is made of bricks?",
+   "grass": "Who would like grass?",
+   "ice": "What is made of ice?",
+   "fur_brown": "Who has brown fur?"
+  },
+  "shadow": [
+   "Whose shadow is this?",
+   "Who is hiding in the shadow?",
+   "Who does this shadow belong to?"
+  ],
+  "weather": {
+   "sun": "The sun is shining! What do we need?",
+   "raindrop": "It's raining! What do we need?",
+   "cloud": "A cloud! Rain is coming. What do we need?",
+   "snowflake": "It's snowing! What do we need?"
+  },
+  "baby": {
+   "chick": "Where is the chick's mummy?",
+   "kitten": "Where is the kitten's mummy?",
+   "puppy": "Where is the puppy's mummy?",
+   "lamb": "Where is the lamb's mummy?",
+   "calf": "Where is the calf's mummy?",
+   "duckling": "Where is the duckling's mummy?"
+  },
+  "freeTexture": {
+   "stripes_bw": "Who would like stripes?",
+   "bricks": "Who will build a brick house?",
+   "waves": "Who wants to go swimming?",
+   "honeycomb": "Who likes this pattern?",
+   "wool": "Who gets a woolly jumper?"
+  },
+  "live": [
+   "Who would live here?",
+   "Whose home will this be?",
+   "Who will move in here?"
+  ],
+  "wear": [
+   "Who will wear this?",
+   "Who will dress up in this?"
+  ],
+  "play": [
+   "Who will play with this?",
+   "Who wants to play?"
+  ],
+  "suits": "Who does this suit?",
+  "give": "Who will you give it to?",
+  "kind": {
+   "animal": "Who else is an animal?",
+   "food": "What else can we eat?",
+   "clothes": "What else can we wear?",
+   "vehicle": "What else can we travel in?",
+   "toy": "What else can we play with?"
+  },
+  "place": {
+   "kitchen": "What else is in the kitchen?",
+   "bedroom": "What else is in the bedroom?",
+   "garden": "What else is in the garden?",
+   "farm": "What else is on the farm?",
+   "sky": "What else is in the sky?",
+   "water": "What else is in the water?"
+  }
+ },
+ "templates": {
+  "isColor": "What is {c}?",
+  "looksLike": "What looks like {s}?",
+  "same": "Where is the same {n}?",
+  "food": "Who likes {a}?",
+  "home": "Where does {n} live?",
+  "pair": "What goes with {w}?",
+  "bigger": "What is bigger than {t}?",
+  "smaller": "What is smaller than {t}?",
+  "likesColor": "Who likes {cn}?",
+  "suitsColor": "Who suits {cn}?",
+  "getsShape": "Who gets {sa}?",
+  "eat": "What would {n} eat?",
+  "wants": "Who wants {a}?"
+ },
+ "colors": {
+  "red": {
+   "c": "red",
+   "cn": "red"
+  },
+  "yellow": {
+   "c": "yellow",
+   "cn": "yellow"
+  },
+  "blue": {
+   "c": "blue",
+   "cn": "blue"
+  },
+  "green": {
+   "c": "green",
+   "cn": "green"
+  },
+  "orange": {
+   "c": "orange",
+   "cn": "orange"
+  },
+  "purple": {
+   "c": "purple",
+   "cn": "purple"
+  },
+  "pink": {
+   "c": "pink",
+   "cn": "pink"
+  },
+  "brown": {
+   "c": "brown",
+   "cn": "brown"
+  },
+  "white": {
+   "c": "white",
+   "cn": "white"
+  },
+  "black": {
+   "c": "black",
+   "cn": "black"
+  },
+  "grey": {
+   "c": "grey",
+   "cn": "grey"
+  }
+ },
+ "shapes": {
+  "circle": {
+   "s": "a circle",
+   "sa": "a circle"
+  },
+  "square": {
+   "s": "a square",
+   "sa": "a square"
+  },
+  "triangle": {
+   "s": "a triangle",
+   "sa": "a triangle"
+  },
+  "star": {
+   "s": "a star",
+   "sa": "a star"
+  },
+  "heart": {
+   "s": "a heart",
+   "sa": "a heart"
+  },
+  "oval": {
+   "s": "an oval",
+   "sa": "an oval"
+  },
+  "rectangle": {
+   "s": "a rectangle",
+   "sa": "a rectangle"
+  },
+  "crescent": {
+   "s": "a crescent",
+   "sa": "a crescent"
+  }
+ },
+ "items": {
+  "cat": {
+   "en": "cat",
+   "pl": "kotek"
+  },
+  "dog": {
+   "en": "dog",
+   "pl": "piesek"
+  },
+  "cow": {
+   "en": "cow",
+   "pl": "krówka"
+  },
+  "pig": {
+   "en": "pig",
+   "pl": "świnka"
+  },
+  "sheep": {
+   "en": "sheep",
+   "pl": "owieczka"
+  },
+  "horse": {
+   "en": "horse",
+   "pl": "konik"
+  },
+  "hen": {
+   "en": "hen",
+   "pl": "kurka"
+  },
+  "duck": {
+   "en": "duck",
+   "pl": "kaczka"
+  },
+  "frog": {
+   "en": "frog",
+   "pl": "żabka"
+  },
+  "fish": {
+   "en": "fish",
+   "pl": "rybka"
+  },
+  "elephant": {
+   "en": "elephant",
+   "pl": "słonik"
+  },
+  "lion": {
+   "en": "lion",
+   "pl": "lew"
+  },
+  "giraffe": {
+   "en": "giraffe",
+   "pl": "żyrafa"
+  },
+  "zebra": {
+   "en": "zebra",
+   "pl": "zebra"
+  },
+  "tiger": {
+   "en": "tiger",
+   "pl": "tygrys"
+  },
+  "ladybug": {
+   "en": "ladybird",
+   "pl": "biedronka"
+  },
+  "bee": {
+   "en": "bee",
+   "pl": "pszczółka"
+  },
+  "butterfly": {
+   "en": "butterfly",
+   "pl": "motylek"
+  },
+  "bear": {
+   "en": "bear",
+   "pl": "miś"
+  },
+  "rabbit": {
+   "en": "rabbit",
+   "pl": "króliczek"
+  },
+  "mouse": {
+   "en": "mouse",
+   "pl": "myszka"
+  },
+  "owl": {
+   "en": "owl",
+   "pl": "sowa"
+  },
+  "penguin": {
+   "en": "penguin",
+   "pl": "pingwinek"
+  },
+  "monkey": {
+   "en": "monkey",
+   "pl": "małpka"
+  },
+  "snail": {
+   "en": "snail",
+   "pl": "ślimak"
+  },
+  "turtle": {
+   "en": "turtle",
+   "pl": "żółwik"
+  },
+  "squirrel": {
+   "en": "squirrel",
+   "pl": "wiewiórka"
+  },
+  "flamingo": {
+   "en": "flamingo",
+   "pl": "flaming"
+  },
+  "whale": {
+   "en": "whale",
+   "pl": "wieloryb"
+  },
+  "parrot": {
+   "en": "parrot",
+   "pl": "papużka"
+  },
+  "chick": {
+   "en": "chick",
+   "pl": "kurczaczek"
+  },
+  "kitten": {
+   "en": "kitten",
+   "pl": "kociątko"
+  },
+  "puppy": {
+   "en": "puppy",
+   "pl": "szczeniaczek"
+  },
+  "lamb": {
+   "en": "lamb",
+   "pl": "jagniątko"
+  },
+  "calf": {
+   "en": "calf",
+   "pl": "cielątko"
+  },
+  "duckling": {
+   "en": "duckling",
+   "pl": "kaczuszka"
+  },
+  "strawberry": {
+   "en": "strawberry",
+   "pl": "truskawka"
+  },
+  "banana": {
+   "en": "banana",
+   "pl": "banan"
+  },
+  "lemon": {
+   "en": "lemon",
+   "pl": "cytrynka"
+  },
+  "orange": {
+   "en": "orange",
+   "pl": "pomarańcza"
+  },
+  "apple": {
+   "en": "apple",
+   "pl": "jabłuszko"
+  },
+  "pear": {
+   "en": "pear",
+   "pl": "gruszka"
+  },
+  "grapes": {
+   "en": "grapes",
+   "pl": "winogronka"
+  },
+  "carrot": {
+   "en": "carrot",
+   "pl": "marchewka"
+  },
+  "cheese": {
+   "en": "cheese",
+   "pl": "serek"
+  },
+  "bone": {
+   "en": "bone",
+   "pl": "kostka"
+  },
+  "honey": {
+   "en": "honey",
+   "pl": "miodek"
+  },
+  "leaf": {
+   "en": "leaf",
+   "pl": "listek"
+  },
+  "acorn": {
+   "en": "acorn",
+   "pl": "żołądź"
+  },
+  "milk": {
+   "en": "milk",
+   "pl": "mleczko"
+  },
+  "watermelon": {
+   "en": "watermelon",
+   "pl": "arbuz"
+  },
+  "blueberries": {
+   "en": "blueberries",
+   "pl": "jagódki"
+  },
+  "corn": {
+   "en": "corn",
+   "pl": "kukurydza"
+  },
+  "bread": {
+   "en": "bread",
+   "pl": "chlebek"
+  },
+  "egg": {
+   "en": "egg",
+   "pl": "jajko"
+  },
+  "worm": {
+   "en": "worm",
+   "pl": "robaczek"
+  },
+  "doghouse": {
+   "en": "doghouse",
+   "pl": "buda"
+  },
+  "beehive": {
+   "en": "beehive",
+   "pl": "ul"
+  },
+  "nest": {
+   "en": "nest",
+   "pl": "gniazdko"
+  },
+  "pond": {
+   "en": "pond",
+   "pl": "stawek"
+  },
+  "barn": {
+   "en": "barn",
+   "pl": "stodoła"
+  },
+  "iceberg": {
+   "en": "iceberg",
+   "pl": "kra"
+  },
+  "tree": {
+   "en": "tree",
+   "pl": "drzewo"
+  },
+  "sea": {
+   "en": "sea",
+   "pl": "morze"
+  },
+  "hutch": {
+   "en": "hutch",
+   "pl": "klatka"
+  },
+  "kennel_bowl": {
+   "en": "dog bowl",
+   "pl": "miseczka"
+  },
+  "ball": {
+   "en": "ball",
+   "pl": "piłka"
+  },
+  "sun": {
+   "en": "sun",
+   "pl": "słoneczko"
+  },
+  "moon": {
+   "en": "moon",
+   "pl": "księżyc"
+  },
+  "star": {
+   "en": "star",
+   "pl": "gwiazdka"
+  },
+  "cloud": {
+   "en": "cloud",
+   "pl": "chmurka"
+  },
+  "umbrella": {
+   "en": "umbrella",
+   "pl": "parasolka"
+  },
+  "raindrop": {
+   "en": "raindrop",
+   "pl": "kropelka"
+  },
+  "snowflake": {
+   "en": "snowflake",
+   "pl": "śnieżynka"
+  },
+  "snowman": {
+   "en": "snowman",
+   "pl": "bałwanek"
+  },
+  "scarf": {
+   "en": "scarf",
+   "pl": "szalik"
+  },
+  "sunglasses": {
+   "en": "sunglasses",
+   "pl": "okulary"
+  },
+  "boot": {
+   "en": "wellie",
+   "pl": "kalosz"
+  },
+  "hat": {
+   "en": "hat",
+   "pl": "czapka"
+  },
+  "mitten": {
+   "en": "mitten",
+   "pl": "rękawiczka"
+  },
+  "cup": {
+   "en": "cup",
+   "pl": "kubeczek"
+  },
+  "spoon": {
+   "en": "spoon",
+   "pl": "łyżeczka"
+  },
+  "toothbrush": {
+   "en": "toothbrush",
+   "pl": "szczoteczka"
+  },
+  "soap": {
+   "en": "soap",
+   "pl": "mydełko"
+  },
+  "bed": {
+   "en": "bed",
+   "pl": "łóżeczko"
+  },
+  "pillow": {
+   "en": "pillow",
+   "pl": "poduszka"
+  },
+  "car": {
+   "en": "car",
+   "pl": "autko"
+  },
+  "boat": {
+   "en": "boat",
+   "pl": "łódka"
+  },
+  "airplane": {
+   "en": "aeroplane",
+   "pl": "samolot"
+  },
+  "train": {
+   "en": "train",
+   "pl": "pociąg"
+  },
+  "bicycle": {
+   "en": "bike",
+   "pl": "rowerek"
+  },
+  "flower": {
+   "en": "flower",
+   "pl": "kwiatek"
+  },
+  "house": {
+   "en": "house",
+   "pl": "domek"
+  },
+  "key": {
+   "en": "key",
+   "pl": "kluczyk"
+  },
+  "drum": {
+   "en": "drum",
+   "pl": "bębenek"
+  },
+  "balloon": {
+   "en": "balloon",
+   "pl": "balonik"
+  },
+  "book": {
+   "en": "book",
+   "pl": "książeczka"
+  },
+  "crayon": {
+   "en": "crayon",
+   "pl": "kredka"
+  },
+  "sock": {
+   "en": "sock",
+   "pl": "skarpetka"
+  },
+  "shoe": {
+   "en": "shoe",
+   "pl": "bucik"
+  },
+  "teddy": {
+   "en": "teddy bear",
+   "pl": "pluszowy miś"
+  },
+  "clock": {
+   "en": "clock",
+   "pl": "zegar"
+  },
+  "lamp": {
+   "en": "lamp",
+   "pl": "lampka"
+  },
+  "tomato": {
+   "en": "tomato",
+   "pl": "pomidorek"
+  },
+  "pumpkin": {
+   "en": "pumpkin",
+   "pl": "dynia"
+  },
+  "heart_toy": {
+   "en": "heart",
+   "pl": "serduszko"
+  },
+  "gift": {
+   "en": "present",
+   "pl": "prezent"
+  },
+  "block": {
+   "en": "block",
+   "pl": "klocek"
+  },
+  "party_hat": {
+   "en": "party hat",
+   "pl": "urodzinowa czapeczka"
+  },
+  "crow": {
+   "en": "crow",
+   "pl": "wrona"
+  },
+  "hay": {
+   "en": "hay",
+   "pl": "siano"
+  },
+  "bird": {
+   "en": "bird",
+   "pl": "ptaszek"
+  },
+  "kite": {
+   "en": "kite",
+   "pl": "latawiec"
+  },
+  "rainbow": {
+   "en": "rainbow",
+   "pl": "tęcza"
+  },
+  "sandwich": {
+   "en": "sandwich",
+   "pl": "kanapka"
+  },
+  "cake": {
+   "en": "cake",
+   "pl": "torcik"
+  },
+  "bucket": {
+   "en": "bucket",
+   "pl": "wiaderko"
+  },
+  "shovel": {
+   "en": "spade",
+   "pl": "łopatka"
+  },
+  "mushroom": {
+   "en": "mushroom",
+   "pl": "grzybek"
+  },
+  "cherry": {
+   "en": "cherry",
+   "pl": "wisienka"
+  },
+  "plum": {
+   "en": "plum",
+   "pl": "śliwka"
+  },
+  "peas": {
+   "en": "peas",
+   "pl": "groszek"
+  },
+  "fox": {
+   "en": "fox",
+   "pl": "lisek"
+  },
+  "hedgehog": {
+   "en": "hedgehog",
+   "pl": "jeżyk"
+  },
+  "octopus": {
+   "en": "octopus",
+   "pl": "ośmiornica"
+  },
+  "dinosaur": {
+   "en": "dinosaur",
+   "pl": "dinozaur"
+  }
+ },
+ "groups": [
+  "animal",
+  "food",
+  "clothes",
+  "vehicle",
+  "toy"
+ ],
+ "places": [
+  "kitchen",
+  "bedroom",
+  "garden",
+  "farm",
+  "sky",
+  "water"
+ ],
+ "privacy": {
+  "title": "Privacy Policy — Pasujki",
+  "sections": [
+   {
+    "body": "Last updated: {updated}"
+   },
+   {
+    "body": "Pasujki is a matching game for young children, made by {developer} (\"we\"). This policy explains how the app handles information. Short version: Pasujki does not collect, store on our servers, or share any personal data. It works completely offline."
+   },
+   {
+    "heading": "What we collect",
+    "body": "Nothing. Pasujki has no accounts, no sign-in, no advertising, no analytics, no tracking, no crash reporting and no third-party SDKs that collect data. The app makes no internet connections, and we never receive any information about you, your child or your device."
+   },
+   {
+    "heading": "What stays on the device",
+    "body": "To remember game progress (completed levels and stickers) and settings (music and sound on/off), the app saves a small amount of data only on your device. We can't access it. It is deleted when you delete the app. If you use your device's own backup (for example iCloud or Google backup), that copy is managed by Apple or Google under your account and their privacy policies."
+   },
+   {
+    "heading": "Permissions",
+    "body": "Pasujki doesn't ask for access to your camera, microphone, photos, contacts or location, and doesn't send notifications."
+   },
+   {
+    "heading": "Links for grown-ups",
+    "body": "The grown-ups' area, behind the parental gate, has two links that open outside the app: one to rate Pasujki in the App Store or Google Play, and one to a feedback page on pastelki.club (our website), which opens in your web browser. The link tells that page the app version, build number, platform, language and, if you answered it, whether you like Pasujki, so we know which version you mean. The app itself sends nothing; whatever you choose to write on that page is covered by the pastelki.club privacy policy, and ratings by Apple's or Google's policies. Once, on a later visit to the grown-ups' area, the app may ask “Do you like Pasujki?”; your answer stays on the device unless you then open the feedback page. To ask only once, the app counts on the device how often the grown-ups' area has been opened. The same area also has two plain links, to our YouTube channel and to pastelki.club, that open in your web browser; the pastelki.club link only says that it was opened from Pasujki."
+   },
+   {
+    "heading": "Children",
+    "body": "Pasujki is designed for children aged 2–5. Because it collects no personal information, it doesn't need, and doesn't ask for, a child's or parent's personal details. Settings, this policy and anything that leads outside the game are behind a parental gate. We follow the requirements of the Children's Online Privacy Protection Act (COPPA), the GDPR (including Article 8) and the UK Age Appropriate Design Code."
+   },
+   {
+    "heading": "Third parties",
+    "body": "We don't share data with anyone, because we don't have any. The app is downloaded through the App Store or Google Play. Apple and Google handle download and payment information under their own privacy policies."
+   },
+   {
+    "heading": "Your rights and deletion",
+    "body": "As we hold no data about you, there is nothing to access, correct or delete on our side. To remove the progress stored on your device, delete the app."
+   },
+   {
+    "heading": "Changes",
+    "body": "If the app ever changes how it handles information, we'll update this page and the date above before releasing that version."
+   },
+   {
+    "heading": "Contact",
+    "body": "{developer}: questions and requests at github.com/{developer}/pasujki-site/issues."
+   }
+  ]
+ },
+ "guide": {
+  "title": "How to play",
+  "intro": "Pasujki is a calm matching game for children aged 2–5. A picture, a colour, a pattern or a shape appears in the middle of the screen. The child drags it to the corner it matches, or simply taps that corner. There is no timer, no penalty and no rush.",
+  "basics": [
+   {
+    "title": "Drag or tap",
+    "body": "The youngest children can just tap a corner. Anywhere inside the corner counts, so there is no need to aim."
+   },
+   {
+    "title": "When it goes wrong",
+    "body": "Nothing bad happens: the picture drifts gently back to the middle. After the second miss the right corner glows softly. Please do not correct, just encourage: \"Let us try again\"."
+   },
+   {
+    "title": "Play together",
+    "body": "Say out loud what you see (\"It is red!\") and let the child point to the corner. Short sessions are plenty. Each level ends with a quiet \"well done\" and a sticker."
+   }
+  ],
+  "worldsTitle": "The worlds",
+  "worlds": [
+   {
+    "what": "A picture sits in the middle and different things are in the corners. The child finds the identical one. At first only 2 corners are active, later 3 and 4. This is the easiest world, from age 2.",
+    "tip": "Point and ask: \"Where is the other kitten?\""
+   },
+   {
+    "what": "A colour appears in the middle and the child picks the corner with something of that colour, for example red goes with a red strawberry.",
+    "tip": "Name the colours out loud. Red and pink often get mixed up, which is perfectly normal."
+   },
+   {
+    "what": "A shape (circle, square, star, heart) is in the middle and it matches the thing with that shape.",
+    "tip": "Look for shapes at home: a plate is a circle, a window is a square."
+   },
+   {
+    "what": "A dark silhouette (a shadow) is in the middle and the child looks for the picture it belongs to.",
+    "tip": "Ask: \"Whose shadow is it?\" It trains attention and imagination."
+   },
+   {
+    "what": "A pattern (stripes, dots, checks, scales) is in the middle and it matches the animal or thing that has it, for example stripes go with the zebra.",
+    "tip": "After a level, look for patterns around the room: clothes, the rug."
+   },
+   {
+    "what": "We match things that belong together: mummy and baby, who eats what, who lives where.",
+    "tip": "Ask questions: \"Who likes honey?\", \"Where does the bee live?\" Tell why."
+   },
+   {
+    "what": "Weather picks the things it needs (sun and sunglasses, rain and umbrella, snow and scarf). Pairs are things that usually go together, such as a sock and a shoe, or a spoon and a cup. This world is for older children, 4–5.",
+    "tip": "Look out of the window: \"What is the weather today? What shall we take for a walk?\""
+   },
+   {
+    "what": "The middle shows a thing and the child looks in the corners for something bigger or smaller than it, for example a calf is bigger than a mouse and a ladybird is smaller than a horse. The difference is always easy to see. It starts at age 3, with trickier levels for older children.",
+    "tip": "Compare things during the day: \"Which is bigger, the chair or the table?\" Show it with your hands: big and small."
+   },
+   {
+    "what": "The middle shows a thing and the child finds another one from the same group in the corners: another animal, fruit, piece of clothing, vehicle or toy. A dog goes with the cat, a pear goes with the apple.",
+    "tip": "Sort things at home together: \"Where is another piece of clothing? And one more toy?\" Say the group names out loud."
+   },
+   {
+    "what": "The middle shows a thing and the child looks for something found in the same place: the kitchen, the bedroom, the garden, the farm, the sky or the water. Bread goes with the cup, a cloud goes with the sun.",
+    "tip": "Talk about where things are at home: \"What is in the kitchen? And what do we have in the garden?\""
+   },
+   {
+    "what": "This is our make-believe land: nothing really fits, so there are no wrong answers. Every choice the child makes is celebrated. The questions are play for the imagination: \"Who likes purple?\", \"What would a dinosaur eat?\", \"Who gets the present?\"",
+    "tip": "It is an invitation to talk. Ask \"Why does the cow like blue?\" and listen. Do not correct: every answer is a good one."
+   }
+  ],
+  "tipLabel": "For grown-ups"
+ }
+}

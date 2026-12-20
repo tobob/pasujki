@@ -20,14 +20,32 @@ import { guide as guideIt } from './guides/it';
 import { guide as guideNl } from './guides/nl';
 import { guide as guidePl } from './guides/pl';
 import { guide as guidePt } from './guides/pt';
+import sv from './locales/sv';
+import tr from './locales/tr';
+import ja from './locales/ja';
+import zh from './locales/zh';
+import uk from './locales/uk';
+import cs from './locales/cs';
+import sk from './locales/sk';
+import ro from './locales/ro';
+import hu from './locales/hu';
+import { guide as guideSv } from './guides/sv';
+import { guide as guideTr } from './guides/tr';
+import { guide as guideJa } from './guides/ja';
+import { guide as guideZh } from './guides/zh';
+import { guide as guideUk } from './guides/uk';
+import { guide as guideCs } from './guides/cs';
+import { guide as guideSk } from './guides/sk';
+import { guide as guideRo } from './guides/ro';
+import { guide as guideHu } from './guides/hu';
 import { LANGS, type Guide, type HintPack, type Lang, type Locale } from './types';
 
 export { LANGS, type Lang, type Locale };
 
-export const LOCALES: Record<Lang, Locale> = { pl, en, de, fr, it, es, pt, nl };
+export const LOCALES: Record<Lang, Locale> = { pl, en, de, fr, it, es, pt, nl, sv, tr, ja, zh, uk, cs, sk, ro, hu };
 
 /** The "How to play" guide of every language (src/i18n/guides). */
-export const GUIDES: Record<Lang, Guide> = { pl: guidePl, en: guideEn, de: guideDe, fr: guideFr, it: guideIt, es: guideEs, pt: guidePt, nl: guideNl };
+export const GUIDES: Record<Lang, Guide> = { pl: guidePl, en: guideEn, de: guideDe, fr: guideFr, it: guideIt, es: guideEs, pt: guidePt, nl: guideNl, sv: guideSv, tr: guideTr, ja: guideJa, zh: guideZh, uk: guideUk, cs: guideCs, sk: guideSk, ro: guideRo, hu: guideHu };
 
 export const isLang = (x: string | null | undefined): x is Lang => !!x && (LANGS as readonly string[]).includes(x);
 
