@@ -71,3 +71,4 @@ Spokojna gra w dopasowywanie dla dzieci 2–4 lat. Ekran podzielony na 4 ćwiart
 - 2026-12-20 13:12 — metadata:push 1.0.8 (bez apple.review)
 - 2026-12-20 13:20 — 1.0.8 (14) wysłane do App Review przez Chrome (ASC), status Waiting for Review; wydanie automatyczne po akceptacji.
 - 2026-12-20 — poziomy x2 (68 → 136), 3 nowe światy (Duże i małe, Do jednej gromadki, Gdzie to jest?: reguły bigger/smaller/kind/place), opisy w ? i tłumaczenia 8 języków, test bezpieczeństwa aktualizacji (scripts/levels-snapshot.json: wydane poziomy nie mogą się zmienić), jeszcze nie wydane
+- 2026-12-20 - TODO PO AKCEPTACJI 1.0.8 (Bob): wgrać w App Store Connect nowe screenshoty (iPhone 6.9"/6.1", iPhone Duo, iPad 13") i zrzuty dla recenzenta (app review) zrobione na najnowszej wersji (1.0.9, 11 światów); zestawy: `node tools/store-shots/compose.mjs pasujki --store ios`, surowe klatki w `store/screenshots/`. W 1.0.9 też Google Play (telefon/tablet 7"/10") i nowe języki (17) w metadanych.
