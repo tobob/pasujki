@@ -7,7 +7,7 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 ## [Unreleased]
 
 ### Added
-- Twice as many levels: 136 in 11 worlds. Every world got more levels, and there are three new worlds: Big and small (what is bigger or smaller), Same group (animals, food, clothes, vehicles, toys) and Where is it? (kitchen, bedroom, garden, farm, sky, water). The ? guide and all 8 languages cover them.
+- Twice as many levels: 136 in 11 worlds. Every world got more levels, and there are three new worlds: Big and small (what is bigger or smaller), Same group (animals, food, clothes, vehicles, toys) and Where is it? (kitchen, bedroom, garden, farm, sky, water). The ? guide and all 17 languages cover them.
 - Nine more languages: Swedish, Turkish, Japanese, Chinese, Ukrainian, Czech, Slovak, Romanian and Hungarian.
 
 ### Fixed
