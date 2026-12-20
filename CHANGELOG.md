@@ -9,6 +9,9 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 ### Added
 - Twice as many levels: 136 in 11 worlds. Every world got more levels, and there are three new worlds: Big and small (what is bigger or smaller), Same group (animals, food, clothes, vehicles, toys) and Where is it? (kitchen, bedroom, garden, farm, sky, water). The ? guide and all 8 languages cover them.
 
+### Fixed
+- Fixed a crash at launch on some devices (the tilt effect of the welcome screen is gone).
+
 ## [1.0.8] - 2026-12-20
 
 ### Added
