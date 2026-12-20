@@ -109,3 +109,9 @@ export type ReviewState = {
 
 const REVIEW_KEY = 'pasujki.review.v1';
 export const reviewStore = createStore<ReviewState>(REVIEW_KEY, { visits: 0, asks: 0, answered: false, snoozedUntil: 0 });
+
+// DEV only (never in a release bundle): launch arguments of the e2e runner, before anything reads the stores
+if (__DEV__) {
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  (require('./dev-args') as typeof import('./dev-args')).applyDevArgs({ settings: SETTINGS_KEY, progress: PROGRESS_KEY, review: REVIEW_KEY });
+}

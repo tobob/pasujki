@@ -10,6 +10,7 @@ import { Screen } from '@/components/screen';
 import { TopBar } from '@/components/top-bar';
 import { RADIUS, TONE } from '@/constants/ui';
 import { appPageUrl, feedbackUrl, markReviewAnswered, openExternal, openWriteReview, rateAfterYes, recordGrownUpsVisit, siteUrl, snoozeReview, STORE_NAME, STORE_PAGE_URL, YOUTUBE_URL } from '@/feedback/review';
+import { usePressable, useReport } from '@/e2e/hooks';
 import { devGate, devSite } from '@/game/engine/dev';
 import { useMusic } from '@/hooks/use-music';
 import { LANGS, languageName, setLanguage, useI18n } from '@/i18n';
@@ -18,14 +19,31 @@ import { resetProgress, updateSettings, useSettings } from '@/storage/store';
 
 function Row({ label, detail, k }: { label: string; detail?: string; k: 'music' | 'sounds' | 'showHints' | 'unlockAll' }) {
   const settings = useSettings();
+  usePressable(`setting-${k}`, () => updateSettings({ [k]: !settings[k] }));
   return (
     <View style={styles.row}>
       <View style={styles.rowText}>
         <AppText style={styles.rowLabel}>{label}</AppText>
         {detail ? <AppText style={styles.rowDetail}>{detail}</AppText> : null}
       </View>
-      <Switch value={settings[k]} onValueChange={(v) => updateSettings({ [k]: v })} trackColor={{ true: TONE.play }} />
+      <Switch testID={`setting-${k}`} value={settings[k]} onValueChange={(v) => updateSettings({ [k]: v })} trackColor={{ true: TONE.play }} />
     </View>
+  );
+}
+
+/** one language of the picker */
+function LangChip({ code, on }: { code: (typeof LANGS)[number]; on: boolean }) {
+  usePressable(`lang-${code}`, () => setLanguage(code));
+  return (
+    <Pressable
+      testID={`lang-${code}`}
+      accessibilityRole="button"
+      accessibilityState={{ selected: on }}
+      onPress={() => setLanguage(code)}
+      style={[styles.lang, on && styles.langOn]}
+    >
+      <AppText style={[styles.langText, on && styles.langTextOn]}>{languageName(code)}</AppText>
+    </Pressable>
   );
 }
 
@@ -33,6 +51,7 @@ export default function Parents() {
   const { lang, t } = useI18n(); // redraws every text when the grown-ups pick another language
   useMusic(null);
   const [passed, setPassed] = useState(devGate() === 'open');
+  useReport('parents', { passed, lang });
   const [card, setCard] = useState<'like' | 'notReally' | null>(null);
   /** a web page waiting for the grown-up's Open in the browser notice */
   const [leave, setLeave] = useState<string | null>(() => {
@@ -111,15 +130,7 @@ export default function Parents() {
               <AppText style={styles.h2}>{t.languageTitle}</AppText>
               <View style={styles.langs}>
                 {LANGS.map((code) => (
-                  <Pressable
-                    key={code}
-                    accessibilityRole="button"
-                    accessibilityState={{ selected: code === lang }}
-                    onPress={() => setLanguage(code)}
-                    style={[styles.lang, code === lang && styles.langOn]}
-                  >
-                    <AppText style={[styles.langText, code === lang && styles.langTextOn]}>{languageName(code)}</AppText>
-                  </Pressable>
+                  <LangChip key={code} code={code} on={code === lang} />
                 ))}
               </View>
             </View>

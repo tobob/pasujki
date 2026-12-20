@@ -2,6 +2,7 @@ import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useMemo } from 'react';
 import { StyleSheet, View } from 'react-native';
 
+import { useReport } from '@/e2e/hooks';
 import { GameBoard } from '@/components/game-board';
 import { TONE } from '@/constants/ui';
 import { Icon } from '@/components/icons';
@@ -20,6 +21,7 @@ export default function PlayScreen() {
   // a new random pastel for every level (category change), never the same twice in a row
   // eslint-disable-next-line react-hooks/exhaustive-deps -- re-picked on purpose when the level changes
   const backdrop = useMemo(() => nextBackdropTint(), [levelId]);
+  useReport('play', { levelId: levelId ?? '', tint: backdrop });
   // Youngest levels get the calm loop; later ones the (still soft) bouncy loop.
   useMusic(level?.age === '2+' ? 'play_loop_calm' : 'play_loop_bouncy');
 
@@ -37,7 +39,7 @@ export default function PlayScreen() {
       <View style={styles.wrap}>
         <View style={styles.back}>
           {/* One tap always leaves, no confirmation (R7). */}
-          <SoftButton size={64} onPress={() => router.back()} accessibilityLabel={t.exit} color="rgba(255,255,255,0.75)">
+          <SoftButton size={64} onPress={() => router.back()} accessibilityLabel={t.exit} color="rgba(255,255,255,0.75)" testID="play-exit">
             <Icon name="home" size={30} color={TONE.muted} />
           </SoftButton>
         </View>

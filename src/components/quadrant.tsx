@@ -13,6 +13,7 @@ import Animated, {
 import { ItemArt } from '@/art';
 import { DriftingStars } from '@/components/drifting-stars';
 import { SleepingStar } from '@/components/icons';
+import { usePressable } from '@/e2e/hooks';
 import { MOTION, RADIUS, TONE } from '@/constants/ui';
 import type { Target } from '@/game/types';
 
@@ -38,6 +39,7 @@ export function Quadrant({ index, target, rect, artSize, color, celebrateKey, hi
   const bounce = useSharedValue(1);
   const glow = useSharedValue(0);
   const hintGlow = useSharedValue(0);
+  usePressable(`quad-${index}`, target ? () => onPress(index) : undefined);
 
   useEffect(() => {
     if (celebrateKey === 0) return;
@@ -83,6 +85,7 @@ export function Quadrant({ index, target, rect, artSize, color, celebrateKey, hi
 
   return (
     <Pressable
+      testID={`quad-${index}`}
       accessibilityRole={target ? 'button' : undefined}
       accessibilityLabel={target ? target.id : 'empty'}
       disabled={!target}

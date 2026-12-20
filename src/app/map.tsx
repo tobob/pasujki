@@ -6,6 +6,7 @@ import { AppText } from '@/components/app-text';
 import { Icon, StarIcon } from '@/components/icons';
 import { Screen } from '@/components/screen';
 import { TopBar } from '@/components/top-bar';
+import { useReport } from '@/e2e/hooks';
 import { RADIUS, SHADOW, TONE } from '@/constants/ui';
 import { isWorldUnlocked, worldPicture, worldStars } from '@/game/engine/progression';
 import { WORLDS } from '@/game/levels';
@@ -16,6 +17,7 @@ import { useProgress, useSettings } from '@/storage/store';
 
 export default function WorldMap() {
   useMusic('menu_loop');
+  useReport('map', { worlds: WORLDS.length });
   const progress = useProgress();
   const settings = useSettings();
   // landscape with room (rotated iPad, the unfolded iPhone Duo): the worlds in two columns

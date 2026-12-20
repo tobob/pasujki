@@ -15,6 +15,7 @@ import { AppText } from '@/components/app-text';
 import { Icon, StarIcon } from '@/components/icons';
 import { Screen } from '@/components/screen';
 import { SoftButton } from '@/components/soft-button';
+import { useReport } from '@/e2e/hooks';
 import { MOTION, SHADOW, TONE } from '@/constants/ui';
 import { currentBackdropTint } from '@/game/engine/backdrop';
 import { findLevel, nextLevelId, stickerPicture } from '@/game/engine/progression';
@@ -49,6 +50,7 @@ export default function Complete() {
   const worldDone = !nextLevel || nextLevel.world !== level?.world;
   const tint = currentBackdropTint(); // the colour of the level just played
   const reduceMotion = useReducedMotion();
+  useReport('complete', { levelId: levelId ?? '', stars: earned, tint, next: next ?? null });
 
   const sticker = useSharedValue(0);
   useEffect(() => {
@@ -89,13 +91,14 @@ export default function Complete() {
             size={84}
             onPress={() => router.replace({ pathname: '/play/[levelId]', params: { levelId: next } })}
             accessibilityLabel={t.next}
+            testID="complete-next"
           >
             <View style={styles.nudge}>
               <Icon name="next" size={40} color={TONE.muted} />
             </View>
           </SoftButton>
         )}
-        <SoftButton size={120} color={TONE.play} onPress={() => router.dismissTo('/map')} accessibilityLabel={t.map}>
+        <SoftButton size={120} color={TONE.play} onPress={() => router.dismissTo('/map')} accessibilityLabel={t.map} testID="complete-map">
           <Icon name="map" size={52} color={TONE.card} />
         </SoftButton>
       </View>

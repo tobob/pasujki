@@ -49,10 +49,13 @@
     "typecheck": "tsc --noEmit",
     "validate-levels": "npx tsx scripts/validate-levels.ts",
     "check-i18n": "npx tsx scripts/check-i18n.ts",
-    "check": "npm run lint && npm run typecheck && npm run validate-levels && npm run check-i18n && npm run check-art",
+    "check": "npm run lint && npm run typecheck && npm run validate-levels && npm run check-i18n && npm run check-art && npm run test-logic",
     "site": "npx tsx tools/site/gen-site.ts",
     "check-art": "npx tsx tools/art/check-art-style.ts",
-    "sync-art": "npx tsx tools/pastelki/sync.ts"
+    "sync-art": "npx tsx tools/pastelki/sync.ts",
+    "e2e": "node tools/e2e/run.mjs",
+    "e2e:list": "node tools/e2e/run.mjs --list",
+    "test-logic": "npx tsx scripts/test-logic.ts"
   },
   "private": true,
   "reanimated": {

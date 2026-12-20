@@ -85,7 +85,10 @@ npm run typecheck        # tsc --noEmit
 npm run validate-levels  # every round has exactly one fair answer; variety rules; age bands
 npm run check-i18n       # all 8 languages are complete
 npm run check-art        # illustration rules (docs/ART_STYLE.md)
+npm run test-logic       # backdrop, engine answers, guides, guide lock (no simulator)
 ```
+
+End-to-end suites on a simulator (not part of `check`): `npm run e2e` (`npm run e2e:list`), see [docs/E2E.md](docs/E2E.md).
 
 ## Project structure
 

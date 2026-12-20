@@ -23,6 +23,7 @@ import Animated, {
 import { scheduleOnRN } from 'react-native-worklets';
 
 import { AppText } from '@/components/app-text';
+import { useReport } from '@/e2e/hooks';
 import { hintText } from '@/i18n';
 import { PromptArt } from '@/components/prompt-art';
 import { ProgressDots } from '@/components/progress-dots';
@@ -80,6 +81,17 @@ export function GameBoard({ level, showHints, onFinished }: Props) {
 
   const round = level.rounds[roundIndex];
   const answer = round.rule !== 'free' && round.answer !== null ? round.answer : null;
+  // e2e (DEV): what the suites need to answer through the real handlers (the engine knows the answer)
+  useReport('board', {
+    level: level.id,
+    round: roundIndex,
+    rounds: level.rounds.length,
+    rule: round.rule,
+    pick: answer ?? round.targets.findIndex((x) => x !== null),
+    misses,
+    celebrating,
+    ready: !!geo,
+  });
 
   useEffect(() => {
     const pending = timers.current;

@@ -17,7 +17,7 @@ npx expo-doctor             # diagnose dependency and config issues
 npx expo install --fix      # fix incompatible package versions
 ```
 
-Run lint and typecheck before declaring any task done.
+Run lint and typecheck before declaring any task done. After a change to play, the guide, the grown-ups' area or the language, also run the simulator suites: `npm run e2e` on the "Pasujki E2E" simulator (docs/E2E.md; not part of `npm run check`).
 
 ## Navigation & Routing
 

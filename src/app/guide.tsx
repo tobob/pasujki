@@ -6,6 +6,7 @@ import { ItemArt } from '@/art';
 import { AppText } from '@/components/app-text';
 import { Screen } from '@/components/screen';
 import { TopBar } from '@/components/top-bar';
+import { useReport } from '@/e2e/hooks';
 import { RADIUS, SHADOW, TONE } from '@/constants/ui';
 import { WORLDS } from '@/game/levels';
 import type { ItemId } from '@/game/types';
@@ -20,6 +21,8 @@ const WORLD_ART: ItemId[] = ['cat', 'strawberry', 'ball', 'owl', 'zebra', 'bee',
 export default function Guide() {
   const { lang, t, GUIDE } = useI18n();
   useMusic('menu_loop');
+  // e2e: basics = the intro card + the tip cards
+  useReport('guide', { lang, title: GUIDE.title, basics: 1 + GUIDE.basics.length, worlds: WORLDS.filter((_, i) => GUIDE.worlds[i]).length });
   // Android back does nothing here: the Home button in the top bar is the only way out
   useEffect(() => {
     const sub = BackHandler.addEventListener('hardwareBackPress', () => true);
@@ -28,7 +31,7 @@ export default function Guide() {
   return (
     <View style={styles.root}>
       <Screen magic="full">
-        <TopBar onBack={() => router.back()} icon="home" backLabel={t.start} title={GUIDE.title} />
+        <TopBar onBack={() => router.back()} icon="home" backLabel={t.start} title={GUIDE.title} backTestID="guide-home" />
         <ScrollView contentContainerStyle={styles.content}>
           <View style={styles.card}>
             <AppText style={styles.p}>{GUIDE.intro}</AppText>

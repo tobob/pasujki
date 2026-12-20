@@ -9,6 +9,7 @@ import Animated, { cancelAnimation, Easing, useAnimatedStyle, useSharedValue, wi
 import { scheduleOnRN } from 'react-native-worklets';
 
 import { AppText } from '@/components/app-text';
+import { usePressable, useReport } from '@/e2e/hooks';
 import { devGate } from '@/game/engine/dev';
 import { RADIUS, SHADOW, TONE } from '@/constants/ui';
 import { numberWord, t } from '@/i18n';
@@ -35,6 +36,9 @@ export function ParentalGate({ onPass, onFail }: { onPass: () => void; onFail: (
   const [stage, setStage] = useState<'hold' | 'question'>(devGate() === 'question' ? 'question' : 'hold');
   const [question] = useState<Question>(makeQuestion);
   const hold = useSharedValue(0);
+  useReport('gate', { stage, answer: question.answer, options: question.options });
+  // e2e: the 3 s hold has its own timer (not waited for in the suites); this skips it
+  usePressable('gate-hold', stage === 'hold' ? () => setStage('question') : undefined);
 
   const startHold = () => {
     hold.set(
@@ -58,6 +62,11 @@ export function ParentalGate({ onPass, onFail }: { onPass: () => void; onFail: (
     }
     onFail();
   };
+  // e2e: the answer buttons, by position (the options are shuffled)
+  usePressable('gate-opt-0', stage === 'question' ? () => choose(question.options[0]) : undefined);
+  usePressable('gate-opt-1', stage === 'question' ? () => choose(question.options[1]) : undefined);
+  usePressable('gate-opt-2', stage === 'question' ? () => choose(question.options[2]) : undefined);
+  usePressable('gate-opt-3', stage === 'question' ? () => choose(question.options[3]) : undefined);
 
   if (stage === 'hold') {
     return (

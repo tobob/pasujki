@@ -18,6 +18,7 @@ import { AppText } from '@/components/app-text';
 import { Icon } from '@/components/icons';
 import { Screen } from '@/components/screen';
 import { SoftButton } from '@/components/soft-button';
+import { useReport } from '@/e2e/hooks';
 import { MOTION, SHADOW, TONE } from '@/constants/ui';
 import { continueLevelId } from '@/game/engine/progression';
 import type { ItemId } from '@/game/types';
@@ -64,8 +65,9 @@ function Tile({ id, tint, delay, size, still }: { id: ItemId; tint: string; dela
 }
 
 export default function Home() {
-  const { t, GUIDE } = useI18n(); // redraws (and re-labels the buttons) after the grown-ups change the language
+  const { lang, t, GUIDE } = useI18n(); // redraws (and re-labels the buttons) after the grown-ups change the language
   useMusic('menu_loop');
+  useReport('home', { lang, play: t.play, map: t.map, guide: GUIDE.title, parents: t.parents });
   const progress = useProgress();
   const settings = useSettings();
   const reduceMotion = useReducedMotion();
@@ -96,7 +98,7 @@ export default function Home() {
 
   // the map of worlds: a pill with its name so it never looks like a stray icon
   const mapButton = (
-    <SoftButton size={60} width={land ? 60 : 210} onPress={() => router.push('/map')} accessibilityLabel={t.map} color={GLASS}>
+    <SoftButton size={60} width={land ? 60 : 210} onPress={() => router.push('/map')} accessibilityLabel={t.map} color={GLASS} testID="home-map">
       <Icon name="map" size={28} color={GLYPH} />
       {land ? null : <AppText style={styles.mapLabel}>{t.map}</AppText>}
     </SoftButton>
@@ -107,10 +109,10 @@ export default function Home() {
       <Screen style={styles.screen} magic="full">
         <View style={styles.corner}>
           {/* "How to play" (?) next to the grown-ups' area: what each world is about, for parents and children */}
-          <SoftButton size={48} onPress={() => router.push('/guide')} accessibilityLabel={GUIDE.title} color={GLASS}>
+          <SoftButton size={48} onPress={() => router.push('/guide')} accessibilityLabel={GUIDE.title} color={GLASS} testID="home-guide">
             <Icon name="help" size={26} color={GLYPH} />
           </SoftButton>
-          <SoftButton size={48} onPress={() => router.push('/parents')} accessibilityLabel={t.parents} color={GLASS}>
+          <SoftButton size={48} onPress={() => router.push('/parents')} accessibilityLabel={t.parents} color={GLASS} testID="home-parents">
             <Icon name="parents" size={26} color={GLYPH} />
           </SoftButton>
         </View>
@@ -134,7 +136,7 @@ export default function Home() {
             </View>
             <View pointerEvents="box-none" style={styles.playWrap}>
               <Animated.View style={breathStyle}>
-                <SoftButton size={playSize} color={TONE.playDark} onPress={play} accessibilityLabel={t.play}>
+                <SoftButton size={playSize} color={TONE.playDark} onPress={play} accessibilityLabel={t.play} testID="home-play">
                   <View style={styles.playNudge}>
                     <Icon name="play" size={playSize / 2} color={TONE.card} />
                   </View>
