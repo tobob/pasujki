@@ -11,12 +11,21 @@
  * sounds, max one SFX per 150 ms. Missing sounds are simply silence.
  */
 import { createAudioPlayer, setAudioModeAsync, type AudioPlayer } from 'expo-audio';
+import * as Device from 'expo-device';
 import * as Haptics from 'expo-haptics';
 import { AppState, type AppStateStatus } from 'react-native';
 
 import { MUSIC, SFX, VOLUME } from '@/audio';
 import type { MusicId, SfxId } from '@/game/types';
 import { settingsStore } from '@/storage/store';
+
+/**
+ * Simulators and emulators play silently (studio rule, Bob 2026-12-20): the agents' test runs would come out of his
+ * Mac's speakers. Everything still runs, only the output volume is 0. Real devices and store builds are untouched.
+ * `EXPO_PUBLIC_SIM_SOUND=1` turns the sound back on for a listening check.
+ */
+const SILENT = !Device.isDevice && process.env.EXPO_PUBLIC_SIM_SOUND !== '1';
+const out = (v: number) => (SILENT ? 0 : v);
 
 const FADE_IN_MS = 2000;
 const FADE_OUT_MS = 800;
@@ -61,7 +70,7 @@ function fadeTrack(track: Track, to: number, ms: number, done?: () => void) {
   track.fade = setInterval(() => {
     i += 1;
     safe(() => {
-      track.player.volume = from + ((to - from) * i) / steps;
+      track.player.volume = out(from + ((to - from) * i) / steps);
     });
     if (i >= steps) {
       clearInterval(track.fade);
@@ -171,7 +180,7 @@ export function playSfx(id: SfxId) {
     let player = sfxPlayers.get(id);
     if (!player) {
       player = createAudioPlayer(source);
-      player.volume = VOLUME.sfx;
+      player.volume = out(VOLUME.sfx);
       sfxPlayers.set(id, player);
     }
     const p = player;
