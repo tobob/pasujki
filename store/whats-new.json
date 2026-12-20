@@ -1,19 +1,6 @@
 {
   "_doc": "Store \"What's New\" per store locale (keys = apple.info locales in store.config.json). Edit 'unreleased'; studio build/release moves it to versions[x.y.z] and into store.config.json releaseNotes. Short, friendly, for parents; max 500 characters (Google Play), 4000 (Apple).",
-  "unreleased": {
-    "pl": "Dwa razy więcej poziomów: razem 136. Trzy nowe światy: Duże i małe, Do jednej gromadki oraz Gdzie to jest? To spokojny sposób na ćwiczenie porównywania, grupowania i zauważania, co gdzie leży.",
-    "en-US": "Twice as many levels: 136 in all. Three new worlds: Big and small, Same group, and Where is it? A calm way to practise comparing, sorting and noticing where things belong.",
-    "en-GB": "Twice as many levels: 136 in all. Three new worlds: Big and small, Same group, and Where is it? A calm way to practise comparing, sorting and noticing where things belong.",
-    "de-DE": "Doppelt so viele Ebenen: jetzt 136. Drei neue Welten: Groß und klein, Zur selben Gruppe und Wo ist es? Eine ruhige Art, Vergleichen, Sortieren und das Zuordnen von Orten zu üben.",
-    "fr-FR": "Deux fois plus de niveaux : 136 au total. Trois nouveaux mondes : Grand et petit, Même groupe et Où est-ce ? Une façon calme de s'exercer à comparer, à trier et à repérer où se trouvent les choses.",
-    "fr-CA": "Deux fois plus de niveaux : 136 au total. Trois nouveaux mondes : Grand et petit, Même groupe et Où est-ce ? Une façon calme de s'exercer à comparer, à trier et à repérer où se trouvent les choses.",
-    "it": "Il doppio dei livelli: ora sono 136. Tre nuovi mondi: Grandi e piccoli, Nello stesso gruppo e Dove si trova? Un modo tranquillo per esercitarsi a confrontare, raggruppare e capire dove stanno le cose.",
-    "es-ES": "El doble de niveles: ahora son 136. Tres mundos nuevos: Grande y pequeño, Mismo grupo y ¿Dónde está? Una forma tranquila de practicar cómo comparar, agrupar y saber dónde está cada cosa.",
-    "es-MX": "El doble de niveles: ahora son 136. Tres mundos nuevos: Grande y pequeño, Mismo grupo y ¿Dónde está? Una forma tranquila de practicar cómo comparar, agrupar y saber dónde está cada cosa.",
-    "pt-BR": "O dobro de níveis: agora são 136. Três mundos novos: Grande e pequeno, No mesmo grupo e Onde está? Uma forma tranquila de praticar comparar, agrupar e perceber onde fica cada coisa.",
-    "pt-PT": "O dobro de níveis: agora são 136. Três mundos novos: Grande e pequeno, No mesmo grupo e Onde está? Uma forma tranquila de praticar comparar, agrupar e perceber onde fica cada coisa.",
-    "nl-NL": "Twee keer zoveel niveaus: nu 136. Drie nieuwe werelden: Groot en klein, In dezelfde groep en Waar is het? Een rustige manier om te oefenen met vergelijken, groeperen en weten waar dingen thuishoren."
-  },
+  "unreleased": {},
   "versions": {
     "1.0.2": {
       "pl": "- Poprawa obrazków",
@@ -112,6 +99,20 @@
       "pt-BR": "Uma nova tela de boas-vindas com um fundo suave e mágico que acompanha gentilmente a inclinação do celular. Um botão ? agora explica como brincar e o que cada mundo oferece, para adultos e crianças. O aplicativo também segue o idioma do seu dispositivo, e você pode alterá-lo na área dos adultos.",
       "pt-PT": "Uma nova tela de boas-vindas com um fundo suave e mágico que acompanha gentilmente a inclinação do telemóvel. Um botão ? explica agora como jogar e o que cada mundo representa, tanto para adultos como para crianças. A aplicação também adapta a língua ao seu dispositivo, e pode alterá-la na área dos adultos.",
       "nl-NL": "Een gloednieuw welkomstscherm met een zachte, magische achtergrond die rustig meebeweegt met de kanteling van de telefoon. Een ? knop legt nu uit hoe je speelt en waar elke wereld over gaat, voor zowel volwassenen als kinderen. De app volgt ook de taal van je apparaat, en je kunt deze aanpassen in het gedeelte voor volwassenen."
+    },
+    "1.0.9": {
+      "pl": "Dwa razy więcej poziomów: razem 136. Trzy nowe światy: Duże i małe, Do jednej gromadki oraz Gdzie to jest? To spokojny sposób na ćwiczenie porównywania, grupowania i zauważania, co gdzie leży.",
+      "en-US": "Twice as many levels: 136 in all. Three new worlds: Big and small, Same group, and Where is it? A calm way to practise comparing, sorting and noticing where things belong.",
+      "en-GB": "Twice as many levels: 136 in all. Three new worlds: Big and small, Same group, and Where is it? A calm way to practise comparing, sorting and noticing where things belong.",
+      "de-DE": "Doppelt so viele Ebenen: jetzt 136. Drei neue Welten: Groß und klein, Zur selben Gruppe und Wo ist es? Eine ruhige Art, Vergleichen, Sortieren und das Zuordnen von Orten zu üben.",
+      "fr-FR": "Deux fois plus de niveaux : 136 au total. Trois nouveaux mondes : Grand et petit, Même groupe et Où est-ce ? Une façon calme de s'exercer à comparer, à trier et à repérer où se trouvent les choses.",
+      "fr-CA": "Deux fois plus de niveaux : 136 au total. Trois nouveaux mondes : Grand et petit, Même groupe et Où est-ce ? Une façon calme de s'exercer à comparer, à trier et à repérer où se trouvent les choses.",
+      "it": "Il doppio dei livelli: ora sono 136. Tre nuovi mondi: Grandi e piccoli, Nello stesso gruppo e Dove si trova? Un modo tranquillo per esercitarsi a confrontare, raggruppare e capire dove stanno le cose.",
+      "es-ES": "El doble de niveles: ahora son 136. Tres mundos nuevos: Grande y pequeño, Mismo grupo y ¿Dónde está? Una forma tranquila de practicar cómo comparar, agrupar y saber dónde está cada cosa.",
+      "es-MX": "El doble de niveles: ahora son 136. Tres mundos nuevos: Grande y pequeño, Mismo grupo y ¿Dónde está? Una forma tranquila de practicar cómo comparar, agrupar y saber dónde está cada cosa.",
+      "pt-BR": "O dobro de níveis: agora são 136. Três mundos novos: Grande e pequeno, No mesmo grupo e Onde está? Uma forma tranquila de praticar comparar, agrupar e perceber onde fica cada coisa.",
+      "pt-PT": "O dobro de níveis: agora são 136. Três mundos novos: Grande e pequeno, No mesmo grupo e Onde está? Uma forma tranquila de praticar comparar, agrupar e perceber onde fica cada coisa.",
+      "nl-NL": "Twee keer zoveel niveaus: nu 136. Drie nieuwe werelden: Groot en klein, In dezelfde groep en Waar is het? Een rustige manier om te oefenen met vergelijken, groeperen en weten waar dingen thuishoren."
     }
   }
 }
