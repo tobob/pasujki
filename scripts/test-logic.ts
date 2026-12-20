@@ -105,4 +105,17 @@ if (failed) {
   console.error(`${failed} check(s) failed`);
   process.exit(1);
 }
+// 1.0.8 crashed at launch on real devices (a Reanimated gravity-sensor frame worklet threw; the simulator has no sensor, so
+// every simulator test passed). No sensor / per-frame worklet code may ship in the app source.
+{
+  const { readdirSync, statSync } = require('node:fs') as typeof import('node:fs');
+  const walk = (d: string): string[] => readdirSync(d).flatMap((n) => (statSync(join(d, n)).isDirectory() ? walk(join(d, n)) : [join(d, n)]));
+  for (const f of walk(join(root, 'src')).filter((f) => /\.(tsx?|jsx?)$/.test(f))) {
+    const code = readFileSync(f, 'utf8');
+    if (/useAnimatedSensor|useFrameCallback|expo-sensors|DeviceMotion|Accelerometer|Gyroscope/.test(code) && !f.endsWith('test-logic.ts')) {
+      throw new Error(`${f}: sensors / per-frame worklets are banned (1.0.8 launch crash on real devices)`);
+    }
+  }
+}
+
 console.log(`test-logic ok: backdrop, ${WORLDS.flatMap((w) => w.levels).length} levels, ${LANGS.length} guides, guide lock`);

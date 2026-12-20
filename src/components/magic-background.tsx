@@ -2,11 +2,8 @@ import { useEffect, useState } from 'react';
 import { AppState, StyleSheet, useWindowDimensions, View } from 'react-native';
 import Animated, {
   Easing,
-  SensorType,
   cancelAnimation,
-  useAnimatedSensor,
   useAnimatedStyle,
-  useFrameCallback,
   useReducedMotion,
   useSharedValue,
   withDelay,
@@ -18,14 +15,13 @@ import Animated, {
 
 /**
  * The welcome screen's soft, slightly magic backdrop (Bob 2026-12-20): a pastel gradient sky, large blurry colour
- * clouds and a few quietly twinkling sparkles. With the phone's gravity sensor (Reanimated's `useAnimatedSensor`,
- * no extra native module, same trick as Dobranoc) the layers slide against the tilt at different depths.
+ * clouds and a few quietly twinkling sparkles.
+ * (1.0.8 followed the phone's tilt with Reanimated's gravity sensor; its frame worklet threw on real devices and
+ * crashed the app at launch, so there is NO sensor any more: scripts/test-logic.ts fails if one comes back.)
  *
  * Calm rules (docs/DESIGN.md): nothing faster than ≈ 3 s per cycle, opacity ≤ 0.8, never strobing. With iOS /
- * Android Reduce Motion the picture stays still (gradient + clouds + sparkles at rest, no sensor) and while the app
- * is in the background the sensor is off.
+ * Android Reduce Motion the picture stays still (gradient + clouds + sparkles at rest, no motion).
  *
- * DEV: nothing special; the simulator has no accelerometer, so the tilt stays at 0 there.
  */
 
 type Tilt = { x: number; y: number };
@@ -173,39 +169,6 @@ function useAppActive() {
   return active;
 }
 
-/** mounted only while tilt is on: gravity → a smoothed −1…1 tilt against a slowly re-centring rest pose */
-function TiltSensor({ tilt }: { tilt: SharedValue<Tilt> }) {
-  const sensor = useAnimatedSensor(SensorType.GRAVITY, { interval: 33 });
-  const f = useSharedValue({ fx: 0, fy: 0, bx: 0, by: 0, init: 0 });
-  useFrameCallback((fr) => {
-    const g = sensor.sensor.get();
-    const m = Math.hypot(g.x, g.y, g.z);
-    if (m < 0.01) return;
-    const gx = g.x / m;
-    const gy = Math.atan2(g.y, g.z);
-    const dt = Math.min(0.1, (fr.timeSincePreviousFrame ?? 16) / 1000);
-    const s = { ...f.get() };
-    if (!s.init) {
-      s.fx = s.bx = gx;
-      s.fy = s.by = gy;
-      s.init = 1;
-    }
-    let dy = gy;
-    while (dy - s.fy > Math.PI) dy -= 2 * Math.PI;
-    while (dy - s.fy < -Math.PI) dy += 2 * Math.PI;
-    const a = 1 - Math.exp(-dt / 0.6);
-    const b = 1 - Math.exp(-dt / 10);
-    s.fx += (gx - s.fx) * a;
-    s.fy += (dy - s.fy) * a;
-    s.bx += (s.fx - s.bx) * b;
-    s.by += (s.fy - s.by) * b;
-    const soft = (v: number) => v / Math.sqrt(1 + v * v);
-    tilt.set({ x: soft((s.fx - s.bx) / 0.09), y: soft((s.fy - s.by) / 0.09) });
-    f.set(s);
-  });
-  return null;
-}
-
 function Cloud({ cfg, W, H, tilt }: { cfg: (typeof CLOUDS)[number]; W: number; H: number; tilt: SharedValue<Tilt> }) {
   const size = Math.max(W, H) * cfg.r;
   const style = useAnimatedStyle(() => ({
@@ -298,7 +261,6 @@ export function MagicBackground({ tint, calm = false }: { tint?: string; calm?: 
           <Sparkle key={i} cfg={sp} W={W} H={H} tilt={tilt} still={reduced} />
         ))}
       </View>
-      {on ? <TiltSensor tilt={tilt} /> : null}
     </View>
   );
 }
