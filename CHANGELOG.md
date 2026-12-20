@@ -8,6 +8,7 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ### Added
 - A new, magical welcome screen with a softly moving background (it follows the tilt of the phone), and a ? button with a short guide to how to play and what each world is about, for grown-ups and children.
+- The language follows the device at the first launch and can be changed in the grown-ups' area.
 
 ## [1.0.7] - 2026-12-19
 
