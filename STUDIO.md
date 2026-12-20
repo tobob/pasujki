@@ -69,3 +69,4 @@ Spokojna gra w dopasowywanie dla dzieci 2–4 lat. Ekran podzielony na 4 ćwiart
 - 2026-12-20 12:23 — wersja 1.0.7 → 1.0.8 (każdy upload do sklepu = nowa wersja): A brand new welcome screen with a soft, magical background that gently follows the tilt of the phone. A ? button now explains how to play and what each world is about, for grown-ups and children. The app also follows your device language, and you can change it in the grown-ups' area.
 - 2026-12-20 13:03 — 1.0.8: EAS bez limitu buildów, więc build lokalny (iOS .ipa przez eas submit do ASC, Android .aab na Google Play alpha). Nowy ekran startowy z magicznym tłem, '?' z instrukcją, wybór języka, testy e2e. Mail z linkiem Play wysłany do Boba.
 - 2026-12-20 13:12 — metadata:push 1.0.8 (bez apple.review)
+- 2026-12-20 13:20 — 1.0.8 (14) wysłane do App Review przez Chrome (ASC), status Waiting for Review; wydanie automatyczne po akceptacji.
