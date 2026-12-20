@@ -32,7 +32,7 @@ const BASE = { pasujkiReset: '1', pasujkiLang: 'pl' };
 const SUITES = [
   { id: 'launch', title: 'launch: start screen with Play / map / ? / grown-ups, Polish labels, no console errors', launches: [{ args: { pasujkiE2E: 'launch' }, must: ['home='] }] },
   { id: 'play-flow', title: 'Play -> level 1: every round answered, well-done screen with 3 stars, back to the start', timeout: 120, launches: [{ args: { pasujkiE2E: 'play-flow' }, must: ['complete=w1-l1'] }] },
-  { id: 'guide', title: '"?" guide: 4 general cards + 11 world cards, left only with its Home button', launches: [{ args: { pasujkiE2E: 'guide' }, must: ['guide=4\\+8'] }] },
+  { id: 'guide', title: '"?" guide: 4 general cards + 11 world cards, left only with its Home button', launches: [{ args: { pasujkiE2E: 'guide' }, must: ['guide=4\\+11'] }] },
   { id: 'i18n-guide', title: 'the guide in all 8 languages (title, cards, filled texts)', timeout: 120, launches: [{ args: { pasujkiE2E: 'i18n-guide' }, must: ['guideLang=nl'] }] },
   { id: 'gate', title: "grown-ups' gate: the wrong answer leaves, the right one opens", timeout: 90, launches: [{ args: { pasujkiE2E: 'gate' }, must: ['gateAnswer=wrong', 'gateRight=open'] }] },
   { id: 'language', title: "language in the grown-ups' area: pl -> de -> pl relabels the start screen; German survives a relaunch", timeout: 120, launches: [
