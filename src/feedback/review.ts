@@ -14,7 +14,7 @@ import Constants from 'expo-constants';
 import * as StoreReview from 'expo-store-review';
 import { Linking, Platform } from 'react-native';
 
-import { LANG } from '@/i18n';
+import { getLang } from '@/i18n';
 import { reviewStore } from '@/storage/store';
 
 export const APP_STORE_ID = '6835474239';
@@ -44,7 +44,7 @@ const SITE_LANGS = ['pl', 'en', 'de', 'fr', 'it', 'es', 'pt', 'nl', 'cs', 'sk', 
 
 /** Web feedback form on pastelki.club. `liked`: answer to "Do you like Pasujki?", null = not asked. */
 export function feedbackUrl(liked: boolean | null): string {
-  const lang = SITE_LANGS.includes(LANG) ? LANG : 'en';
+  const lang = SITE_LANGS.includes(getLang()) ? getLang() : 'en';
   const params: [string, string][] = [
     ['app', 'pasujki'],
     ['version', Application.nativeApplicationVersion ?? Constants.expoConfig?.version ?? ''],
@@ -60,13 +60,13 @@ export function feedbackUrl(liked: boolean | null): string {
 /** Our YouTube channel and website (grown-ups' area only, behind the parental gate); the site link says where it came from. */
 export const YOUTUBE_URL = 'https://www.youtube.com/@pastelki-maluchy';
 export function siteUrl(): string {
-  const lang = SITE_LANGS.includes(LANG) ? LANG : 'en';
+  const lang = SITE_LANGS.includes(getLang()) ? getLang() : 'en';
   return `https://pastelki.club/${lang}/?utm_source=pasujki`;
 }
 
 /** This app's own pages on pastelki.club (support, privacy, terms), in the UI language (English if the site has none). */
 export function appPageUrl(page: 'support' | 'privacy' | 'terms'): string {
-  const lang = SITE_LANGS.includes(LANG) ? LANG : 'en';
+  const lang = SITE_LANGS.includes(getLang()) ? getLang() : 'en';
   return `https://pastelki.club/${lang}/apps/pasujki/${page}`;
 }
 

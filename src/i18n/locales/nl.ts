@@ -122,6 +122,7 @@ const nl: Locale = {
     play: 'Spelen',
     map: 'Wereldkaart',
     parents: 'Voor ouders',
+    languageTitle: 'Taal',
     start: 'Start',
     back: 'Terug',
     exit: 'Stoppen',

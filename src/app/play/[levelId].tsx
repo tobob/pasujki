@@ -1,12 +1,14 @@
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
+import { useMemo } from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { GameBoard } from '@/components/game-board';
+import { TONE } from '@/constants/ui';
 import { Icon } from '@/components/icons';
 import { Screen } from '@/components/screen';
 import { SoftButton } from '@/components/soft-button';
-import { TONE } from '@/constants/ui';
-import { findLevel, findWorld, starsFor } from '@/game/engine/progression';
+import { nextBackdropTint } from '@/game/engine/backdrop';
+import { findLevel, starsFor } from '@/game/engine/progression';
 import { useMusic } from '@/hooks/use-music';
 import { t } from '@/i18n';
 import { saveLevelResult, useSettings } from '@/storage/store';
@@ -15,11 +17,14 @@ export default function PlayScreen() {
   const { levelId } = useLocalSearchParams<{ levelId: string }>();
   const level = findLevel(levelId);
   const settings = useSettings();
+  // a new random pastel for every level (category change), never the same twice in a row
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- re-picked on purpose when the level changes
+  const backdrop = useMemo(() => nextBackdropTint(), [levelId]);
   // Youngest levels get the calm loop; later ones the (still soft) bouncy loop.
   useMusic(level?.age === '2+' ? 'play_loop_calm' : 'play_loop_bouncy');
 
   if (!level || level.rounds.length === 0) return <Redirect href="/map" />;
-  const tint = findWorld(level.world)?.tint ?? TONE.bg;
+  const tint = backdrop;
 
   const finish = (mistakes: number) => {
     const stars = starsFor(level, mistakes);
@@ -28,7 +33,7 @@ export default function PlayScreen() {
   };
 
   return (
-    <Screen tint={tint}>
+    <Screen tint={tint} magic="calm">
       <View style={styles.wrap}>
         <View style={styles.back}>
           {/* One tap always leaves, no confirmation (R7). */}

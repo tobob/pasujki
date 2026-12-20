@@ -112,6 +112,7 @@ const fr: Locale = {
     play: 'Jouer',
     map: 'Carte des mondes',
     parents: 'Espace parents',
+    languageTitle: 'Langue',
     start: 'Accueil',
     back: 'Retour',
     exit: 'Quitter',

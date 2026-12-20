@@ -1,7 +1,7 @@
 import Constants from 'expo-constants';
 import { router } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
-import { Alert, ScrollView, StyleSheet, Switch, View, type ScrollViewInstance } from 'react-native';
+import { Alert, Pressable, ScrollView, StyleSheet, Switch, View, type ScrollViewInstance } from 'react-native';
 
 import { AppText } from '@/components/app-text';
 import { LeaveNotice, LikePrompt, NotReallyCard, PillButton } from '@/components/feedback-overlays';
@@ -12,10 +12,11 @@ import { RADIUS, TONE } from '@/constants/ui';
 import { appPageUrl, feedbackUrl, markReviewAnswered, openExternal, openWriteReview, rateAfterYes, recordGrownUpsVisit, siteUrl, snoozeReview, STORE_NAME, STORE_PAGE_URL, YOUTUBE_URL } from '@/feedback/review';
 import { devGate, devSite } from '@/game/engine/dev';
 import { useMusic } from '@/hooks/use-music';
-import { PRIVACY_ALL, t } from '@/i18n';
-import { resetProgress, updateSettings, useSettings, type Settings } from '@/storage/store';
+import { LANGS, languageName, setLanguage, useI18n } from '@/i18n';
+import { LOCALES } from '@/i18n/core';
+import { resetProgress, updateSettings, useSettings } from '@/storage/store';
 
-function Row({ label, detail, k }: { label: string; detail?: string; k: keyof Settings }) {
+function Row({ label, detail, k }: { label: string; detail?: string; k: 'music' | 'sounds' | 'showHints' | 'unlockAll' }) {
   const settings = useSettings();
   return (
     <View style={styles.row}>
@@ -29,6 +30,7 @@ function Row({ label, detail, k }: { label: string; detail?: string; k: keyof Se
 }
 
 export default function Parents() {
+  const { lang, t } = useI18n(); // redraws every text when the grown-ups pick another language
   useMusic(null);
   const [passed, setPassed] = useState(devGate() === 'open');
   const [card, setCard] = useState<'like' | 'notReally' | null>(null);
@@ -106,6 +108,23 @@ export default function Parents() {
             </View>
 
             <View style={styles.card}>
+              <AppText style={styles.h2}>{t.languageTitle}</AppText>
+              <View style={styles.langs}>
+                {LANGS.map((code) => (
+                  <Pressable
+                    key={code}
+                    accessibilityRole="button"
+                    accessibilityState={{ selected: code === lang }}
+                    onPress={() => setLanguage(code)}
+                    style={[styles.lang, code === lang && styles.langOn]}
+                  >
+                    <AppText style={[styles.langText, code === lang && styles.langTextOn]}>{languageName(code)}</AppText>
+                  </Pressable>
+                ))}
+              </View>
+            </View>
+
+            <View style={styles.card}>
               <AppText style={styles.resetText} onPress={confirmReset} accessibilityRole="button">
                 {t.reset}
               </AppText>
@@ -125,7 +144,7 @@ export default function Parents() {
               </AppText>
             </View>
 
-            {PRIVACY_ALL.map((policy) => (
+            {(lang === 'en' ? [LOCALES.en.privacy] : [LOCALES[lang].privacy, LOCALES.en.privacy]).map((policy) => (
               <View key={policy.title} style={styles.card}>
                 <AppText style={styles.h2}>{policy.title}</AppText>
                 {policy.sections.map((sec, i) => (
@@ -204,5 +223,10 @@ const styles = StyleSheet.create({
   rowDetail: { fontSize: 14, color: TONE.muted },
   resetText: { fontSize: 18, color: '#B5654A', textAlign: 'center', paddingVertical: 6 },
   linkNote: { fontSize: 14, lineHeight: 19, color: TONE.muted, textAlign: 'center' },
+  langs: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
+  lang: { paddingHorizontal: 16, paddingVertical: 10, borderRadius: RADIUS.pill, backgroundColor: TONE.bgAlt },
+  langOn: { backgroundColor: TONE.play },
+  langText: { fontSize: 16 },
+  langTextOn: { color: TONE.card, fontWeight: '700' },
   version: { fontSize: 14, color: TONE.muted, marginTop: 6 },
 });

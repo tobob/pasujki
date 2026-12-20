@@ -8,7 +8,7 @@
  */
 import { WORLDS } from '../src/game/levels';
 import { COLOR_IDS, ITEM_IDS, SHAPE_IDS, TEXTURE_IDS } from '../src/game/types';
-import { LANGS, LOCALES, hintSlot, hintTextStrict, hintVariants, levelTitleIn, numberWordIn, worldTitleIn } from '../src/i18n/core';
+import { GUIDES, LANGS, LOCALES, hintSlot, hintTextStrict, hintVariants, levelTitleIn, numberWordIn, worldTitleIn } from '../src/i18n/core';
 
 const errors: string[] = [];
 const err = (lang: string, where: string, msg: string) => errors.push(`[${lang}] ${where}: ${msg}`);
@@ -72,6 +72,15 @@ for (const lang of LANGS) {
     if (LOCALES.en.hints && hintVariants(H, rounds[0].r).length !== hintVariants(LOCALES.en.hints, rounds[0].r).length)
       err(lang, 'hints', 'variant count differs from en');
   }
+  // "How to play" guide: one entry per world, nothing empty, no em dash (Bob's rule for texts he publishes)
+  const G = GUIDES[lang];
+  const gTexts = [G.title, G.intro, G.worldsTitle, G.tipLabel, ...G.basics.flatMap((b) => [b.title, b.body]), ...G.worlds.flatMap((w) => [w.what, w.tip])];
+  if (G.worlds.length !== WORLDS.length) err(lang, 'guide.worlds', `${G.worlds.length} entries, ${WORLDS.length} worlds`);
+  if (G.basics.length !== GUIDES.en.basics.length) err(lang, 'guide.basics', `${G.basics.length} entries, en has ${GUIDES.en.basics.length}`);
+  gTexts.forEach((x, i) => {
+    if (blank(x)) err(lang, `guide[${i}]`, 'empty');
+    if (x.includes('—')) err(lang, `guide[${i}]`, 'contains an em dash');
+  });
   // privacy
   const P = L.privacy;
   if (blank(P.title)) err(lang, 'privacy.title', 'empty');

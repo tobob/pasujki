@@ -12,6 +12,8 @@ export type Settings = {
   showHints: boolean;
   /** Parents can open every level and world. */
   unlockAll: boolean;
+  /** Language of the app: the device's language, saved at the first launch; the grown-ups can change it. */
+  lang: string | null;
 };
 
 export type Progress = {
@@ -22,7 +24,7 @@ export type Progress = {
 const SETTINGS_KEY = 'pasujki.settings.v1';
 const PROGRESS_KEY = 'pasujki.progress.v1';
 
-const DEFAULT_SETTINGS: Settings = { music: true, sounds: true, showHints: false, unlockAll: false };
+const DEFAULT_SETTINGS: Settings = { music: true, sounds: true, showHints: false, unlockAll: false, lang: null };
 const DEFAULT_PROGRESS: Progress = { stars: {} };
 
 function read<T extends object>(key: string, fallback: T): T {

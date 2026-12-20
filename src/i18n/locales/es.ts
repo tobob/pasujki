@@ -118,6 +118,7 @@ const es: Locale = {
     play: 'Jugar',
     map: 'Mapa de mundos',
     parents: 'Para padres',
+    languageTitle: 'Idioma',
     start: 'Inicio',
     back: 'Atrás',
     exit: 'Salir',

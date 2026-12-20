@@ -24,7 +24,7 @@ export default function WorldMap() {
   const cardW = two ? (Math.min(width - 80, 1100) - 40 - 18) / 2 : undefined;
 
   return (
-    <Screen>
+    <Screen magic="calm">
       <TopBar onBack={() => router.back()} icon="home" backLabel={t.start} />
       <ScrollView contentContainerStyle={[styles.list, two && styles.listTwo]}>
         {WORLDS.map((world) => {
@@ -84,7 +84,7 @@ const styles = StyleSheet.create({
     borderRadius: RADIUS.card,
     boxShadow: SHADOW.soft,
   },
-  locked: { opacity: 0.5, boxShadow: 'none' },
+  locked: { opacity: 0.7, boxShadow: 'none' },
   pressed: { transform: [{ scale: 0.98 }] },
   art: { width: 100, height: 100, borderRadius: 50, backgroundColor: TONE.card, alignItems: 'center', justifyContent: 'center' },
   info: { flex: 1, gap: 8 },

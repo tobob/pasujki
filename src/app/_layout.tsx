@@ -38,6 +38,8 @@ export default function RootLayout() {
       >
         <Stack.Screen name="play/[levelId]" options={{ gestureEnabled: false }} />
         <Stack.Screen name="complete" options={{ gestureEnabled: false }} />
+        {/* "How to play" (?): leaves only with its Home button (no edge swipe, no Android back) so scrolling never drops out of it */}
+        <Stack.Screen name="guide" options={{ gestureEnabled: false }} />
       </Stack>
     </GestureHandlerRootView>
   );

@@ -122,6 +122,7 @@ const pt: Locale = {
     play: 'Jogar',
     map: 'Mapa dos mundos',
     parents: 'Para os pais',
+    languageTitle: 'Idioma',
     start: 'Início',
     back: 'Voltar',
     exit: 'Sair',

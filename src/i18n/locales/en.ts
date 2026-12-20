@@ -81,6 +81,7 @@ const en: Locale = {
     play: 'Play',
     map: 'World map',
     parents: 'For parents',
+    languageTitle: 'Language',
     start: 'Home',
     back: 'Back',
     exit: 'Leave',

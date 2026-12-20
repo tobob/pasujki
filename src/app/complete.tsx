@@ -16,7 +16,8 @@ import { Icon, StarIcon } from '@/components/icons';
 import { Screen } from '@/components/screen';
 import { SoftButton } from '@/components/soft-button';
 import { MOTION, SHADOW, TONE } from '@/constants/ui';
-import { findLevel, findWorld, nextLevelId, stickerPicture } from '@/game/engine/progression';
+import { currentBackdropTint } from '@/game/engine/backdrop';
+import { findLevel, nextLevelId, stickerPicture } from '@/game/engine/progression';
 import { playSfx } from '@/game/engine/sound';
 import { useMusic } from '@/hooks/use-music';
 import { t } from '@/i18n';
@@ -46,7 +47,7 @@ export default function Complete() {
   const next = level ? nextLevelId(level.id) : undefined;
   const nextLevel = findLevel(next);
   const worldDone = !nextLevel || nextLevel.world !== level?.world;
-  const tint = (level && findWorld(level.world)?.tint) || TONE.bg;
+  const tint = currentBackdropTint(); // the colour of the level just played
   const reduceMotion = useReducedMotion();
 
   const sticker = useSharedValue(0);
@@ -69,7 +70,7 @@ export default function Complete() {
   const disc = Math.round(Math.max(150, Math.min(230, height * 0.42)));
 
   return (
-    <Screen tint={tint} style={land && styles.land}>
+    <Screen tint={tint} magic="full" style={land && styles.land}>
       <View style={styles.center}>
         <AppText style={styles.bravo}>{t.bravo}</AppText>
         <Animated.View style={[styles.sticker, { width: disc, height: disc, borderRadius: disc / 2 }, stickerStyle]}>

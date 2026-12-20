@@ -132,6 +132,7 @@ const de: Locale = {
     play: 'Spielen',
     map: 'Weltkarte',
     parents: 'Für Eltern',
+    languageTitle: 'Sprache',
     start: 'Start',
     back: 'Zurück',
     exit: 'Beenden',

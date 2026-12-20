@@ -8,6 +8,8 @@ export type UiStrings = {
   play: string;
   map: string;
   parents: string;
+  /** Heading of the grown-ups' language picker (the languages themselves are shown in their own names). */
+  languageTitle: string;
   start: string;
   back: string;
   exit: string;
@@ -118,4 +120,17 @@ export type Locale = {
    */
   hints: HintPack | null;
   privacy: Policy;
+};
+
+/** The "How to play" guide (the ? on the start screen): general tips, then one card per world, in WORLDS order. */
+export type Guide = {
+  title: string;
+  intro: string;
+  /** Short general tips (how to play, a mistake, playing together). */
+  basics: { title: string; body: string }[];
+  worldsTitle: string;
+  /** One entry per world (same order and length as WORLDS): what the child does, and how a grown-up can help. */
+  worlds: { what: string; tip: string }[];
+  /** Label above the grown-up's tip on a world card. */
+  tipLabel: string;
 };

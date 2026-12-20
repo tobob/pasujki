@@ -3,7 +3,7 @@ import Svg, { Circle, Path, Rect } from 'react-native-svg';
 
 import { TONE } from '@/constants/ui';
 
-export type IconName = 'play' | 'map' | 'home' | 'back' | 'next' | 'lock' | 'parents' | 'replay';
+export type IconName = 'play' | 'map' | 'home' | 'back' | 'next' | 'lock' | 'parents' | 'replay' | 'help';
 
 type Props = { name: IconName; size?: number; color?: string };
 
@@ -28,6 +28,12 @@ export function Icon({ name, size = 32, color = TONE.outline }: Props) {
         <>
           <Path d="M34 46 V36 A16 16 0 0 1 66 36 V46" {...s} />
           <Rect x={24} y={46} width={52} height={36} rx={10} fill={color} />
+        </>
+      )}
+      {name === 'help' && (
+        <>
+          <Path d="M34 38 C34 24 66 24 66 40 C66 52 50 52 50 64" {...s} strokeWidth={10} />
+          <Circle cx={50} cy={80} r={6.5} fill={color} />
         </>
       )}
       {name === 'parents' && (

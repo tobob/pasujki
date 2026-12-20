@@ -10,6 +10,7 @@ const pl: Locale = {
     play: 'Graj',
     map: 'Mapa światów',
     parents: 'Dla rodziców',
+    languageTitle: 'Język',
     start: 'Start',
     back: 'Wróć',
     exit: 'Wyjdź',

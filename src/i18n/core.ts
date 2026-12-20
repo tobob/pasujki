@@ -11,11 +11,22 @@ import it from './locales/it';
 import nl from './locales/nl';
 import pl from './locales/pl';
 import pt from './locales/pt';
-import { LANGS, type HintPack, type Lang, type Locale } from './types';
+import { guide as guideDe } from './guides/de';
+import { guide as guideEn } from './guides/en';
+import { guide as guideEs } from './guides/es';
+import { guide as guideFr } from './guides/fr';
+import { guide as guideIt } from './guides/it';
+import { guide as guideNl } from './guides/nl';
+import { guide as guidePl } from './guides/pl';
+import { guide as guidePt } from './guides/pt';
+import { LANGS, type Guide, type HintPack, type Lang, type Locale } from './types';
 
 export { LANGS, type Lang, type Locale };
 
 export const LOCALES: Record<Lang, Locale> = { pl, en, de, fr, it, es, pt, nl };
+
+/** The "How to play" guide of every language (src/i18n/guides). */
+export const GUIDES: Record<Lang, Guide> = { pl: guidePl, en: guideEn, de: guideDe, fr: guideFr, it: guideIt, es: guideEs, pt: guidePt, nl: guideNl };
 
 export const isLang = (x: string | null | undefined): x is Lang => !!x && (LANGS as readonly string[]).includes(x);
 

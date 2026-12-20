@@ -24,7 +24,7 @@ export default function WorldScreen() {
   if (!world) return <Redirect href="/map" />;
 
   return (
-    <Screen tint={world.tint}>
+    <Screen tint={world.tint} magic="calm">
       <TopBar onBack={() => router.back()} title={worldTitle(world)} />
       <ScrollView contentContainerStyle={[styles.grid, land && { maxWidth: 1060 }]}>
         {world.levels.map((level) => {
