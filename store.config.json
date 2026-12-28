@@ -52,7 +52,8 @@
         "subtitle": "Nauka kolorów i kształtów",
         "description": "Pasujki to spokojna gra w dopasowywanie dla dzieci od 2 do 5 lat: kolory, kształty, cienie i zwierzęta, a wszystko we własnym tempie malucha. Bez reklam, bez internetu i bez zbierania danych.\n\nW czterech rogach ekranu są obrazki: zwierzęta, owoce, zabawki i rzeczy z domu. Na środku pojawia się zagadka: obrazek, kolor, kształt, cień albo wzorek. Dziecko przeciąga ją do pasującego rogu. Najmłodsi mogą po prostu stuknąć w róg.\n\nCO JEST W ŚRODKU\n• 11 światów i 136 poziomów:\n– Takie same: znajdź ten sam obrazek\n– Kolory: co jest żółte, a co niebieskie?\n– Kształty: koło, gwiazdka, serce, trójkąt\n– Cienie: czyj to cień?\n– Wzorki: paski, kropki, łuski, futerko\n– Kto z kim?: mama i maluszek, kto co je, kto gdzie mieszka\n– Pogoda i pary: co się przyda w deszcz i co do czego pasuje\n– Duże i małe: co jest większe, a co mniejsze?\n– Do jednej gromadki: zwierzę, jedzenie, ubranie, pojazd, zabawka\n– Gdzie to jest?: kuchnia, sypialnia, ogród, podwórko, niebo, woda\n– Wymyślanki: tu każda odpowiedź jest dobra, liczy się wyobraźnia\n• Poziomy trudnieją powoli: najpierw tylko dwa obrazki do wyboru, potem trzy, a na końcu cztery.\n• Za każdy ukończony poziom dziecko dostaje naklejkę.\n\nSPOKOJNIE, BEZ POŚPIECHU\nPasujki celowo nie pędzą. Animacje są wolne i miękkie, kolory pastelowe i nic nie miga. Muzyka gra cicho i można ją wyłączyć osobno od dźwięków. Nie ma limitu czasu, punktów karnych ani serii do podtrzymywania.\nPomyłka nie jest porażką. Obrazek łagodnie wraca na środek, a po drugiej próbie właściwy róg delikatnie się podświetla.\n\nCO DZIECKO MOŻE ĆWICZYĆ\nPodczas gry dziecko ma okazję ćwiczyć dostrzeganie podobieństw i różnic, rozpoznawanie kolorów i kształtów, łączenie rzeczy w pary i grupy, a przy przeciąganiu także ruchy palca. Do gry nie trzeba umieć czytać.\n\nDLA RODZICÓW\n• Bez reklam.\n• Bez internetu: gra działa w całości offline.\n• Nie zbieramy żadnych danych. Postępy zostają tylko na urządzeniu.\n• Strefa rodzica jest zabezpieczona bramką rodzicielską. Znajdziesz w niej ustawienia (muzyka, dźwięki, podpowiedzi tekstowe, odblokowanie wszystkich poziomów, zerowanie postępów) i politykę prywatności.\n• Teksty dla rodziców (bramka i strefa rodzica) są w języku urządzenia: Polski, English, Deutsch, Français, Italiano, Español, Português, Nederlands, Svenska, Türkçe, 日本語, 中文, Українська, Čeština, Slovenčina, Română, Magyar.\n• Gra respektuje tryb cichy iPhone'a i milknie, gdy wyjdziesz z aplikacji.\n\nObrazki pochodzą z Pastelek, naszej własnej biblioteki pastelowych ilustracji (pastelki.club), a muzyka powstała specjalnie dla Pasujek.\nPasujki mają otwarty kod źródłowy: github.com/tobob/pasujki",
         "keywords": [
-          "maluch",
+          "dzieci",
+          "gry",
           "przedszkolak",
           "dopasowywanie",
           "zwierzęta",
@@ -61,9 +62,8 @@
           "latka",
           "cienie",
           "pary",
-          "3",
           "logika",
-          "zagadki"
+          "3"
         ],
         "promoText": "Zima w Pasujkach: płatek śniegu, rękawiczka, szalik i pingwin na krze. Działa bez internetu, więc przyda się w świątecznej podróży. Bez reklam i bez zbierania danych.",
         "supportUrl": "https://pastelki.club/pl/apps/pasujki/support",
@@ -107,9 +107,8 @@
           "animal",
           "sorting",
           "shadow",
-          "pattern",
-          "logic",
-          "tot"
+          "match",
+          "pattern"
         ],
         "promoText": "Winter in Pasujki: snowflakes, mittens, a scarf and a penguin on its iceberg. Fully offline, ready for holiday car rides and flights. No ads, no data collected.",
         "supportUrl": "https://pastelki.club/en/apps/pasujki/support",
@@ -154,7 +153,7 @@
           "animal",
           "sorting",
           "shadow",
-          "pattern"
+          "match"
         ],
         "promoText": "Winter in Pasujki: snowflakes, mittens, a scarf and a penguin on its iceberg. Fully offline, ready for holiday car journeys and flights. No ads, no data collected.",
         "supportUrl": "https://pastelki.club/en/apps/pasujki/support",
@@ -364,7 +363,7 @@
           "emparejar",
           "educativo",
           "preescolar",
-          "peques",
+          "niños",
           "animales",
           "puzle",
           "lógica",
@@ -535,14 +534,14 @@
           "spelletjes",
           "baby",
           "kinderen",
-          "spel",
           "leerspel",
           "matchen",
           "dieren",
           "puzzel",
           "schaduwen",
           "sorteren",
-          "paren"
+          "paren",
+          "3"
         ],
         "promoText": "Winter in Pasujki: sneeuwvlok, wanten, een sjaal en een pinguïn op de ijsschots. Werkt helemaal offline, handig voor onderweg in de feestdagen. Zonder reclame.",
         "supportUrl": "https://pastelki.club/nl/apps/pasujki/support",
