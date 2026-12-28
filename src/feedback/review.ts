@@ -1,17 +1,16 @@
 /**
- * Rating, the feedback link and the one-time "Do you like Pasujki?" card. Everything here is reachable
+ * Rating, the feedback link and (Android only) the one-time "Do you like Pasujki?" card. Everything here is reachable
  * only from the grown-ups' area (behind the parental gate); children never see it. The app makes no
  * network requests: feedback is a link to a web form on pastelki.club opened in the system browser.
  *
  * Store rules this follows (see docs/STORE_COMPLIANCE.md §Feedback):
  * - The "Rate" button opens the store's write-review page (a link, never the rating API from a button).
- * - iOS "Yes" → StoreKit's own prompt via expo-store-review (Apple decides whether it appears).
+ * - iOS: no card and no question; only StoreKit's own dialog (review-prompt.ts; Apple 5.6.1).
  * - Android "Yes" → the Play Store page, not the in-app review API: Google forbids asking
  *   "Do you like the app?" before that card.
  */
 import * as Application from 'expo-application';
 import Constants from 'expo-constants';
-import * as StoreReview from 'expo-store-review';
 import { Linking, Platform } from 'react-native';
 
 import { getLang } from '@/i18n';
@@ -102,21 +101,6 @@ export async function openWriteReview(): Promise<void> {
       // try the next link
     }
   }
-}
-
-/** "Yes, I like it": the system rating prompt on iOS, the store page otherwise. Never throws. */
-export async function rateAfterYes(): Promise<void> {
-  if (Platform.OS === 'ios') {
-    try {
-      if (await StoreReview.isAvailableAsync()) {
-        await StoreReview.requestReview();
-        return;
-      }
-    } catch {
-      // fall through to the link
-    }
-  }
-  await openWriteReview();
 }
 
 /** Counts one visit to the grown-ups' area; true when the card should be shown now. */

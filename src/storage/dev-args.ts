@@ -7,11 +7,13 @@
 import Storage from 'expo-sqlite/kv-store';
 import { Platform, Settings as IOSSettings } from 'react-native';
 
+import { REVIEW_PROMPT_KEY } from '@/feedback/review-prompt';
+
 export function applyDevArgs(keys: { settings: string; progress: string; review: string }): void {
   if (Platform.OS !== 'ios') return;
   try {
     if (String(IOSSettings.get('pasujkiReset') ?? '') === '1') {
-      for (const k of [keys.settings, keys.progress, keys.review]) Storage.removeItemSync(k);
+      for (const k of [keys.settings, keys.progress, keys.review, REVIEW_PROMPT_KEY]) Storage.removeItemSync(k);
     }
     const lang = IOSSettings.get('pasujkiLang') as unknown;
     if (lang) {

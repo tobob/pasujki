@@ -7,6 +7,7 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { useReport } from '@/e2e/hooks';
 import { TONE } from '@/constants/ui';
+import { useCountUseDays } from '@/feedback/review-prompt';
 import { takeDevScript } from '@/game/engine/dev';
 import { initSound } from '@/game/engine/sound';
 import { resetProgress } from '@/storage/store';
@@ -20,6 +21,7 @@ SplashScreen.setOptions({ duration: 500, fade: true });
 
 export default function RootLayout() {
   useReport('route', { path: usePathname() });
+  useCountUseDays();
   useEffect(() => {
     initSound();
     SplashScreen.hideAsync().catch(() => {});

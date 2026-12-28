@@ -1,7 +1,7 @@
 import Constants from 'expo-constants';
 import { router } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
-import { Alert, Pressable, ScrollView, StyleSheet, Switch, View, type ScrollViewInstance } from 'react-native';
+import { Alert, Platform, Pressable, ScrollView, StyleSheet, Switch, View, type ScrollViewInstance } from 'react-native';
 
 import { AppText } from '@/components/app-text';
 import { LeaveNotice, LikePrompt, NotReallyCard, PillButton } from '@/components/feedback-overlays';
@@ -9,7 +9,8 @@ import { ParentalGate } from '@/components/parental-gate';
 import { Screen } from '@/components/screen';
 import { TopBar } from '@/components/top-bar';
 import { RADIUS, TONE } from '@/constants/ui';
-import { appPageUrl, feedbackUrl, markReviewAnswered, openExternal, openWriteReview, rateAfterYes, recordGrownUpsVisit, siteUrl, snoozeReview, STORE_NAME, STORE_PAGE_URL, YOUTUBE_URL } from '@/feedback/review';
+import { appPageUrl, feedbackUrl, markReviewAnswered, openExternal, openWriteReview, recordGrownUpsVisit, siteUrl, snoozeReview, STORE_NAME, STORE_PAGE_URL, YOUTUBE_URL } from '@/feedback/review';
+import { useReviewPrompt } from '@/feedback/review-prompt';
 import { usePressable, useReport } from '@/e2e/hooks';
 import { devGate, devSite } from '@/game/engine/dev';
 import { useMusic } from '@/hooks/use-music';
@@ -66,10 +67,13 @@ export default function Parents() {
     if (passed && devSite()) setTimeout(() => scroll.current?.scrollToEnd({ animated: false }), 600);
   }, [passed]);
 
-  // One visit = one pass through the gate. On the 6th visit the "Do you like Pasujki?" card appears once,
+  // iOS: no card of our own; the system review dialog, if nothing is touched (src/feedback/review-prompt-logic.ts).
+  const onTouch = useReviewPrompt(passed);
+
+  // Android: one visit = one pass through the gate. On the 6th visit the "Do you like Pasujki?" card appears once,
   // a moment after the screen settles (src/feedback/review.ts holds the rules).
   useEffect(() => {
-    if (!passed) return;
+    if (!passed || Platform.OS === 'ios') return;
     if (ask.current === null) ask.current = recordGrownUpsVisit();
     if (!ask.current) return;
     const timer = setTimeout(() => setCard('like'), 900);
@@ -79,8 +83,8 @@ export default function Parents() {
   const likeYes = () => {
     markReviewAnswered();
     setCard(null);
-    // Let the card fade out before the system rating sheet / store opens.
-    setTimeout(rateAfterYes, 350);
+    // Let the card fade out before the store opens.
+    setTimeout(openWriteReview, 350);
   };
   const likeNo = () => {
     markReviewAnswered();
@@ -108,7 +112,7 @@ export default function Parents() {
     ]);
 
   return (
-    <View style={styles.root}>
+    <View style={styles.root} onTouchStart={onTouch}>
       <Screen tint={TONE.bgAlt}>
         <TopBar onBack={() => router.back()} icon="home" backLabel={t.start} />
         {!passed ? (

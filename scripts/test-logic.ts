@@ -7,6 +7,13 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
+import {
+  recordAreaEntry,
+  recordRequest,
+  recordUse,
+  REVIEW_PROMPT_DEFAULTS,
+  shouldRequestReview,
+} from '../src/feedback/review-prompt-logic';
 import { currentBackdropTint, nextBackdropTint } from '../src/game/engine/backdrop';
 import { continueLevelId, findLevel, isLevelUnlocked, isWorldUnlocked, nextLevelId, starsFor, isCorrect, worldStars } from '../src/game/engine/progression';
 import { WORLDS } from '../src/game/levels';
@@ -100,6 +107,26 @@ const guide = readFileSync(join(root, 'src/app/guide.tsx'), 'utf8');
 ok(/<Stack\.Screen name="guide" options=\{\{ gestureEnabled: false \}\} \/>/.test(layout), 'Stack.Screen guide must have gestureEnabled: false');
 ok(/BackHandler\.addEventListener\('hardwareBackPress', \(\) => true\)/.test(guide), 'the guide must swallow the Android back button');
 ok(/onBack=\{\(\) => router\.back\(\)\}[^>]*icon="home"/.test(guide), 'the guide must leave with its Home button');
+
+// iOS system review dialog: 5 days, 3 days of use, 2nd entry into the grown-ups' area, then 120 days and a new version
+{
+  const DAY = 24 * 60 * 60 * 1000;
+  const t0 = new Date(2027, 0, 1, 12).getTime();
+  const at = (d: number) => t0 + d * DAY;
+  const used = (...days: number[]) => days.reduce((s, d) => recordUse(s, at(d)), REVIEW_PROMPT_DEFAULTS);
+  const ready = recordAreaEntry(recordAreaEntry(used(0, 1, 2)));
+  ok(used(0, 0, 0).useDays === 1, 'several launches on one day are one day of use');
+  ok(used(0, 3).firstUseAt === t0, 'the first use is kept');
+  ok(!shouldRequestReview(REVIEW_PROMPT_DEFAULTS, at(100), '1.0'), 'never without any use');
+  ok(!shouldRequestReview(ready, at(5) - 1, '1.0'), 'not before 5 days');
+  ok(shouldRequestReview(ready, at(5), '1.0'), 'asks when all conditions hold');
+  ok(!shouldRequestReview(recordAreaEntry(recordAreaEntry(used(0, 1))), at(9), '1.0'), 'not with 2 days of use');
+  ok(!shouldRequestReview(recordAreaEntry(used(0, 1, 2)), at(9), '1.0'), 'not on the 1st entry');
+  const asked = recordRequest(ready, at(5), '1.0');
+  ok(!shouldRequestReview(asked, at(124), '1.1'), 'not within 120 days');
+  ok(!shouldRequestReview(asked, at(125), '1.0'), 'not again in the same version');
+  ok(shouldRequestReview(asked, at(125), '1.1'), 'again after 120 days in a new version');
+}
 
 if (failed) {
   console.error(`${failed} check(s) failed`);
