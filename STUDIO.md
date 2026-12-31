@@ -29,7 +29,7 @@ Spokojna gra w dopasowywanie dla dzieci 2–4 lat. Ekran podzielony na 4 ćwiart
 ## Sklepy
 
 - **iOS:** 1.0 (build 2) wysłana do App Review 2026-11-16, wydanie automatyczne po akceptacji. ASC app 6835474239.
-- **Android:** nie wydana. Plan: grupa docelowa „5 i mniej”, Families Policy. Wymaga konta Google Play + zamkniętego testu 12+ testerów przez 14 dni.
+- **Android:** publiczna w Google Play (sprawdzone 2026-12-31, https://play.google.com/store/apps/details?id=com.tobob.pasujki).
 
 ## Historia
 - 2026-11-16 — v0.1: 6 agentów równolegle (poziomy, grafika, audio, silnik, zgodność ze sklepami, badania spokojnego designu + biblioteki); działa na symulatorze iPhone i iPad

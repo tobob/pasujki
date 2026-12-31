@@ -13,7 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/apple-store/id6835474239?pt=124114369&amp;ct=github-readme&amp;mt=8"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" height="48" alt="Download on the App Store" /></a><br/>
+  <a href="https://apps.apple.com/app/apple-store/id6835474239?pt=124114369&amp;ct=github-readme&amp;mt=8"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" height="48" alt="Download on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.tobob.pasujki&amp;referrer=utm_source%3Dgithub-readme"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="71" alt="Get it on Google Play" /></a><br/>
   <a href="https://pastelki.club/en/apps/pasujki?utm_source=github&utm_medium=readme&utm_campaign=pasujki">pastelki.club/en/apps/pasujki</a>
 </p>
 
@@ -147,3 +148,5 @@ Bug reports and ideas are welcome as [issues](https://github.com/tobob/pasujki/i
 ## License
 
 [MIT](LICENSE). This covers the code, the illustrations, the music and the sounds.
+
+Google Play and the Google Play logo are trademarks of Google LLC.
