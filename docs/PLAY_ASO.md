@@ -25,6 +25,8 @@ Not readable through the API, check in Play Console (expected answers are in `st
 category (Games > Educational), tags, target audience (only "5 and under"), Families declarations, Teacher Approved,
 content rating (PEGI 3), Data safety ("No data collected / shared"), Ads ("No"), Advertising ID ("No"), App access.
 
+Update 2027-01-01: pushed to Play: 11 worlds / 136 levels and the 17-language sentence in all 12 locales (also applied to `store/play/proposed`); developer website is now https://pastelki.club/en/apps/pasujki/support. The table above is the 2026-12-17 state.
+
 Found in the app (not changed here, app code is out of scope): the parents' area says "The game respects the iPhone's
 silent switch" (`src/i18n/locales/*.ts`, `soundNote`) and the Android build shows it too. A reviewer or a parent on
 Android reads a wrong statement; fix it in the next Android build.
